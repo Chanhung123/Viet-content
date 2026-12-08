@@ -1,0 +1,16 @@
+# Thong tin tai khoan Cloudflare / thu vien tai tu dong: khong dua len kho
+.wrangler/
+node_modules/
+
+# Tuyet doi khong dua thong tin dang nhap len kho
+.env
+.env*
+*.key
+*.pem
+.credentials.json
+
+# File tam cua Windows / Office
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
