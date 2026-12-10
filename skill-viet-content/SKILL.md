@@ -13,7 +13,8 @@ Các file nằm trong thư mục `tham-khao/` cạnh file này. Đừng đọc h
 
 | Việc | Đọc file |
 |---|---|
-| Viết bài mới, viết lại bài | `viet-bai.md` và `khung-bai.md` |
+| Viết bài mới, viết lại bài | `viet-bai.md`, `khung-bai.md` và `quy-trinh-5-buoc.md` (phiếu đặt hình) |
+| Người dùng gửi hình từ ChatGPT, Gemini, hoặc kết quả soát của Gemini | `quy-trinh-5-buoc.md` |
 | Đăng hoặc sửa bài trên web | `dang-web.md` |
 | Đưa bài lên Google Docs | `google-docs.md` |
 | Làm video minh họa | `video.md` |

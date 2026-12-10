@@ -5,6 +5,7 @@ Quy trình và mọi quy ước trình bày nằm trong skill `viet-content` (b�
 ## Cách làm từ 10/12/2026 (tiết kiệm token)
 - Bài mới viết thành file nguồn `<duong-dan>.md` theo `skill-viet-content/tham-khao/khung-bai.md`, rồi chạy `skill-viet-content/cong-cu/lam-bai.js` để ra bản Google Docs (.html) và bản web (JSON trong kho Badminton).
 - Văn phong bài SEO nằm trong `skill-viet-content/tham-khao/viet-bai.md` (skill quy-tac-viet-moc-an đã gỡ 10/12/2026).
+- Từ 10/12/2026 làm bài theo quy trình 5 bước Claude + ChatGPT + Gemini (bản miễn phí), có phiếu đặt hình: `skill-viet-content/tham-khao/quy-trinh-5-buoc.md`. Người dùng sẽ thử lần đầu ngày 11/12/2026.
 - Ở máy khác chưa có skill: chép thư mục `skill-viet-content` vào `C:\Users\<tên>\.claude\skills\viet-content`. Sửa skill thì sửa cả hai bản.
 
 ## Bài đã viết
