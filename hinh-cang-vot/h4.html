@@ -1,0 +1,29 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="chung.css"><style>
+.wrap{display:block}
+.col{display:flex;align-items:center;gap:18px;border:3px solid #e1e6ec;border-radius:18px;padding:18px 22px;margin-bottom:22px}.txt{flex:1}
+.t{font-family:Barlow;font-weight:800;font-size:52px;text-transform:uppercase;color:#142B42}
+.d{font-size:30px;line-height:1.38;margin-top:8px}.k{font-size:29px;margin-top:12px;color:#5b6573;line-height:1.5}.k i{display:inline-block;width:34px;height:8px;border-radius:4px;vertical-align:middle;margin-right:8px}
+.leg{display:flex;justify-content:center;gap:30px;font-size:26px;margin:0 0 24px}
+.leg span{display:inline-flex;align-items:center;gap:10px}
+.leg i{display:inline-block;width:40px;height:8px;border-radius:4px}
+</style></head><body>
+<h1>Căng 2 nút và 4 nút</h1>
+<p class="sub">Nút thắt là chỗ thợ buộc đầu sợi cước vào khung</p>
+<div class="wrap"><div class="col"><svg id="a" width="300" height="340" viewBox="0 0 380 430"></svg><div class="txt"><div class="t">2 nút</div><div class="d">Một sợi cước liền cho cả dây dọc và dây ngang. Nhanh, cảm giác mềm, hợp mức căng vừa phải.</div><div class="k"><i style="background:#2f7bbf"></i>1 sợi cước liền<br><b style="color:#c0392b">●</b> 2 nút thắt</div></div></div>
+<div class="col"><svg id="b" width="300" height="340" viewBox="0 0 380 430"></svg><div class="txt"><div class="t">4 nút</div><div class="d">Dây dọc và dây ngang là hai sợi riêng. Chỉnh mức căng từng phần chính xác hơn, hay dùng khi căng cao.</div><div class="k"><i style="background:#2f7bbf"></i>Sợi dây dọc<br><i style="background:#e07b39"></i>Sợi dây ngang<br><b style="color:#c0392b">●</b> 4 nút thắt</div></div></div></div>
+<div class="note"><b>Nên chọn cách nào:</b> không cách nào hơn hẳn. Mức căng vừa phải thì 2 nút là đủ, căng cao thì nên chọn 4 nút.</div>
+<script>
+function racket(id,same,knots){
+ const cx=190,cy=190,rx=120,ry=165;let g='';
+ for(let i=-7;i<=7;i++)g+=`<line x1="${cx+i*15}" y1="10" x2="${cx+i*15}" y2="370" stroke="#2f7bbf" stroke-width="3"/>`;
+ for(let j=-10;j<=10;j++)g+=`<line x1="40" y1="${cy+j*15}" x2="340" y2="${cy+j*15}" stroke="${same?'#2f7bbf':'#e07b39'}" stroke-width="3"/>`;
+ let s=`<defs><clipPath id="k${id}"><ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}"/></clipPath></defs><g clip-path="url(#k${id})">${g}</g>
+ <ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="none" stroke="#142B42" stroke-width="14"/>
+ <path d="M${cx-45} 350 L${cx} 400 L${cx+45} 350" fill="none" stroke="#142B42" stroke-width="12"/><rect x="${cx-7}" y="396" width="14" height="40" fill="#142B42"/>`;
+ for(const [x,y] of knots)s+=`<circle cx="${x}" cy="${y}" r="13" fill="#c0392b" stroke="#fff" stroke-width="4"/>`;
+ document.getElementById(id).innerHTML=s;
+}
+const P=(a)=>[190+120*Math.cos(a),190+165*Math.sin(a)];
+racket('a',true,[P(-Math.PI*0.62),P(Math.PI*0.42)]);
+racket('b',false,[P(Math.PI*0.40),P(Math.PI*0.60),P(-Math.PI*0.08),P(Math.PI*0.92)]);
+</script></body></html>

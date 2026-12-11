@@ -1,0 +1,30 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="chung.css"><style>
+.row{margin-bottom:30px}
+.top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}
+.ten{font-size:32px;font-weight:700}
+.so{font-family:Barlow;font-weight:800;font-size:44px;color:#142B42;white-space:nowrap}
+.so small{font-family:Inter;font-weight:500;font-size:25px;color:#5b6573}
+.track{position:relative;height:44px;background:#eef1f4;border-radius:22px;background-image:repeating-linear-gradient(90deg,#d5dbe1 0 2px,transparent 2px calc(100%/6));background-position:-1px 0}
+.bar{position:absolute;top:0;height:44px;border-radius:22px}
+.axis{position:relative;height:46px;margin-top:4px}.sub+.ax{margin-bottom:22px}
+.axis span{position:absolute;white-space:nowrap;transform:translateX(-50%);font-size:26px;color:#5b6573;font-weight:600}
+.axis i{position:absolute;top:-6px;width:2px;height:10px;background:#9aa5b1}
+.desc{font-size:26px;color:#5b6573;margin-top:8px}
+</style></head><body>
+<h1>Căng vợt bao nhiêu kg<br>theo trình độ</h1>
+<p class="sub">Thang đo từ 8 kg đến 14 kg</p><div class="axis ax"></div>
+<div id="rows"></div>
+<div class="axis ax"></div>
+<div class="note"><b>Mẹo nhớ:</b> phân vân giữa hai mức thì chọn mức thấp hơn. Mỗi lần căng lại chỉ tăng hoặc giảm khoảng 0,5 kg.</div>
+<script>
+const MIN=8,MAX=14,pct=v=>(v-MIN)/(MAX-MIN)*100;
+const R=[["Mới chơi, trẻ em, chơi giữ sức khỏe","8,5 – 10 kg","19 – 22 lbs",8.5,10,"#6cbf75","Cước nảy, cầu dễ qua lưới, ít đau tay"],
+["Phong trào, chơi đều 1 – 2 năm","10 – 11 kg","22 – 24 lbs",10,11,"#418d49","Cân bằng giữa trợ lực và kiểm soát"],
+["Khá, hay đánh giải phong trào","11 – 12 kg","24 – 26,5 lbs",11,12,"#2f7bbf","Cầu đi chắc, cần đánh trúng giữa mặt vợt"],
+["Nâng cao, vận động viên","12 – 13,5 kg","26,5 – 30 lbs",12,13.5,"#142B42","Người chơi phải tự tạo lực"]];
+document.getElementById('rows').innerHTML=R.map(r=>`<div class="row"><div class="top"><div class="ten">${r[0]}</div></div>
+<div class="top"><div class="so">${r[1]} <small>(${r[2]})</small></div></div>
+<div class="track"><div class="bar" style="left:${pct(r[3])}%;width:${pct(r[4])-pct(r[3])}%;background:${r[5]}"></div></div><div class="desc">${r[6]}</div></div>`).join('');
+let a='';for(let v=8;v<=14;v++)a+=`<i style="left:${pct(v)}%"></i><span style="left:${pct(v)}%;top:8px">${v} kg</span>`;
+document.querySelectorAll(".ax").forEach(e=>e.innerHTML=a);
+</script></body></html>

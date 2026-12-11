@@ -1,0 +1,40 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="chung.css"><style>
+.panel{border:3px solid #e1e6ec;border-radius:18px;padding:22px 24px 24px;margin-bottom:26px}
+.ptitle{font-family:Barlow;font-weight:800;font-size:44px;text-transform:uppercase;margin-bottom:6px}
+ul{list-style:none;font-size:29px;line-height:1.38;margin-top:10px}
+li{padding-left:30px;position:relative;margin-bottom:6px}
+li:before{content:"";position:absolute;left:4px;top:15px;width:12px;height:12px;border-radius:50%;background:currentColor;opacity:.6}
+</style></head><body>
+<h1>Căng thấp và căng cao<br>khác nhau thế nào</h1>
+<p class="sub">Mặt cước khi cầu chạm vào, nhìn từ bên cạnh</p>
+<div id="p"></div>
+<div class="note"><b>Điểm ngọt</b> là vùng giữa mặt vợt. Đánh trúng vùng này thì cầu đi xa và đúng hướng nhất.</div>
+<script>
+function panel(k,t,color,depth,ry,rx,items){
+ // Mat vot nhin thang (trai) + mat cuoc nhin ngang (phai)
+ let s='';
+ for(let i=-4;i<=4;i++){s+=`<line x1="${130+i*16}" y1="40" x2="${130+i*16}" y2="260" stroke="#c7ced6" stroke-width="2"/>`;}
+ for(let j=-6;j<=6;j++){s+=`<line x1="40" y1="${150+j*16}" x2="220" y2="${150+j*16}" stroke="#c7ced6" stroke-width="2"/>`;}
+ const head=`<defs><clipPath id="c${k}"><ellipse cx="130" cy="150" rx="82" ry="108"/></clipPath></defs>
+ <g clip-path="url(#c${k})">${s}</g>
+ <ellipse cx="130" cy="158" rx="${rx}" ry="${ry}" fill="${color}" fill-opacity=".35" stroke="${color}" stroke-width="4"/>
+ <ellipse cx="130" cy="150" rx="82" ry="108" fill="none" stroke="#142B42" stroke-width="10"/>
+ <rect x="124" y="256" width="12" height="40" fill="#142B42"/>
+ <text x="130" y="330" text-anchor="middle" font-size="30" font-weight="600" fill="#5b6573">Điểm ngọt</text>`;
+ // side view
+ const x0=330,x1=780,yb=120,mid=(x0+x1)/2;
+ const side=`<rect x="${x0-14}" y="${yb-40}" width="14" height="80" rx="4" fill="#142B42"/>
+ <rect x="${x1}" y="${yb-40}" width="14" height="80" rx="4" fill="#142B42"/>
+ <line x1="${x0}" y1="${yb}" x2="${x1}" y2="${yb}" stroke="#c7ced6" stroke-width="3" stroke-dasharray="8 8"/>
+ <path d="M${x0} ${yb} Q ${mid} ${yb+depth*2} ${x1} ${yb}" fill="none" stroke="${color}" stroke-width="6"/>
+ <g transform="translate(${mid},${yb+depth-4})"><path d="M-16 0 L16 0 L30 -58 L-30 -58 Z" fill="#fff" stroke="#222B35" stroke-width="3"/><circle cx="0" cy="6" r="14" fill="#222B35"/></g>
+ <text x="${mid}" y="${yb+depth+52}" text-anchor="middle" font-size="28" font-weight="700" fill="${color}">Cước lún ${depth>40?"sâu":"nông"}</text>
+ <text x="${mid}" y="${yb+depth+92}" text-anchor="middle" font-size="28" fill="#5b6573">Mặt cước nhìn ngang</text>`;
+ return `<div class="panel" style="color:${color}"><div class="ptitle">${t}</div>
+ <svg width="808" height="340" viewBox="0 0 808 340">${head}<g transform="translate(0,40)">${side}</g></svg>
+ <ul style="color:#222B35">${items.map(i=>`<li style="color:${color}"><span style="color:#222B35">${i}</span></li>`).join('')}</ul></div>`;
+}
+document.getElementById('p').innerHTML=
+ panel(1,'Căng thấp (dưới 10 kg)','#418d49',62,64,54,['Cước lún sâu rồi bật lại như bạt lò xo','Cầu đi xa dù không dùng nhiều sức','Điểm ngọt rộng, đánh lệch vẫn qua lưới'])+
+ panel(2,'Căng cao (trên 11,5 kg)','#2f7bbf',22,34,28,['Mặt cước phẳng, cứng, cầu đi đúng hướng','Lực đánh phải đến từ tay và kỹ thuật','Điểm ngọt hẹp, đánh lệch là cầu hụt lực']);
+</script></body></html>

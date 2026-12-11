@@ -1,0 +1,25 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="chung.css"><style>
+.row{display:flex;align-items:center;border:3px solid #e1e6ec;border-radius:18px;padding:20px 24px;margin-bottom:22px;gap:26px}
+.name{font-family:Barlow;font-weight:800;font-size:42px;text-transform:uppercase;line-height:1}
+.en{font-size:24px;color:#5b6573;margin:4px 0 10px}
+.info{font-size:28px;line-height:1.4}
+.bar{display:inline-flex;gap:6px;vertical-align:middle;margin-left:10px}.bar i{display:block;width:40px;height:18px;border-radius:5px;background:#e1e6ec}.lv{font-size:24px;color:#5b6573;margin-left:10px}
+</style></head><body>
+<h1>3 loại quấn cán<br>cầu lông</h1>
+<p class="sub">Mặt cắt cán vợt, nhìn từ đáy cán</p>
+<div id="p"></div>
+<div class="note"><b>Mẹo nhớ:</b> ra ít mồ hôi thì cần dính, ra nhiều mồ hôi thì cần thấm.</div>
+<script>
+function oct(r){let p=[];for(let i=0;i<8;i++){const a=Math.PI/8+i*Math.PI/4;p.push((110+r*Math.cos(a)).toFixed(1)+','+(110+r*Math.sin(a)).toFixed(1))}return p.join(' ')}
+function row(t,en,color,layers,them,tham,dung){
+ let s=`<svg width="220" height="220" viewBox="0 0 220 220">`;
+ layers.forEach(l=>s+=`<polygon points="${oct(l[0])}" fill="${l[1]}" stroke="#fff" stroke-width="2"/>`);
+ s+=`<polygon points="${oct(62)}" fill="#c9a26b" stroke="#8a6a3c" stroke-width="3"/></svg>`;
+ return `<div class="row">${s}<div><div class="name" style="color:${color}">${t}</div><div class="en">${en}</div>
+ <div class="info">Chu vi to thêm: <b>${them}</b><br>Thấm mồ hôi: <span class="bar">${[1,2,3,4,5].map(n=>`<i style="${n<=tham?"background:"+color:""}"></i>`).join("")}</span><span class="lv">${tham}/5</span><br>${dung}</div></div></div>`;
+}
+document.getElementById('p').innerHTML=
+ row('Quấn gốc','Replacement grip, mút PU có keo','#142B42',[[82,'#142B42']],'khoảng 1 cm',2,'Lớp nền, êm và giảm rung')+
+ row('Quấn mỏng','Overgrip, dày khoảng 0,6 mm','#2f7bbf',[[90,'#2f7bbf'],[82,'#142B42']],'0,4 đến 0,6 cm',2,'Quấn đè lên quấn gốc, dính tay')+
+ row('Quấn khăn','Towel grip, vải bông','#418d49',[[96,'#418d49'],[82,'#142B42']],'khoảng 1,2 cm',5,'Cho tay ra nhiều mồ hôi');
+</script></body></html>
