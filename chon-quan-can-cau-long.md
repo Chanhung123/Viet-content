@@ -244,7 +244,7 @@ Muốn cán to hơn, bạn chồng mép rộng hơn, tới nửa bề rộng cu�
 - **Theo sức khỏe:** hay đau khuỷu tay, cổ tay thì chọn cán dày và êm hơn.
 - **Lịch thay:** chơi vài buổi mỗi tuần ở Việt Nam thì thay quấn mỏng sau 1 đến 2 tuần.
 
-Quấn xong, bạn có thể [xem lịch và đặt sân tại Tấn Phúc Badminton](/lich-san/) để thử cán mới. Muốn học cầm vợt đúng, bạn xem [lớp đào tạo cầu lông của Sân cầu lông Tấn Phúc](/dao-tao/).
+Quấn xong, bạn có thể [xem lịch và đặt sân tại Tấn Phúc Badminton](/lich-san/) để thử cán mới. Muốn học cầm vợt đúng, bạn xem [lớp đào tạo cầu lông của Sân cầu lông Tấn Phúc](/dao-tao/). Mới bắt đầu đánh trận thì bạn đọc thêm [cách tính điểm trong cầu lông](/tin-tuc/cach-tinh-diem-trong-cau-long/).
 
 ## Thắc mắc thường gặp
 

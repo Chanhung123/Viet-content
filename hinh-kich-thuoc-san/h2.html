@@ -1,0 +1,23 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="chung.css"><script src="san.js"></script></head><body>
+<h1>Vùng giao cầu<br>đánh đơn và đánh đôi</h1>
+<p class="sub">Phần tô vàng là sân giao cầu bên nhận cầu.<br>Quả giao phải rơi vào ô chéo với người giao</p>
+<svg id="v" width="820" height="760" viewBox="0 0 820 760"></svg>
+<div class="note"><b>Mẹo nhớ:</b> đánh đôi giao cầu "béo và lùn", đánh đơn giao cầu "gầy và cao".</div>
+<script>
+const s=40,x0=140;
+function khoi(y0,tieuDe,don){
+  const X=m=>x0+m*s,Y=m=>y0+m*s;
+  const to=(X,Y)=>{const a=L/2+SS,b=don?L:L-LS,t=don?AL:0,d=don?W-AL:W;
+    return `<rect x="${X(a)}" y="${Y(t)}" width="${(b-a)*s}" height="${(d-t)*s}" fill="#f2c230" opacity="0.85"/>`;};
+  let g=san(x0,y0,s,{to});
+  g+=`<text x="${X(0)}" y="${y0-22}" font-size="27" font-weight="800" fill="#142B42">${tieuDe}</text>`;
+  const a=L/2+SS,b=don?L:L-LS;
+  g+=kt(X(a),Y(W)+34,X(b),Y(W)+34,don?'Dài 4,72 m':'Dài 3,96 m',{dy:28,fs:22});
+  if(don){g+=kt(X(L)+28,Y(AL),X(L)+28,Y(W-AL),'5,18 m',{dx:10,fs:22});}
+  else{g+=kt(X(L)+28,Y(0),X(L)+28,Y(W),'6,10 m',{dx:10,fs:22});}
+  g+=`<text x="${X(0)-12}" y="${Y(W/2)+8}" font-size="21" fill="#5b6573" text-anchor="end">${don?'Hẹp, dài':'Rộng, ngắn'}</text>`;
+  return g;
+}
+let g=DEFS+khoi(60,'Đánh đơn: tới biên ngang, trong biên dọc đơn',true)+khoi(440,'Đánh đôi: tới vạch giao cầu dài đôi, gồm hành lang',false);
+document.getElementById('v').innerHTML=g;
+</script></body></html>

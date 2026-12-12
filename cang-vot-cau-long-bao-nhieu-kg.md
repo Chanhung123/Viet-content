@@ -327,7 +327,7 @@ Phần lớn trường hợp căng sai không do thiếu thông tin. Lý do thư
 
 Mức căng đúng là mức hợp với tay bạn, không phải con số cao nhất trong nhóm bạn chơi.
 
-Bạn có thể [xem lịch và đặt sân tại Tấn Phúc Badminton](/lich-san/) để thử ngay cây vợt vừa căng. Muốn đánh trúng điểm ngọt thường xuyên hơn, bạn có thể học cùng huấn luyện viên. Bạn tham khảo [lớp đào tạo cầu lông của Sân cầu lông Tấn Phúc](/dao-tao/).
+Bạn có thể [xem lịch và đặt sân tại Tấn Phúc Badminton](/lich-san/) để thử ngay cây vợt vừa căng. Muốn đánh trúng điểm ngọt thường xuyên hơn, bạn có thể học cùng huấn luyện viên. Bạn tham khảo [lớp đào tạo cầu lông của Sân cầu lông Tấn Phúc](/dao-tao/). Trước khi vào trận, bạn nên nắm [cách tính điểm trong cầu lông](/tin-tuc/cach-tinh-diem-trong-cau-long/).
 
 ## Thắc mắc thường gặp
 

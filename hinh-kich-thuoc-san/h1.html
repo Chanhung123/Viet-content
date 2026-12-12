@@ -1,0 +1,23 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="chung.css"><script src="san.js"></script></head><body>
+<h1>Kích thước sân cầu lông</h1>
+<p class="sub">Sân đôi 13,40 x 6,10 m. Sân đơn 13,40 x 5,18 m</p>
+<svg id="v" width="820" height="530" viewBox="0 0 820 530"></svg>
+<div class="note"><b>Cầu chạm vạch là cầu trong.</b> Vạch rộng 4 cm và thuộc về phần sân nó bao quanh.</div>
+<script>
+const s=40,x0=140,y0=130,X=m=>x0+m*s,Y=m=>y0+m*s,B=y0+W*s;
+let g=DEFS+san(x0,y0,s);
+const nhan=(x,ty,chu,anc)=>`<line x1="${x}" y1="${ty+8}" x2="${x}" y2="${y0-4}" stroke="#5b6573" stroke-width="1.5" stroke-dasharray="4 3"/><text x="${anc==='end'?x+40:anc==='start'?x-12:x}" y="${ty}" font-size="21" font-weight="600" fill="#222B35" text-anchor="${anc}">${chu}</text>`;
+g+=nhan(X(LS),50,'Vạch giao cầu dài đôi','start');
+g+=nhan(X(L/2),50,'Lưới','start').replace('x="'+(X(L/2)-12)+'"','x="'+(X(L/2)-20)+'"');
+g+=nhan(X(L/2-SS),95,'Vạch giao cầu ngắn','end');
+g+=`<line x1="${X(L)-30}" y1="${Y(AL/2)}" x2="${X(L)+20}" y2="${Y(-1.3)}" stroke="#5b6573" stroke-width="1.5" stroke-dasharray="4 3"/><text x="${X(L)+24}" y="${Y(-1.3)}" font-size="21" font-weight="600" fill="#222B35" text-anchor="middle"><tspan x="${X(L)+40}" dy="-22">Hành lang</tspan><tspan x="${X(L)+40}" dy="24">đôi 0,46 m</tspan></text>`;
+g+=kt(X(0)-30,Y(0),X(0)-30,Y(W),'6,10 m',{dx:-10,fs:24});
+g+=`<text x="${X(0)-40}" y="${Y(W/2)+30}" font-size="18" fill="#5b6573" text-anchor="end">sân đôi</text>`;
+g+=kt(X(L)+30,Y(AL),X(L)+30,Y(W-AL),'5,18 m',{dx:10,fs:24});
+g+=`<text x="${X(L)+40}" y="${Y(W/2)+30}" font-size="18" fill="#5b6573">sân đơn</text>`;
+const seg=[0,LS,L/2-SS,L/2,L/2+SS,L-LS,L],lab=['0,76','3,96','1,98','1,98','3,96','0,76'];
+for(let i=0;i<6;i++)g+=kt(X(seg[i]),B+42,X(seg[i+1]),B+42,lab[i],{dy:-8,fs:20});
+g+=kt(X(0),B+100,X(L),B+100,'13,40 m (chiều dài sân, đơn và đôi như nhau)',{dy:-10,fs:24});
+g+=`<text x="${X(L/2)}" y="${B+140}" font-size="19" fill="#5b6573" text-anchor="middle">Đơn vị: mét. Đường chéo sân đôi 14,723 m, sân đơn 14,366 m</text>`;
+document.getElementById('v').innerHTML=g;
+</script></body></html>

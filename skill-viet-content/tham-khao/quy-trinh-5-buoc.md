@@ -39,6 +39,7 @@ Người dùng gửi kết quả cho Claude. Claude đối chiếu với nguồn
 
 ## Bước 4: xử lý hình người dùng gửi
 - Người dùng bỏ hình vào thư mục bài (hoặc gửi trong chat). Kiểm tra chi tiết: vợt cầu lông không phải vợt tennis, quả cầu lông đúng hình, tay đủ ngón, không có chữ lạ.
+- Ảnh Gemini có dấu ngôi sao 4 cánh mờ ở góc dưới phải: cắt bỏ phần đáy ảnh (người dùng gửi lần đầu 11/12/2026). Ảnh .webp thì cho Chrome chạy ẩn chụp lại thành PNG rồi chỉnh bằng `hinh-kich-thuoc-san/chinh-anh.ps1` (sáng, tương phản, màu, cắt khung, nén JPEG).
 - Ghép chữ tiếng Việt theo `viet-bai.md` mục 5. Đổi tên theo phiếu.
 - Nén: rộng khoảng 1200 px (ảnh dọc 800 px), dưới khoảng 150 KB. Ghi công "Ảnh minh họa: Tấn Phúc Badminton".
 - Chèn dòng `!anh` với alt và chú thích theo phiếu, đặt ngay cạnh đoạn liên quan.
