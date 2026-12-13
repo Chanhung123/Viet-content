@@ -1,0 +1,25 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="chung.css"><style>
+.chart{position:relative;height:420px;margin:0 0 0 110px;border-left:3px solid #9aa5b1;border-bottom:3px solid #9aa5b1}
+.grid{position:absolute;left:0;right:0;border-top:2px dashed #d5dbe1}
+.gl{position:absolute;left:-110px;width:96px;text-align:right;font-family:Barlow;font-weight:800;font-size:34px;color:#5b6573;transform:translateY(-50%)}
+.cols{position:absolute;inset:0;display:flex;justify-content:space-around;align-items:flex-end;padding:0 10px}
+.col{width:130px;border-radius:12px 12px 0 0;display:flex;align-items:flex-start;justify-content:center;color:#fff;font-family:Barlow;font-weight:800;font-size:36px;padding-top:12px;position:relative}
+.tag{position:absolute;top:-52px;left:50%;transform:translateX(-50%);white-space:nowrap;background:#c0392b;color:#fff;font-family:Inter;font-weight:700;font-size:22px;padding:6px 12px;border-radius:8px}
+.names{display:flex;justify-content:space-around;margin:12px 0 0 110px;padding:0 10px}
+.names div{width:150px;text-align:center;font-size:25px;font-weight:600;line-height:1.25}
+.kq{margin-top:28px;background:#142B42;color:#fff;border-radius:14px;padding:20px 24px;text-align:center;font-size:30px}
+.kq b{font-family:Barlow;font-weight:800;font-size:46px;color:#ffd166;margin-left:8px}
+</style></head><body>
+<h1>4 yếu tố chia trình độ:<br>lấy mức thấp nhất</h1>
+<p class="sub">Ví dụ: anh Hùng tự xếp từng yếu tố</p>
+<div class="chart" id="chart"></div>
+<div class="names"><div>Kỹ thuật tay</div><div>Di chuyển</div><div>Thể lực</div><div>Đọc trận</div></div>
+<div class="kq">Trình hợp lý của Hùng:<b>TB-</b></div>
+<div class="note"><b>Vì sao:</b> đập mạnh mà 20 phút đã hụt hơi thì cả trận vẫn chỉ giữ được mức TB-.</div>
+<script>
+const H=420,L=["TB-","TB","TB+"],y=i=>(i+1)/3.4*H;
+let g='';L.forEach((t,i)=>g+=`<div class="grid" style="bottom:${y(i)}px"></div><div class="gl" style="bottom:${y(i)-17}px;transform:none">${t}</div>`);
+const D=[[2,"#2e6aa0"],[1,"#418d49"],[0,"#c0392b"],[1,"#418d49"]];
+g+='<div class="cols">'+D.map(d=>`<div class="col" style="height:${y(d[0])}px;background:${d[1]}">${L[d[0]]}${d[0]==0?'<span class="tag">Thấp nhất</span>':''}</div>`).join('')+'</div>';
+document.getElementById('chart').innerHTML=g;
+</script></body></html>

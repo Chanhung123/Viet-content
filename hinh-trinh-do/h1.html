@@ -1,0 +1,24 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="chung.css"><style>
+.wrap{display:flex;gap:18px}
+.bars{flex:1}
+.row{display:flex;align-items:center;height:66px;margin-bottom:10px}
+.bar{height:66px;border-radius:12px;display:flex;align-items:center;padding:0 20px;color:#fff;gap:16px}
+.kh{font-family:Barlow;font-weight:800;font-size:38px;min-width:84px}
+.ten{font-size:27px;font-weight:600;white-space:nowrap}
+.side{width:170px;position:relative}
+.brace{position:absolute;left:0;width:18px;border:4px solid #418d49;border-left:none;border-radius:0 14px 14px 0}
+.blabel{position:absolute;left:30px;white-space:nowrap;font-size:25px;font-weight:700;color:#357540;line-height:1.25}
+.arrow{font-size:24px;color:#5b6573;text-align:center;margin:4px 0 0;font-weight:600}
+</style></head><body>
+<h1>Thang chia trình độ<br>cầu lông phong trào</h1>
+<p class="sub">Từ thấp (dưới) lên cao (trên)</p>
+<div class="wrap"><div class="bars" id="bars"></div><div class="side" id="side"></div></div>
+<div class="note"><b>Lưu ý:</b> đây là quy ước của người chơi, không phải thang điểm chính thức. Mỗi nhóm có thể lệch nhau khoảng một bậc.</div>
+<script>
+const R=[["CN","Chuyên nghiệp","#0b1a29"],["BC","Bán chuyên","#142B42"],["T","Khá+, Tốt","#1f4a73"],["K","Khá","#2f6fa8"],["TB+","Trung bình khá","#2e7d3a"],["TB","Trung bình","#418d49"],["TB-","Trung bình yếu (TBY)","#5aa863"],["Y","Yếu","#66727f"],["Mới","Mới chơi","#7d8894"]];
+const n=R.length;
+document.getElementById('bars').innerHTML=R.map((r,i)=>{const w=56+(n-1-i)*5.5;return `<div class="row"><div class="bar" style="width:${w}%;background:${r[2]}"><span class="kh">${r[0]}</span><span class="ten">${r[1]}</span></div></div>`}).join('');
+// brace for rows index 4..6 (TB+ .. TB-)
+const T0=4*76, h=3*76-10;
+document.getElementById('side').innerHTML=`<div class="brace" style="top:${T0}px;height:${h}px"></div><div class="blabel" style="top:${T0+h/2-50}px">Phần lớn<br>người chơi<br>phong trào</div>`;
+</script></body></html>

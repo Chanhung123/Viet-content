@@ -113,7 +113,7 @@ Bảng dưới đây là điểm khởi đầu, tổng hợp từ các cửa hà
 | Khá, hay đánh giải phong trào | 11 đến 12 kg | 24 đến 26,5 lbs | Cầu đi chắc, đập cắm, cần đánh trúng giữa mặt vợt |
 | Nâng cao, vận động viên | 12 đến 13,5 kg trở lên | 26,5 đến 30 lbs trở lên | Kiểm soát tối đa, người chơi phải tự tạo lực |
 
-!anh /img/tin-tuc/muc-cang-vot-theo-trinh-do.png?v=1 | Căng vợt cầu lông bao nhiêu kg theo từng trình độ, đặt trên cùng một thang đo | Căng vợt cầu lông bao nhiêu kg theo từng trình độ, đặt trên cùng một thang đo
+!anh /img/tin-tuc/muc-cang-vot-theo-trinh-do.png?v=2 | Căng vợt cầu lông bao nhiêu kg theo từng trình độ, đặt trên cùng một thang đo | Căng vợt cầu lông bao nhiêu kg theo từng trình độ, đặt trên cùng một thang đo
 
 Trong bảng có hai từ bạn sẽ gặp nhiều. **Trợ lực** là phần lực mặt cước "đẩy hộ" cầu đi, giúp bạn đỡ tốn sức. **Kiểm soát** là khả năng đưa cầu đi đúng chỗ bạn muốn.
 
