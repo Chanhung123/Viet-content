@@ -3,6 +3,7 @@ tieu_de: Tiêu đề bài trên web (cũng là H1 trên web)
 duong_dan: duong-dan-khong-dau
 ngay: 2026-12-10
 tom_tat: Meta description, 150 đến 160 ký tự.
+chu_de: dung-cu, nguoi-moi
 anh_bia: /img/tin-tuc/ten-anh-bia.jpg
 ghi_cong_bia: Ảnh: Tác giả, CC BY-SA 2.0, Wikimedia Commons
 ---

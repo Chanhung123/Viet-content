@@ -158,11 +158,13 @@ if (!chiDocs) {
   let noiDung = chenMucLuc(dung(than, 'web'), 'web');
   if (tt.ghi_cong_bia) noiDung = `<p class="cover-credit">${noiDong(tt.ghi_cong_bia)}</p>\n\n` + noiDung;
   const fileWeb = path.join(khoWeb, 'noi-dung', 'tin-tuc', `${tt.ngay}-${tt.duong_dan}.json`);
-  let an = true;
-  if (fs.existsSync(fileWeb)) { try { an = JSON.parse(fs.readFileSync(fileWeb, 'utf8')).an; } catch (e) { } }
-  const bai = { tieu_de: tt.tieu_de, ngay: tt.ngay, an, tom_tat: tt.tom_tat, anh_bia: tt.anh_bia || '', noi_dung: noiDung };
+  let an = true, chuDe = [];
+  if (fs.existsSync(fileWeb)) { try { const cu = JSON.parse(fs.readFileSync(fileWeb, 'utf8')); an = cu.an; chuDe = cu.chu_de || []; } catch (e) { } }
+  // Chủ đề: ghi "chu_de: dung-cu, nguoi-moi" ở khối thông tin đầu bài; không ghi thì giữ chủ đề đã chọn trên Pages CMS
+  if (tt.chu_de) chuDe = tt.chu_de.split(',').map(x => x.trim()).filter(Boolean);
+  const bai = { tieu_de: tt.tieu_de, ngay: tt.ngay, an, chu_de: chuDe, tom_tat: tt.tom_tat, anh_bia: tt.anh_bia || '', noi_dung: noiDung };
   fs.writeFileSync(fileWeb, JSON.stringify(bai, null, 2) + '\n');
-  console.log('Đã ghi bản web: ' + fileWeb + (an ? ' (nháp, "an": true)' : ' (đang công khai)'));
+  console.log('Đã ghi bản web: ' + fileWeb + (an ? ' (nháp, "an": true)' : ' (đang công khai)') + (chuDe.length ? ', chủ đề: ' + chuDe.join(', ') : ', CHƯA CHỌN CHỦ ĐỀ'));
   // Kiểm tra nhanh: link mục lục trỏ đúng id
   const ids = new Set([...noiDung.matchAll(/id="([^"]+)"/g)].map(x => x[1]));
   const hong = [...noiDung.matchAll(/href="#([^"]+)"/g)].map(x => x[1]).filter(x => !ids.has(x));

@@ -7,6 +7,7 @@ Quy trình và mọi quy ước trình bày nằm trong skill `viet-content` (b�
 - Văn phong bài SEO nằm trong `skill-viet-content/tham-khao/viet-bai.md` (skill quy-tac-viet-moc-an đã gỡ 10/12/2026).
 - Từ 10/12/2026 làm bài theo quy trình 5 bước Claude + ChatGPT + Gemini (bản miễn phí), có phiếu đặt hình: `skill-viet-content/tham-khao/quy-trinh-5-buoc.md`. Người dùng sẽ thử lần đầu ngày 11/12/2026.
 - Ở máy khác chưa có skill: chép thư mục `skill-viet-content` vào `C:\Users\<tên>\.claude\skills\viet-content`. Sửa skill thì sửa cả hai bản.
+- Từ 14/12/2026 mỗi bài web có chủ đề: dòng `chu_de:` trong khối thông tin đầu bài (mã chủ đề xem SKILL.md). Bài cũ đã gắn sẵn chủ đề trong JSON, `lam-bai.js` tự giữ lại.
 
 ## Bài đã viết
 - `cach-tinh-diem-trong-cau-long.md` (09/12/2026, làm lại theo skill 10/12/2026). Công khai: tanphucbadminton.com/tin-tuc/cach-tinh-diem-trong-cau-long/. Google Docs: https://docs.google.com/document/d/1DK4qWsiyGH8z4wWrlVk1R_L0s6co2220BGmLWttXzoU/edit (bản cũ đã đổi tên "BẢN CŨ"). Có 2 video `cach-tinh-diem-cau-long-don.mp4` (mục 4) và `cach-tinh-diem-cau-long-doi.mp4` (cuối mục 5), sơ đồ sân `so-do-san-cau-long.png` (mục 1). Đã bỏ ảnh trận đánh đôi ở mục 5.

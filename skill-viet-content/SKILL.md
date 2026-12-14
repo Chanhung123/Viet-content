@@ -27,6 +27,7 @@ Không đọc các bài HTML cũ để làm mẫu: `khung-bai.md` đã đủ.
 - Mỗi bài có một file nguồn duy nhất `Desktop\Viet content\<duong-dan>.md`, viết theo `khung-bai.md`. Không tự gõ HTML dài.
 - Công cụ `cong-cu/lam-bai.js` đổi file nguồn thành bản Google Docs (`<duong-dan>.html`) và bản web (JSON trong kho Badminton), tự gắn style bảng, ảnh, video, nguồn, mục lục, FAQ:
   `node "<thư mục skill>/cong-cu/lam-bai.js" "<file .md>"` (thêm `--chi-docs` nếu chưa đăng web).
+- Mỗi bài web phải có **chủ đề** (dòng `chu_de:` ở khối thông tin đầu bài, nhiều mã cách nhau dấu phẩy, mã đầu là chủ đề chính): `luat-choi` (Luật & Cách chơi), `ky-thuat` (Kỹ thuật & Tập luyện), `dung-cu` (Vợt & Phụ kiện), `suc-khoe` (Sức khỏe & Chấn thương), `nguoi-moi` (Dành cho người mới, gắn thêm khi bài hợp người mới), `hoat-dong` (Hoạt động sân). Không ghi thì `lam-bai.js` giữ chủ đề đã chọn trên Pages CMS. Danh sách chủ đề nằm ở đầu `tools/dung-web.js` và trong `.pages.yml` của kho Badminton.
 - Sửa bài: sửa đúng đoạn trong file `.md` bằng Edit rồi chạy lại công cụ. Không viết lại cả bài, không đọc lại cả file JSON.
 - Mọi bài đang trên web đều đã có file `.md` (2 bài cũ chuyển ngày 10/12/2026). Bài nào chưa có `.md` thì sửa thẳng JSON bằng Node theo `dang-web.md`.
 - Xem thử trang thì ưu tiên `read_page` hoặc `get_page_text`. Chỉ chụp màn hình khi cần xem hình hoặc bố cục.
