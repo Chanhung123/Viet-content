@@ -44,6 +44,33 @@ ghi_cong_bia: Ảnh: Tác giả, CC BY-SA 2.0, Wikimedia Commons
 
 **Concept:** ...
 
+**Mã bài:** A3 trong `ho-so-chu-de/dung-cu.md` (ghi "chưa có hồ sơ cụm" nếu chưa có) · **Loại bài:** Hướng dẫn chọn
+
+**Người tìm muốn nhận được:** ... để ...
+
+**Câu hỏi con:**
+
+- Core: <câu hỏi> (tìm) → trả lời sâu ở mục ...
+- Supporting: <câu hỏi> (suy) → một đoạn ở mục ...
+- Follow-up: <câu hỏi> → nhắc ngắn, bài làm chủ: <mã hoặc đường dẫn>
+- Exclude: <câu hỏi> → bài làm chủ: <mã>
+
+**Giá trị riêng:** ...
+
+**Tấn Phúc đứng tên (1 đến 2 ý):** ...
+
+**Mạch ý:**
+
+1. <ý hoặc câu hỏi> · ý chính của câu trả lời · đào sâu / một đoạn / chỉ nhắc · phải giải thích gì
+2. ...
+
+**Điểm nối:** mục <số> → <bài đích> (<quan hệ>). Chờ link: <mã bài chưa đăng>
+
+**Các bộ tiêu đề đề xuất:** (bộ người dùng chọn chép xuống dòng Tiêu đề SEO, Meta và `tieu_de`, `tom_tat` ở đầu file)
+
+1. (Khuyến nghị, nấc Chọn) Title / H1 / Meta · lý do
+2. ...
+
 **Tiêu đề SEO (57 ký tự):** ...
 
 **Meta description (156 ký tự):** ...

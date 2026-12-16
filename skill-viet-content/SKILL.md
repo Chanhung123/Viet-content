@@ -1,6 +1,6 @@
 ---
 name: viet-content
-description: Quy trình viết bài SEO tiếng Việt theo "tiêu chí cũ" (khung bài chuẩn có phần THÔNG TIN DÀN Ý), đưa bài lên Google Docs, đăng lên website tanphucbadminton.com (kho GitHub Badminton) và làm hình, video minh họa. Dùng skill này khi người dùng nhờ viết bài với một từ khóa ("viết bài với từ khóa...", "với những tiêu chí cũ"), làm bài chuẩn SEO, đưa bài lên Google Docs, đăng bài lên web Tấn Phúc, sửa bài đã đăng, làm ảnh hoặc video minh họa cho bài, kể cả khi người dùng chỉ nói "viết bài", "đăng bài", "đưa lên web".
+description: Quy trình SEO tiếng Việt cho web cầu lông tanphucbadminton.com (kho GitHub Badminton) - lên bản đồ chủ đề (topical map) cho từng cụm, so bài cũ, làm brief, viết bài theo "tiêu chí cũ" (khung bài có phần THÔNG TIN DÀN Ý), gắn link nội bộ, đưa bài lên Google Docs, đăng web, làm hình, video minh họa. Dùng skill này khi người dùng nhờ "lên bản đồ chủ đề", "so với bài cũ", "bài tiếp theo nên viết gì", viết bài với một từ khóa hoặc mã bài ("viết bài A3", "với những tiêu chí cũ"), làm brief, làm bài chuẩn SEO, kiểm tra bài sau đăng, đưa bài lên Google Docs, đăng bài lên web Tấn Phúc, sửa bài đã đăng, làm ảnh hoặc video minh họa cho bài, kể cả khi người dùng chỉ nói "viết bài", "đăng bài", "đưa lên web".
 ---
 
 # Viet content: viết bài SEO và đăng lên web Tấn Phúc
@@ -13,7 +13,9 @@ Các file nằm trong thư mục `tham-khao/` cạnh file này. Đừng đọc h
 
 | Việc | Đọc file |
 |---|---|
-| Viết bài mới, viết lại bài | `viet-bai.md`, `khung-bai.md` và `quy-trinh-5-buoc.md` (phiếu đặt hình) |
+| "Lên bản đồ chủ đề …", "chốt, so với bài cũ", "bài tiếp theo nên viết gì?" | `ban-do-chu-de.md` |
+| Viết bài mới, viết lại bài, "viết bài A3" | `brief.md`, `viet-bai.md`, `khung-bai.md` và `quy-trinh-5-buoc.md` (phiếu đặt hình) |
+| "Kiểm tra bài … sau đăng" (người dùng dán số liệu Search Console) | `ban-do-chu-de.md` mục Lượt 2 bước 5, rồi đề xuất bổ sung bài |
 | Người dùng nói "đã có hình", gửi hình từ Antigravity, ChatGPT, Gemini, hoặc kết quả soát của Gemini | `quy-trinh-5-buoc.md` |
 | Đăng hoặc sửa bài trên web | `dang-web.md` |
 | Đưa bài lên Google Docs | `google-docs.md` |
@@ -21,6 +23,17 @@ Các file nằm trong thư mục `tham-khao/` cạnh file này. Đừng đọc h
 | Sửa vài câu chữ trong bài đã có | Không cần đọc thêm, sửa file `.md` của bài rồi chạy lại công cụ |
 
 Không đọc các bài HTML cũ để làm mẫu: `khung-bai.md` đã đủ.
+
+## Quy trình (gộp 3 skill SEO của Cường Thịnh ngày 16/12/2026)
+
+1. **Bản đồ cụm** (1 lần mỗi cụm, `ban-do-chu-de.md`): Lượt 1 vẽ danh sách bài nên có → người dùng chốt → Lượt 2 so với bài cũ. Lưu `Desktop\Viet content\ho-so-chu-de/`.
+2. **Brief** (`brief.md`): ghi vào phần dàn ý của file `.md`, rồi **dừng hỏi người dùng một lần** (chọn tiêu đề, thông tin thật của sân, đổi hướng không). Người dùng nói "viết luôn" thì không dừng.
+3. **Viết** (`viet-bai.md`, `khung-bai.md`) và phiếu hình (`quy-trinh-5-buoc.md`).
+4. **Hình** do Antigravity và Claude làm (`quy-trinh-5-buoc.md`).
+5. **Rà cuối và link nội bộ** (`viet-bai.md` mục 6 và 7), kể cả sửa bài cũ để link ngược.
+6. **Đăng** (`dang-web.md`, `google-docs.md`), cập nhật hồ sơ cụm (cột "Bài hiện có") và `GHI-NHO-DU-AN.md`.
+
+Người dùng giao từ khóa mà cụm chưa có hồ sơ: vẫn làm bài (brief từ từ khóa), cuối bài gợi ý lên bản đồ cho cụm đó.
 
 ## Cách làm chung (tiết kiệm token)
 
