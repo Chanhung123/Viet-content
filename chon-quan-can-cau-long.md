@@ -3,8 +3,8 @@ tieu_de: Cách chọn quấn cán cầu lông phù hợp với tay và mồ hôi
 duong_dan: chon-quan-can-cau-long
 ngay: 2026-12-10
 tom_tat: Chọn quấn cán cầu lông theo độ ra mồ hôi tay và cỡ bàn tay. So sánh quấn mỏng, quấn gốc và quấn khăn, kèm độ dày cộng thêm, cách quấn và thời điểm nên thay.
-anh_bia: /img/tin-tuc/chon-quan-can-cau-long-vot-cau-long.jpg
-ghi_cong_bia: Ảnh: moerschy, CC0, Wikimedia Commons
+anh_bia: /img/tin-tuc/chon-quan-can-cau-long.jpg?v=1
+ghi_cong_bia: Ảnh minh họa: Tấn Phúc Badminton
 ---
 **Từ khóa chính:** chọn quấn cán cầu lông
 
@@ -41,9 +41,10 @@ ghi_cong_bia: Ảnh: moerschy, CC0, Wikimedia Commons
 
 **Hình và video dự kiến:**
 
-- quan-can-cau-long-3-loai.png: so sánh 3 loại quấn, độ dày cộng thêm, độ thấm mồ hôi, đặt ở mục 1.
+- quan-can-cau-long-3-loai.png: quấn cán làm chu vi cán to thêm bao nhiêu, đặt ở mục 3.1.
 - cach-quan-can-cau-long.png: các bước quấn từ đáy cán lên, chồng mép 2 đến 3 mm, đặt ở mục 6.
-- Ảnh thật Wikimedia Commons: ảnh bìa (vợt cầu lông), quấn gốc (mục 1.1), các loại quấn mỏng (mục 1.2), vợt vừa quấn quấn mỏng (mục 5).
+- Ảnh bìa: tay đang quấn quấn mỏng ở quầy căng vợt (người dùng gửi 15/12/2026). Ảnh ChatGPT 3 loại quấn ở mục 1.
+- Chờ làm theo phiếu `chon-quan-can-cau-long-phieu-hinh.md` (15/12/2026): ảnh bìa thật, quấn gốc (1.1), quấn mỏng (1.2), tay ra mồ hôi (2), thử cán vừa tay (4), quấn mới và cũ (5), cán vừa quấn xong (6).
 
 **Concept:** Chọn quấn cán bằng hai câu hỏi: tay bạn ra mồ hôi nhiều hay ít, và cán vợt đang vừa tay hay chưa.
 
@@ -73,9 +74,7 @@ Quấn cán là dải băng mềm cuốn quanh cán vợt để tay bám chắc 
 
 Các số trong bảng là ước tính của cửa hàng cầu lông KW Flex (Hà Lan) cho 1 lớp quấn. Con số thật còn tùy hãng, độ dày cuộn và độ chồng mép khi quấn. Độ dày của từng cuộn thường ghi trên bao bì.
 
-!anh /img/tin-tuc/ba-loai-quan-can-cau-long.jpg?v=1 | Ba loại quấn cán cầu lông: quấn gốc màu đen, quấn mỏng màu xanh, quấn khăn màu trắng | Quấn gốc, quấn mỏng và quấn khăn trên cán vợt cầu lông, kèm cuộn quấn cùng loại | Ảnh minh họa: Tấn Phúc Badminton
-
-!anh /img/tin-tuc/quan-can-cau-long-3-loai.png?v=2 | So sánh 3 loại quấn cán cầu lông theo độ dày và độ thấm mồ hôi | Ba loại quấn cán và mức làm to thêm chu vi cán vợt | Hình: Tấn Phúc Badminton
+!anh /img/tin-tuc/ba-loai-quan-can-cau-long.jpg?v=1 | Ba loại quấn cán cầu lông: quấn gốc màu đen, quấn mỏng màu xanh, quấn khăn màu trắng | Quấn khăn dày nhất, quấn mỏng làm cán to thêm ít nhất | Ảnh minh họa: Tấn Phúc Badminton
 
 ### 1.1. Quấn gốc: lớp nền có keo
 
@@ -83,7 +82,7 @@ Quấn gốc là lớp nhà sản xuất quấn sẵn khi bạn mua vợt. Lớp
 
 Quấn gốc bền gấp khoảng 2 lần quấn mỏng. Nhưng thay quấn gốc mất công hơn vì phải bóc keo cũ.
 
-!anh /img/tin-tuc/quan-can-goc-vot-cau-long.jpg?v=1 | Quấn gốc trên cán vợt cầu lông, các vòng quấn chồng mép | Lớp quấn gốc nhà sản xuất quấn sẵn trên cán vợt cầu lông | Ảnh: Harry Li, CC BY 3.0, Wikimedia Commons
+!anh /img/tin-tuc/quan-can-goc-cau-long.jpg?v=1 | Quấn gốc mút PU màu vàng trên cán vợt cầu lông, bên cạnh là cuộn quấn gốc bóc lớp giấy lộ mặt keo | Quấn gốc có keo ở mặt sau nên dán chặt vào cán gỗ | Ảnh minh họa: Tấn Phúc Badminton
 
 ### 1.2. Quấn mỏng: lớp phủ ngoài rẻ và dễ thay
 
@@ -91,7 +90,7 @@ Quấn mỏng, hay overgrip, là lớp quấn đè lên trên quấn gốc. Sau 
 
 Mặt quấn mỏng thường dính tay, nên bám tốt khi tay chỉ ẩm nhẹ. Đây cũng là loại rẻ nhất trong 3 loại.
 
-!anh /img/tin-tuc/quan-can-mong-overgrip-cac-loai.jpg?v=1 | Các loại quấn cán mỏng overgrip với màu và vân bề mặt khác nhau | Quấn mỏng có nhiều màu, mặt trơn hoặc có vân, có lỗ thoáng | Ảnh: LordOider, CC BY-SA 3.0, Wikimedia Commons | 600
+!anh /img/tin-tuc/quan-can-mong-cau-long-cac-loai.jpg?v=1 | Các cuộn quấn cán mỏng cầu lông nhiều màu, mặt trơn, mặt vân và có lỗ thoáng | Quấn mỏng có nhiều màu, mặt trơn hoặc có vân, có lỗ thoáng | Ảnh minh họa: Tấn Phúc Badminton
 
 Quấn mỏng được làm ra để quấn đè lên quấn gốc. Nếu quấn thẳng lên phần gỗ trần, cán sẽ quá nhỏ và cứng tay.
 
@@ -120,6 +119,8 @@ Mồ hôi làm mặt quấn trơn và vợt dễ tuột khỏi tay. Vì vậy c�
 
 Quấn mỏng bám tốt nhờ mặt dính. Khi bị ướt sũng, mặt dính này lại trơn như xà phòng. Lúc đó vải bông của quấn khăn mới phát huy tác dụng.
 
+!anh /img/tin-tuc/quan-can-cau-long-tay-ra-mo-hoi.jpg?v=1 | Tay ra mồ hôi làm ướt sẫm lớp quấn cán mỏng trên vợt cầu lông sau trận | Quấn mỏng ướt sũng sẽ trơn, lúc đó nên đổi sang quấn khăn | Ảnh minh họa: Tấn Phúc Badminton
+
 **Mẹo nhớ:** ra ít mồ hôi thì cần dính, ra nhiều mồ hôi thì cần thấm.
 
 ::: nguon
@@ -144,6 +145,8 @@ Số sau chữ G càng lớn thì cán càng nhỏ. Vợt bán ở Việt Nam v�
 Nhà sản xuất làm cán nhỏ để người chơi tự quấn thêm cho vừa tay. Thêm lớp thì dễ, làm cán nhỏ lại thì khó.
 
 Vì vậy, vợt bạn mua ở Việt Nam nhiều khả năng là G4 hoặc G5. Theo bảng trên, hai cỡ này hợp tay trẻ em, thiếu niên và người tay nhỏ. Người lớn tay vừa thường cần quấn thêm ít nhất 1 lớp mỏng.
+
+!anh /img/tin-tuc/quan-can-cau-long-3-loai.png?v=3 | Quấn gốc, quấn mỏng và quấn khăn làm chu vi cán vợt cầu lông to thêm bao nhiêu | Mỗi lớp quấn mỏng làm chu vi cán to thêm khoảng 0,5 cm | Ảnh minh họa: Tấn Phúc Badminton
 
 ### 3.2. Cán nhỏ hay cán to thì tốt hơn
 
@@ -205,6 +208,8 @@ Quấn cán mòn dần theo mồ hôi và lực siết tay. Quấn cũ vừa tr�
 
 Các mốc trong bảng là ước tính của một cửa hàng ở Hà Lan, nơi khí hậu mát. Ở Việt Nam trời nóng ẩm, mồ hôi khó khô nên quấn hỏng nhanh hơn. Chơi vài buổi mỗi tuần, bạn nên thay quấn mỏng sau khoảng 1 đến 2 tuần.
 
+!anh /img/tin-tuc/thay-quan-can-cau-long-moi-va-cu.jpg?v=1 | So sánh quấn cán cầu lông mới màu trắng và quấn cán cũ đã ngả màu, bẩn, rách mép | Quấn ngả màu, mòn bóng, bong mép là đến lúc thay | Ảnh minh họa: Tấn Phúc Badminton
+
 Thực tế nhiều người để quấn mỏng tới 6 tháng mới thay. Để giữ vệ sinh, bạn chơi 2 buổi mỗi tuần nên thay ít nhất mỗi tháng 1 lần.
 
 Cách tiết kiệm là để quấn gốc làm nền và chỉ thay lớp quấn mỏng bên ngoài. Lớp mỏng rẻ và quấn lại chỉ mất vài phút.
@@ -225,11 +230,11 @@ Tự quấn một lớp quấn mỏng chỉ mất khoảng 5 phút, chỉ cần 
 
 Muốn cán to hơn, bạn chồng mép rộng hơn, tới nửa bề rộng cuộn. Muốn cán nhỏ hơn thì chồng mép ít lại.
 
-!anh /img/tin-tuc/cach-quan-can-cau-long.png?v=1 | Cách quấn cán cầu lông từ đáy cán lên, chồng mép 2 đến 3 mm | Quấn từ đáy cán lên, mỗi vòng chồng mép 2 đến 3 mm | Hình: Tấn Phúc Badminton
-
-!anh /img/tin-tuc/vot-cau-long-quan-can-mong.jpg?v=1 | Vợt cầu lông vừa quấn xong lớp quấn mỏng màu tím | Cán vợt vừa quấn xong lớp quấn mỏng, bên cạnh là vỉ quấn mỏng còn mới | Ảnh: Guillaume Capron, CC BY-SA 2.0, Flickr | 480
+!anh /img/tin-tuc/cach-quan-can-cau-long.png?v=1 | Bốn bước quấn cán cầu lông từ đáy cán lên, mỗi vòng chồng mép 2 đến 3 mm | Quấn từ dưới lên để tay không đẩy bung mép quấn | Ảnh minh họa: Tấn Phúc Badminton
 
 **Mẹo nhớ:** luôn quấn từ dưới lên. Quấn từ trên xuống thì mép quấn dễ bị tay đẩy bung ra.
+
+!anh /img/tin-tuc/vot-cau-long-vua-quan-can.jpg?v=1 | Cán vợt cầu lông vừa quấn xong lớp quấn mỏng màu tím, đầu cuộn dán băng keo ở cổ cán | Quấn xong, mép quấn phẳng, không có chỗ hở | Ảnh minh họa: Tấn Phúc Badminton | 480
 
 ::: nguon
 [META: cách quấn cán vợt cầu lông đơn giản](https://meta.vn/hotro/cach-quan-can-vot-cau-long-don-gian-ai-cung-lam-duoc-3846)

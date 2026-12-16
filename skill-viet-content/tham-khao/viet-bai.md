@@ -59,6 +59,7 @@
 - Tên ảnh viết thường, không dấu, nối gạch, có từ khóa bài và mô tả nội dung. Ảnh bìa nên là ảnh ngang. Ảnh dọc trong bài thì giới hạn rộng 480 px (cột thứ 5 của dòng `!anh`).
 - Hình tự vẽ: làm trang HTML rồi dùng Chrome chạy ẩn chụp lại (xem mẫu `Desktop\Viet content\hinh-cang-vot\`: sửa `hX.html`, chạy `powershell -ExecutionPolicy Bypass -File hinh-cang-vot\chup.ps1 hX`). Rộng 900 px, font Inter và Barlow Condensed của web. Mẫu mới nhất: `Desktop\Viet content\hinh-trinh-do\` (13/12/2026): `chung.css` trỏ font bằng đường dẫn tương đối `../../Badminton/site/fonts/` nên chạy được ở cả 2 máy; tiêu đề h1 dùng line-height 1,25 (1,05 làm mất dấu chấm dưới như Ộ, Ị). Cách này dễ sửa hơn PowerShell System.Drawing.
 - Ảnh có chữ tiếng Anh thì vẽ lại bằng tiếng Việt.
+- Hình giải thích về đồ vật, bàn chân, động tác (giày, vợt, cách đo, cách thử): không vẽ bằng SVG, kể cả kiểu khối hình học gọn. Người dùng chê bản vẽ tay méo, bản sơ đồ thì người mới không hình dung được (15/12/2026, bài giày). Giao Antigravity tạo ảnh như chụp thật, Claude ghép vạch đo, số, nhãn tiếng Việt lên ảnh. Claude chỉ tự vẽ hình thuần số liệu: thang, biểu đồ, bảng, thẻ các bước.
 
 ## 6. Trước khi giao: rà từng mục, sửa xong mới đưa bài
 - [ ] Không câu nào quá 20 chữ. Không đoạn nào quá 3 câu.

@@ -3,6 +3,7 @@
 Bạn chỉ cần làm 3 hình ChatGPT/Gemini (hình 1, 3, 6), bỏ vào thư mục `Viet content` rồi báo Claude. Hình 2, 4, 5 Claude tự vẽ.
 
 ### HÌNH 1: Ảnh bìa, nhóm giao lưu đánh đôi
+- Antigravity (ngày 15/12/2026): đã tạo anh-moi/chia-trinh-do-cau-long.png, 1 lần thử, đạt
 - Ai làm: ChatGPT
 - Khung: ngang 16:9 (ảnh bìa 1200 x 628)
 - Câu lệnh: Ảnh chụp chân thực một sân cầu lông trong nhà ở Việt Nam, buổi tối, đèn trần sáng đều. Bốn người chơi phong trào (2 nam, 2 nữ, khoảng 25 đến 40 tuổi, mặc áo thể thao) đang đánh đôi, một người nhảy lên chuẩn bị đập cầu. Phía sau mờ có vài người ngồi chờ lượt bên ghế. Dùng vợt cầu lông (khung đầu vợt hình bầu dục nhỏ, cán mảnh), quả cầu lông lông vũ trắng, lưới cầu lông. Góc chụp ngang tầm mắt từ cuối sân. Không có chữ, số, logo, hình mờ.
@@ -20,6 +21,7 @@ Bạn chỉ cần làm 3 hình ChatGPT/Gemini (hình 1, 3, 6), bỏ vào thư m�
 - Chú thích: Các bậc trình phổ biến, đi từ thấp lên cao.
 
 ### HÌNH 3: Người mới và người trình TB, đặt ở mục 3
+- Antigravity (ngày 15/12/2026): đã tạo anh-moi/trinh-y-va-tb-cau-long.png, 2 lần thử, đạt
 - Ai làm: Gemini
 - Khung: ngang 16:9
 - Câu lệnh: Ảnh chụp chân thực hai người trên sân cầu lông trong nhà ở Việt Nam. Bên trái, một người mới tập đang lúng túng cầm vợt cầu lông, quả cầu rơi dưới chân. Bên phải, một người chơi tự tin đánh cầu cao, tư thế vào cầu chuẩn, tay cầm vợt đủ 5 ngón. Ánh sáng đèn trần, thảm sân màu xanh lá có vạch trắng. Vợt cầu lông (không phải vợt tennis), quả cầu lông lông vũ trắng. Không có chữ, số, logo, hình mờ.
@@ -45,6 +47,7 @@ Bạn chỉ cần làm 3 hình ChatGPT/Gemini (hình 1, 3, 6), bỏ vào thư m�
 - Chú thích: Trình của bạn là bậc thấp nhất trong 4 yếu tố.
 
 ### HÌNH 6: Chủ kèo xếp cặp, đặt ở mục 6
+- Antigravity (ngày 15/12/2026): đã tạo anh-moi/giao-luu-cau-long-theo-trinh.png, 1 lần thử, đạt
 - Ai làm: ChatGPT (hết lượt thì dùng Gemini)
 - Khung: ngang 16:9
 - Câu lệnh: Ảnh chụp chân thực bên cạnh sân cầu lông trong nhà ở Việt Nam. Một người đàn ông khoảng 35 tuổi cầm điện thoại, đang trao đổi vui vẻ với 4 người chơi đứng quanh, mỗi người cầm một vợt cầu lông. Một ống cầu lông đặt trên ghế băng. Ánh sáng đèn trần, phía sau là lưới và thảm sân xanh lá. Không có chữ, số, logo, hình mờ, màn hình điện thoại không hiện chữ.
