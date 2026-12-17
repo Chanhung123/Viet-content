@@ -44,7 +44,7 @@ Xem `so-lieu-chuan.md`, mục "Từ chuẩn" và "Số liệu dùng ở nhiều 
 |---|---|---|---|---|---|
 | A1 | Đồ chơi cầu lông cho người mới: cần mua gì, hết bao nhiêu | Hướng dẫn chọn (bài tổng quan) | Người mới biết phải sắm gì trước, gì để sau, tổng chi phí khởi đầu, rồi đi sâu từng món | Ngân sách khởi đầu | Chưa có — Tạo mới |
 | A2 | Cách chọn vợt cầu lông | Hướng dẫn chọn | Chọn đúng một cây vợt theo trình độ, lối đánh, lực tay, ngân sách | Trọng lượng, cân bằng, độ cứng đặt lên bàn cân cùng lúc; tầm giá | Chưa có — Tạo mới |
-| A3 | Đọc thông số vợt cầu lông: 3U, 4U, G5, điểm cân bằng, độ cứng | Giải thích (bài nền) | Hiểu đúng các ký hiệu in trên vợt và ý nghĩa của từng con số | U, G, điểm cân bằng (mm), độ cứng, mức căng tối đa ghi trên vợt | Chưa có — Tạo mới (một phần ở A6 mục 3.4 và A8 mục 3.1) |
+| A3 | Đọc thông số vợt cầu lông: 3U, 4U, G5, điểm cân bằng, độ cứng | Giải thích (bài nền) | Hiểu đúng các ký hiệu in trên vợt và ý nghĩa của từng con số | U, G, điểm cân bằng (mm), độ cứng, mức căng tối đa ghi trên vợt | Bản viết thử 16/12/2026: `thong-so-vot-cau-long.md` (chỉ bản Docs, chưa có hình, chưa đăng) — Tạo mới |
 | A4 | Vợt cầu lông cho người mới theo tầm giá | Top / Danh sách | Xem nhanh các mẫu tiêu biểu ở từng tầm giá phổ thông tại Việt Nam | Tầm giá, mẫu cụ thể | Chưa có — Tạo mới (chờ quyết giữ hay bỏ) |
 | A5 | Các hãng vợt cầu lông nổi tiếng | Về hãng khác | Biết hãng nào nước nào, nổi tiếng về gì, hợp ai | Danh tiếng hãng, dòng vợt chính | Chưa có — Tạo mới (chờ quyết giữ hay bỏ) |
 | A6 | Căng vợt cầu lông bao nhiêu kg | Hướng dẫn chọn | Chọn mức căng theo trình độ, lối đánh, thời tiết | Mức căng | `/tin-tuc/cang-vot-cau-long-bao-nhieu-kg/` (công khai) — Sửa / Bổ sung (nhẹ) |
