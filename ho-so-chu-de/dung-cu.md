@@ -50,7 +50,7 @@ Xem `so-lieu-chuan.md`, mục "Từ chuẩn" và "Số liệu dùng ở nhiều 
 | A6 | Căng vợt cầu lông bao nhiêu kg | Hướng dẫn chọn | Chọn mức căng theo trình độ, lối đánh, thời tiết | Mức căng | `/tin-tuc/cang-vot-cau-long-bao-nhieu-kg/` (công khai) — Sửa / Bổ sung (nhẹ) |
 | A7 | Chọn cước cầu lông | Hướng dẫn chọn | Chọn loại cước theo độ bền, độ nảy, cảm giác; biết khi nào phải thay | Độ dày cước, bền hay nảy | Chưa có — Tạo mới (một phần ở A6 mục 3.5) |
 | A8 | Chọn quấn cán cầu lông | Hướng dẫn chọn | Chọn loại quấn theo mồ hôi tay, cỡ tay; cách quấn, khi nào thay | Độ ra mồ hôi tay, cỡ cán thực tế | `/tin-tuc/chon-quan-can-cau-long/` (công khai) — Sửa / Bổ sung (nhẹ) |
-| A9 | Chọn quả cầu lông: lông vũ hay nhựa, tốc độ 76, 77, 78 | Hướng dẫn chọn | Chọn loại cầu và tốc độ hợp sân, khí hậu, trình độ; nhận biết cầu tốt | Tốc độ cầu, nhiệt độ sân, loại lông | Chưa có — Tạo mới |
+| A9 | Chọn quả cầu lông: lông vũ hay nhựa, tốc độ 76, 77, 78 | Hướng dẫn chọn | Chọn loại cầu và tốc độ hợp sân, khí hậu, trình độ; nhận biết cầu tốt | Tốc độ cầu, nhiệt độ sân, loại lông | `/tin-tuc/chon-qua-cau-long/` (công khai 17/12/2026, bản gọn chờ thông tin sân) — Tạo mới |
 | A10 | Chọn giày cầu lông | Hướng dẫn chọn | Chọn giày đúng chân, đúng mặt sân; vì sao không dùng giày chạy bộ | Đế, form chân, size | `/tin-tuc/lua-chon-giay-cau-long/` (nháp, chưa công khai) — Giữ nguyên nội dung, làm xong hình rồi công khai |
 | A11 | Giữ vợt bền: bảo quản, đứt cước, nứt khung | Xử lý sự cố | Biết cách cất vợt, xử lý khi đứt cước, nhận biết khung nứt và khi nào bỏ vợt | Nhiệt độ cất, dấu hiệu hư hỏng | Chưa có — Tạo mới (một phần ở A6 mục 8, 9) |
 

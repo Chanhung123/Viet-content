@@ -203,7 +203,7 @@ Miền Nam nóng quanh năm, nên bạn có thể căng nhỉnh hơn bảng ở 
 
 ### 4.2. Loại cầu sử dụng
 
-Cầu nhựa cứng hơn cầu lông vũ nên đập vào mặt cước mạnh hơn. Badminton HQ khuyên hạ 2 đến 3 lbs khi chơi cầu nhựa. Con số này tương đương khoảng 1 kg so với khi chơi cầu lông vũ.
+Cầu nhựa cứng hơn cầu lông vũ nên đập vào mặt cước mạnh hơn. Badminton HQ khuyên hạ 2 đến 3 lbs khi chơi cầu nhựa. Con số này tương đương khoảng 1 kg so với khi chơi cầu lông vũ. Nếu đang phân vân nên dùng loại nào, bạn có thể xem [cách chọn quả cầu lông vũ hay cầu nhựa và tốc độ cầu](/tin-tuc/chon-qua-cau-long/).
 
 ::: nguon
 [Ashaway: Thời tiết, loại cầu và cách chọn mức căng](https://ashawayusa.com/BadmintonTip4.php)

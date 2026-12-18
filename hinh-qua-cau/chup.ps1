@@ -1,0 +1,25 @@
+param([string]$name)
+$dir = Split-Path -Parent $MyInvocation.MyCommand.Path
+$chrome = "C:\Program Files\Google\Chrome\Application\chrome.exe"
+$html = Join-Path $dir "$name.html"
+$raw = Join-Path $dir "_raw_$name.png"
+$out = Join-Path $dir "$name.png"
+$url = "file:///" + ($html -replace '\\','/' -replace ' ','%20')
+& $chrome --headless=new --disable-gpu --hide-scrollbars --allow-file-access-from-files --force-device-scale-factor=1 --virtual-time-budget=3000 --window-size=900,3200 "--screenshot=$raw" $url 2>$null | Out-Null
+Start-Sleep -Milliseconds 300
+Add-Type -AssemblyName System.Drawing
+$bmp = [System.Drawing.Bitmap]::FromFile($raw)
+$h = $bmp.Height
+$last = 0
+for ($y = $h - 1; $y -ge 0; $y--) {
+  $found = $false
+  for ($x = 0; $x -lt $bmp.Width; $x += 3) { $c = $bmp.GetPixel($x, $y); if ($c.R -lt 245 -or $c.G -lt 245 -or $c.B -lt 245) { $found = $true; break } }
+  if ($found) { $last = $y; break }
+}
+$newH = [Math]::Min($h, $last + 44)
+$crop = $bmp.Clone((New-Object System.Drawing.Rectangle 0, 0, $bmp.Width, $newH), $bmp.PixelFormat)
+$bmp.Dispose()
+$crop.Save($out, [System.Drawing.Imaging.ImageFormat]::Png)
+$crop.Dispose()
+Remove-Item $raw
+Write-Output "$name.png 900x$newH"
