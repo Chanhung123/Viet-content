@@ -9,7 +9,7 @@ Trước khi viết: làm brief theo `brief.md` (ghi vào phần dàn ý). Bài 
 
 ## 2. Viết file nguồn
 - Tạo `Desktop\Viet content\<duong-dan>.md` theo `khung-bai.md` (cú pháp bảng, ảnh, video, nguồn đã có trong khung).
-- **Phần dàn ý** (trước dòng `# `): từ khóa chính, phụ, bổ nghĩa, LSI, độ dài dự kiến, Who (có nhóm trọng tâm), What, Why, Search Intent, mục tiêu (người đọc, doanh nghiệp), so sánh Top 10, Concept, và các mục brief (`brief.md`): mã bài trong hồ sơ cụm, loại bài, câu hỏi con theo mức, giá trị riêng, điểm Tấn Phúc đứng tên, mạch ý, điểm nối; tiêu đề SEO dưới 60 ký tự (có đếm), meta 150 đến 160 ký tự (có đếm), URL gợi ý.
+- **Phần dàn ý** (trước dòng `# `): đúng 10 mục của `khung-bai.md` (mã bài và loại bài, từ khóa, người đọc và ý định, giá trị riêng, Tấn Phúc, câu hỏi con, mạch ý, điểm nối, hình và video, tiêu đề đề xuất). Không thêm Who/What/Why, So sánh Top 10, Concept, Tiêu đề SEO, Meta, URL thành mục riêng: đã gộp hoặc nằm ở khối `---` đầu file.
 - **Thân bài**: H1 chứa từ khóa chính. Mở bài trả lời ngay câu hỏi chính trong 2 đến 3 câu. H2 đánh số (1., 2.), H3 đánh số (6.1., 6.2.). Có bảng so sánh, bảng ví dụ từng bước. Cuối mỗi H2 có khối `::: nguon`. Thứ tự cuối bài: Kết luận (gạch đầu dòng có nhãn in đậm), đoạn CTA, rồi `## Thắc mắc thường gặp`.
 - Mục lục, id tiêu đề, số thứ tự FAQ: công cụ tự làm, không viết tay.
 - CTA dẫn về `/lich-san/` (đặt sân) và `/dao-tao/` (lớp đào tạo). Người dùng đưa câu CTA thì dùng đúng câu đó, chỉ sửa lỗi khoảng trắng, dấu, và báo lại.
@@ -53,7 +53,7 @@ Trước khi viết: làm brief theo `brief.md` (ghi vào phần dàn ý). Bài 
 
 > Vợt 4U nhẹ hơn vợt 3U khoảng 5 g, nhưng cổ tay nhận ra sau một giờ đánh đôi. Người mới thường cầm vợt quá chặt, nên sức nặng khi vung vợt dồn thẳng lên cổ tay và khuỷu tay. Với vợt nhẹ, bạn đánh hết buổi mà tay vẫn còn sức đỡ cầu cuối trận.
 
-## 4. Bài cho người mới (phần Who có người mới, học sinh, người lớn tuổi...)
+## 4. Bài cho người mới (phần "Người đọc" có người mới, học sinh, người lớn tuổi...)
 - Đi từ đơn giản đến phức tạp, mỗi mục trả lời một câu hỏi, có câu nối giữa các mục.
 - Thuật ngữ giải thích bằng lời thường ngay lần đầu xuất hiện. Mỗi quy tắc có ví dụ với tên người, tỷ số, tình huống thật. Ý khó có "Mẹo nhớ".
 - Ý nào khó hình dung (vị trí, hướng di chuyển, thứ tự, diễn biến) phải có hình hoặc video:

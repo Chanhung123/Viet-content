@@ -33,7 +33,7 @@ ghi_cong_bia: Ảnh minh họa: Tấn Phúc Badminton
 **Mục tiêu bài viết:**
 
 - Với người đọc: chọn đúng loại cầu, đúng tốc độ cho sân và nhóm mình trong vài phút; biết tự thử cầu tại sân; giữ ống cầu bền hơn.
-- Với doanh nghiệp: dẫn khách về shop của sân mua cầu và về `/lich-san/`, `/dao-tao/`. [[Cần bổ sung: shop sân bán cầu hãng nào, tốc độ nào, giá ống]]
+- Với doanh nghiệp: dẫn khách về shop của sân mua cầu và về `/lich-san/`, `/dao-tao/`. Shop bán cầu 88, Bamboo, Hải Yến, Yonex, 200.000 đến 400.000 đồng một ống (người dùng xác nhận 18/12/2026). Web chưa có trang shop nên không gắn link shop.
 
 **So sánh Top 10:**
 
@@ -69,14 +69,14 @@ ghi_cong_bia: Ảnh minh họa: Tấn Phúc Badminton
 - Exclude: Mới chơi cần mua những gì, tổng chi phí → bài làm chủ: A1.
 - Exclude: Cách đánh để cầu đi xa, kỹ thuật đánh cầu → cụm `ky-thuat`.
 
-**Giá trị riêng:** Bảng chọn tốc độ cầu theo nhiệt độ sân thực tế ở TP.HCM (sân mái tôn buổi trưa khác buổi tối); giải thích hai hệ số tốc độ đang bán ở Việt Nam để khỏi mua nhầm; cách thử tốc độ theo Luật BWF làm được trong 2 phút trước trận; bảng tra nhanh theo từng đối tượng người chơi; kinh nghiệm của sân về loại cầu nhóm chơi hay dùng. [[Cần bổ sung: sân có máy lạnh không, nhiệt độ trong sân buổi trưa và tối, sân và các nhóm thường dùng cầu loại nào, tốc độ mấy]]
+**Giá trị riêng:** Bảng chọn tốc độ cầu theo nhiệt độ sân thực tế ở TP.HCM (sân mái tôn buổi trưa khác buổi tối); giải thích hai hệ số tốc độ đang bán ở Việt Nam để khỏi mua nhầm; cách thử tốc độ theo Luật BWF làm được trong 2 phút trước trận; bảng tra nhanh theo từng đối tượng người chơi; kinh nghiệm của sân về loại cầu nhóm chơi hay dùng. Sân: mái tôn, không máy lạnh, nhiều quạt, trần khoảng 10 m; khách dùng cầu 88 tốc độ 76 hoặc 77 quanh năm; không có số đo nhiệt độ nên bài không ghi độ C của sân (18/12/2026).
 
-**Bản gọn đăng 17/12/2026:** đã bỏ tạm khỏi thân bài 4 chỗ chờ thông tin sân (hàng "Giá tham khảo" ở bảng mục 1; đoạn sân Tấn Phúc và kinh nghiệm tốc độ cầu ở mục 2.2; câu HLV ở mục 3.1; câu shop bán cầu ở CTA). Có thông tin thì thêm lại đúng chỗ.
+**Bổ sung 18/12/2026:** đã thêm lại 4 chỗ từng bỏ tạm khi đăng bản gọn 17/12: giá ống cầu (đoạn cuối mục 1, viết thành câu vì shop không có giá cầu nhựa), đoạn sân Tấn Phúc ở mục 2.2, cách lớp đào tạo dùng cầu cũ ở mục 3.1 và bảng mục 3, câu shop ở CTA.
 
 **Tấn Phúc đứng tên (1 đến 2 ý):**
 
-1. Tốc độ cầu nên dùng ở sân Tấn Phúc theo mùa và giờ chơi (sân mái tôn, trần cao 8 m đến 10,5 m). [[Cần bổ sung: người dùng hoặc nhân viên sân xác nhận tốc độ cầu hay dùng]]
-2. HLV lớp đào tạo dùng loại cầu nào cho học viên mới tập (cầu nhựa hay cầu lông vũ giá mềm). [[Cần bổ sung: HLV xác nhận]]
+1. Các nhóm ở sân chủ yếu dùng cầu 88 tốc độ 76 hoặc 77 quanh năm (mục 2.2, người dùng xác nhận 18/12/2026).
+2. Lớp đào tạo H&N Badminton cho học viên tập bằng cầu lông vũ cũ, đánh thực chiến mới dùng cầu mới (mục 3.1, người dùng trả lời 18/12/2026, chưa hỏi lại thầy nên không ghi tên thầy).
 
 **Mạch ý:**
 
@@ -89,7 +89,7 @@ ghi_cong_bia: Ảnh minh họa: Tấn Phúc Badminton
 7. Cầu mau gãy và bảo quản · đánh trúng lông thay vì đế, cầu khô giòn khi để nơi nóng, giữ ống đứng nơi thoáng, một số người chơi để ống cầu nơi ẩm trước khi dùng (cần nguồn) · một đoạn.
 8. Kết luận, CTA (shop sân, `/lich-san/`, `/dao-tao/`), FAQ.
 
-**Điểm nối:** mục 3 → A6 `/tin-tuc/cang-vot-cau-long-bao-nhieu-kg/` mục 4 "Thời tiết và loại cầu" (điều kiện – quyết định). Mục 5 → `/tin-tuc/kich-thuoc-san-cau-long/` (vị trí vạch cuối sân, khái niệm – ứng dụng). Mục 4 → `/tin-tuc/chia-trinh-do-cau-long/` khi bài đó đăng (khái niệm – ứng dụng). Chờ link: A1 (đồ cho người mới), bài luật về quả cầu (cụm `luat-choi`). Link hành động: `/lich-san/`, `/dao-tao/`. Sửa ngược: bài căng vợt mục 4 thêm link về bài này.
+**Điểm nối:** mục 3 → A6 `/tin-tuc/cang-vot-cau-long-bao-nhieu-kg/` mục 4 "Thời tiết và loại cầu" (điều kiện – quyết định). Mục 5 → `/tin-tuc/kich-thuoc-san-cau-long/` (vị trí vạch cuối sân, khái niệm – ứng dụng). Mục 3 → `/tin-tuc/chia-trinh-do-cau-long/` (khái niệm – ứng dụng, đã gắn 18/12/2026). Chờ link: A1 (đồ cho người mới), bài luật về quả cầu (cụm `luat-choi`). Link hành động: `/lich-san/`, `/dao-tao/`. Sửa ngược: bài căng vợt mục 4 thêm link về bài này.
 
 **Các bộ tiêu đề đề xuất:** (bộ người dùng chọn chép xuống dòng Tiêu đề SEO, Meta và `tieu_de`, `tom_tat` ở đầu file)
 
@@ -138,6 +138,8 @@ Người mới chưa đánh trúng tâm đều, nên nhiều cú chạm vào ph�
 
 Trong cầu lông vũ, lông ngỗng dày và dẻo hơn lông vịt. Quả cầu lông ngỗng vì thế bay ổn định hơn và lâu gãy hơn, nhưng giá cao hơn. Cầu lông vịt hợp với nhóm mới chuyển sang lông vũ hoặc buổi tập cần đánh nhiều cầu.
 
+Ở shop cầu lông của Sân cầu lông Tấn Phúc, một ống cầu lông vũ giá 200.000 đến 400.000 đồng. Giá chênh nhau tùy hãng: cầu 88, Bamboo, Hải Yến hay Yonex (tháng 12/2026).
+
 ::: nguon
 [Luật Cầu lông BWF, Điều 2: Quả cầu](https://worldbadminton.com/laws/documents/20170216_rulesBooklet.pdf)
 [Badminton HQ: Hướng dẫn chọn cầu lông vũ và cầu nhựa](https://badmintonhq.co.uk/pages/badminton-shuttle-buying-guide)
@@ -167,6 +169,10 @@ Thang 76, 77, 78 chưa có bảng nhiệt độ chung giữa các hãng. Các h�
 
 Sân không máy lạnh ở TP.HCM nóng gần như quanh năm, nên quả cầu 76 hoặc Yonex số 2 là điểm bắt đầu hợp lý. Sân máy lạnh thì xem nhiệt kế: dưới 28°C dùng 77 hoặc Yonex số 3. Nhóm chơi cả buổi trưa lẫn buổi tối nên để sẵn hai ống khác tốc độ, vì nhiệt độ hai buổi chênh nhau rõ.
 
+Sân cầu lông Tấn Phúc lợp mái tôn và không có máy lạnh. Sân làm mát bằng nhiều quạt, trần cao khoảng 10 m. Theo kinh nghiệm của Tấn Phúc Badminton, các nhóm chơi ở sân chủ yếu dùng cầu 88. Ống hay được chọn là tốc độ 76 hoặc 77, và khách giữ loại này quanh năm.
+
+Nếu nhóm bạn chơi buổi trưa mà cầu hay vượt biên ngang, ống 76 là lựa chọn an toàn hơn ống 77.
+
 **Mẹo nhớ:** trời càng nóng, số trên ống cầu càng nhỏ.
 
 Nhiệt độ còn làm cước mềm và chùng nhanh hơn. Vì vậy nhiều người chỉnh [mức căng vợt theo thời tiết và loại cầu](/tin-tuc/cang-vot-cau-long-bao-nhieu-kg/) cùng lúc với việc đổi tốc độ cầu.
@@ -178,11 +184,11 @@ Nhiệt độ còn làm cước mềm và chùng nhanh hơn. Vì vậy nhiều n
 
 ## 3. Chọn quả cầu lông cho từng đối tượng người chơi
 
-Mỗi nhóm người chơi đánh với lực, tần suất và mục đích khác nhau, nên cách chọn cũng khác. Bảng dưới tính cho sân không máy lạnh ở TP.HCM; sân máy lạnh thì tăng tốc độ lên một số.
+Mỗi nhóm người chơi đánh với lực, tần suất và mục đích khác nhau, nên cách chọn cũng khác. Chưa rõ nhóm mình ở mức nào, bạn đọc [cách chia trình độ cầu lông và tự đánh giá](/tin-tuc/chia-trinh-do-cau-long/). Bảng dưới tính cho sân không máy lạnh ở TP.HCM; sân máy lạnh thì tăng tốc độ lên một số.
 
 | Người chơi | Loại cầu | Tốc độ | Lý do chính |
 |22|26|22|30|
-| Người mới tập | Cầu nhựa hoặc cầu lông vịt | Nhựa nắp xanh lá, lông vũ 76 | Đánh lệch tâm nhiều, cầu nhựa không gãy |
+| Người mới tập | Cầu nhựa, cầu lông vũ cũ hoặc lông vịt | Nhựa nắp xanh lá, lông vũ 76 | Đánh lệch tâm nhiều, cầu nhựa không gãy |
 | Nhóm phong trào chơi đều | Cầu lông vũ (vịt hoặc ngỗng) | 76 hoặc Yonex số 2 | Đường bay giống cầu giao lưu |
 | Trẻ em, người lớn tuổi | Cầu nhựa | Theo nhiệt độ sân | Bền, không phải thay cầu giữa buổi |
 | Đánh ngoài trời | Cầu nhựa | Nắp xanh lá hoặc xanh dương | Gió và nền xi măng làm lông vũ gãy nhanh |
@@ -191,6 +197,8 @@ Mỗi nhóm người chơi đánh với lực, tần suất và mục đích kh�
 ### 3.1. Người mới tập
 
 Người mới cần đánh thật nhiều cú để quen tay, chưa cần quả cầu bay chuẩn. Một ống cầu nhựa dùng được nhiều buổi. Cầu lông vũ thì có thể gãy lông sau vài cú đánh lệch. Khi đã đánh trúng đế đều và muốn ra giao lưu, bạn chuyển sang cầu lông vịt rồi đến lông ngỗng.
+
+Lớp đào tạo H&N Badminton tại Sân cầu lông Tấn Phúc làm theo cách khác. Học viên tập kỹ thuật bằng cầu lông vũ đã dùng cũ, không dùng cầu mới. Cầu cũ vẫn bay theo kiểu lông vũ, nên tay quen đúng điểm rơi mà không tốn ống mới. Khi đánh thực chiến, học viên mới chuyển sang cầu mới để quen đường bay của quả cầu chuẩn.
 
 ### 3.2. Nhóm chơi phong trào
 
@@ -281,7 +289,7 @@ Không khí TP.HCM vốn ẩm, nên ống cầu để trong nhà ít khi bị kh
 - **Thử trước khi dùng:** đánh thấp tay từ cuối sân, cầu rơi quanh vạch giao cầu dài đôi là đúng tốc độ.
 - **Giữ cầu bền:** tránh nắng và cốp xe, đậy kín ống, rút cầu bằng đế.
 
-Bạn có thể [xem lịch và đặt sân tại Tấn Phúc Badminton](/lich-san/) để thử ống cầu mới ngay trên sân thảm, hoặc tham gia [lớp đào tạo cầu lông của Sân cầu lông Tấn Phúc](/dao-tao/) để được HLV hướng dẫn từ cách cầm vợt đến cách chọn đồ.
+Shop cầu lông ngay tại Sân cầu lông Tấn Phúc có bán cầu 88, Bamboo, Hải Yến và Yonex. Bạn có thể [xem lịch và đặt sân tại Tấn Phúc Badminton](/lich-san/) rồi thử ống cầu mới trên sân thảm. Nếu mới bắt đầu, bạn có thể học ở [lớp đào tạo H&N Badminton tại Sân cầu lông Tấn Phúc](/dao-tao/). Thầy hướng dẫn từ cách cầm vợt đến cách chọn cầu, chọn vợt.
 
 ## Thắc mắc thường gặp
 

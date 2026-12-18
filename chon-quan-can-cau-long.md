@@ -32,7 +32,7 @@ ghi_cong_bia: Ảnh minh họa: Tấn Phúc Badminton
 **Mục tiêu bài viết:**
 
 - Với người đọc: biết chọn đúng loại và độ dày quấn cán trong một lần mua, biết lúc nào thay.
-- Với doanh nghiệp: kéo người đọc về đặt sân và lớp đào tạo tại Tấn Phúc Badminton. [[Cần bổ sung: sân có bán quấn cán hoặc quấn hộ không, giá bao nhiêu]]
+- Với doanh nghiệp: kéo người đọc về đặt sân và lớp đào tạo tại Tấn Phúc Badminton. Shop tại sân bán quấn VS, Yonex, quấn cán vải (Claude hiểu là quấn khăn), 10.000 đồng một quấn đến khoảng 100.000 đồng cuộn lớn, quấn hộ miễn phí (người dùng xác nhận 18/12/2026, đã thêm ở mục 6). Web chưa có trang shop nên không gắn link shop.
 
 **So sánh Top 10:**
 
@@ -234,6 +234,8 @@ Muốn cán to hơn, bạn chồng mép rộng hơn, tới nửa bề rộng cu�
 
 **Mẹo nhớ:** luôn quấn từ dưới lên. Quấn từ trên xuống thì mép quấn dễ bị tay đẩy bung ra.
 
+Nếu không muốn tự quấn, bạn mua quấn ở shop cầu lông ngay tại Sân cầu lông Tấn Phúc. Shop có quấn cán VS, Yonex và quấn khăn vải, giá từ 10.000 đồng một quấn. Người thay thường xuyên có thể mua cuộn lớn, khoảng 100.000 đồng (tháng 12/2026). Nhân viên shop quấn hộ miễn phí, không lấy thêm tiền công.
+
 !anh /img/tin-tuc/vot-cau-long-vua-quan-can.jpg?v=1 | Cán vợt cầu lông vừa quấn xong lớp quấn mỏng màu tím, đầu cuộn dán băng keo ở cổ cán | Quấn xong, mép quấn phẳng, không có chỗ hở | Ảnh minh họa: Tấn Phúc Badminton | 480
 
 ::: nguon
@@ -249,7 +251,7 @@ Muốn cán to hơn, bạn chồng mép rộng hơn, tới nửa bề rộng cu�
 - **Theo sức khỏe:** hay đau khuỷu tay, cổ tay thì chọn cán dày và êm hơn.
 - **Lịch thay:** chơi vài buổi mỗi tuần ở Việt Nam thì thay quấn mỏng sau 1 đến 2 tuần.
 
-Quấn xong, bạn có thể [xem lịch và đặt sân tại Tấn Phúc Badminton](/lich-san/) để thử cán mới. Muốn học cầm vợt đúng, bạn xem [lớp đào tạo cầu lông của Sân cầu lông Tấn Phúc](/dao-tao/). Mới bắt đầu đánh trận thì bạn đọc thêm [cách tính điểm trong cầu lông](/tin-tuc/cach-tinh-diem-trong-cau-long/).
+Quấn xong, bạn có thể [xem lịch và đặt sân tại Tấn Phúc Badminton](/lich-san/) để thử cán mới. Muốn học cầm vợt đúng, bạn xem [lớp đào tạo H&N Badminton tại Sân cầu lông Tấn Phúc](/dao-tao/). Mới bắt đầu đánh trận thì bạn đọc thêm [cách tính điểm trong cầu lông](/tin-tuc/cach-tinh-diem-trong-cau-long/).
 
 ## Thắc mắc thường gặp
 

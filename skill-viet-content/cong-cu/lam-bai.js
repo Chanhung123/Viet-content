@@ -148,7 +148,14 @@ const chenMucLuc = (html, che) => { const i = html.indexOf('<h2'); return i < 0 
 
 // ---------- Bản Google Docs ----------
 const thanDocs = chenMucLuc(dung(than, 'docs'), 'docs');
-const docs = `<html>\n<head><meta charset="utf-8"><title>${esc(tt.tieu_de)}</title></head>\n<body>\n\n<p><b>THÔNG TIN DÀN Ý (dành cho biên tập, xóa phần này trước khi đăng)</b></p>\n\n${dung(danY, 'docs')}\n\n<hr>\n\n<h1>${noiDong(dongH1)}</h1>\n\n${thanDocs}\n\n</body>\n</html>\n`;
+// Tiêu đề, meta, đường dẫn lấy từ khối --- đầu bài (dàn ý không chép lại)
+const soKyTu = t => [...t].length;
+const dauDocs = [
+  `<p><b>Tiêu đề SEO và H1 (${soKyTu(tt.tieu_de)} ký tự, nên dưới 60):</b> ${noiDong(tt.tieu_de)}</p>`,
+  `<p><b>Meta description (${soKyTu(tt.tom_tat)} ký tự, nên 150 đến 160):</b> ${noiDong(tt.tom_tat)}</p>`,
+  `<p><b>Đường dẫn:</b> /tin-tuc/${tt.duong_dan}/${tt.chu_de ? ` · <b>Chủ đề:</b> ${tt.chu_de}` : ''}</p>`
+].join('\n');
+const docs = `<html>\n<head><meta charset="utf-8"><title>${esc(tt.tieu_de)}</title></head>\n<body>\n\n<p><b>THÔNG TIN DÀN Ý (dành cho biên tập, xóa phần này trước khi đăng)</b></p>\n\n${dauDocs}\n\n${dung(danY, 'docs')}\n\n<hr>\n\n<h1>${noiDong(dongH1)}</h1>\n\n${thanDocs}\n\n</body>\n</html>\n`;
 const fileDocs = path.join(path.dirname(path.resolve(fileBai)), tt.duong_dan + '.html');
 fs.writeFileSync(fileDocs, docs);
 console.log('Đã ghi bản Docs: ' + fileDocs);

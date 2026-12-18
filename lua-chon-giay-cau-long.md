@@ -33,7 +33,7 @@ ghi_cong_bia: Ảnh minh họa: Tấn Phúc Badminton
 **Mục tiêu bài viết:**
 
 - Với người đọc: biết 3 điểm cần xem trên giày, tự đo chân, tự thử giày ở cửa hàng trong 5 phút.
-- Với doanh nghiệp: kéo người đọc về đặt sân và lớp đào tạo tại Tấn Phúc Badminton. [[Cần bổ sung: shop cầu lông tại sân có bán giày không, hãng nào, tầm giá, có cho thử giày trên sân không]]
+- Với doanh nghiệp: kéo người đọc về đặt sân và lớp đào tạo tại Tấn Phúc Badminton. Shop tại sân bán giày Yonex, Li-Ning (và một hãng người dùng gõ "kumhoo", chờ xác nhận có phải Kumpoo, chưa đưa vào bài), 700.000 đến 4.000.000 đồng, khách thử cỡ và thử trên thảm sân (người dùng xác nhận 18/12/2026, đã thêm ở mục 6). Web chưa có trang shop nên không gắn link shop.
 
 **So sánh Top 10:**
 
@@ -210,7 +210,9 @@ Ba điểm ở trên áp dụng cho mọi người. Mỗi nhóm người chơi c
 | Chân bè, mu dày | Mẫu bản rộng (Wide) | Không phải tăng cỡ, gót vẫn ôm |
 | Trẻ em đi học lớp | Vừa chân hiện tại, dư ít | Giày rộng nhiều để "lớn lên đi tiếp" làm trẻ trượt trong giày |
 
-Mặt sân cũng ảnh hưởng tới đế giày. Sân cầu lông Tấn Phúc trải thảm ALITE trên 15 sân. Giày đế cao su non bám tốt trên loại thảm này. [[Cần bổ sung: shop cầu lông tại sân có bán giày không, hãng nào, có cho thử trên sân không]]
+Mặt sân cũng ảnh hưởng tới đế giày. Sân cầu lông Tấn Phúc trải thảm ALITE trên 15 sân. Giày đế cao su non bám tốt trên loại thảm này.
+
+Shop cầu lông ngay tại Sân cầu lông Tấn Phúc có bán giày, chủ yếu của Yonex và Li-Ning. Giá từ 700.000 đến 4.000.000 đồng tùy mẫu (tháng 12/2026). Bạn được thử cỡ và chạy thử ngay trên thảm, đúng mặt sân sẽ chơi.
 
 ::: nguon
 [Central Sports: chơi 3 buổi mỗi tuần trở lên nên có 2 đôi thay nhau (tiếng Anh)](https://centralsports.co.uk/pages/badminton-shoes-buying-guide)
@@ -254,7 +256,7 @@ Giày cầu lông chỉ nên mang trong sân. Đi ngoài đường làm đế m�
 - **Thử 5 bước trước khi trả tiền:** bước dài lên trước là bước dễ lộ giày chật nhất. Ngón chân chạm mũi giày thì đổi cỡ.
 - **Kiểm tra giày mỗi tháng:** đệm thường hỏng trước đế. Thấy đau gót sau buổi chơi là lúc lấy giày ra soát lại.
 
-Có giày vừa chân, bạn có thể [xem lịch và đặt sân tại Tấn Phúc Badminton](/lich-san/) để chạy thử. Muốn học bước lên lưới đúng cách, bạn có thể vào [lớp đào tạo cầu lông của Sân cầu lông Tấn Phúc](/dao-tao/).
+Có giày vừa chân, bạn có thể [xem lịch và đặt sân tại Tấn Phúc Badminton](/lich-san/) để chạy thử. Muốn học bước lên lưới đúng cách, bạn có thể vào [lớp đào tạo H&N Badminton tại Sân cầu lông Tấn Phúc](/dao-tao/).
 
 ## Thắc mắc thường gặp
 

@@ -1,9 +1,10 @@
 ---
-tieu_de: Chia trình độ cầu lông: Y, TB, TB+, Khá là gì và cách tự đánh giá
+tieu_de: Chia trình độ cầu lông: Y, TB, TB+, Khá và cách tự đánh giá
 duong_dan: chia-trinh-do-cau-long
 ngay: 2026-12-13
 tom_tat: Cách chia trình độ cầu lông phong trào ở Việt Nam: Y, TB-, TB, TB+, Khá, bán chuyên nghĩa là gì, cách tự đánh giá trình mình và khai trình khi đi giao lưu.
-anh_bia: /img/tin-tuc/chia-trinh-do-cau-long.jpg
+chu_de: luat-choi, nguoi-moi
+anh_bia: /img/tin-tuc/chia-trinh-do-cau-long.jpg?v=1
 ghi_cong_bia: Ảnh minh họa: Tấn Phúc Badminton
 ---
 **Từ khóa chính:** chia trình độ cầu lông
@@ -32,7 +33,7 @@ ghi_cong_bia: Ảnh minh họa: Tấn Phúc Badminton
 **Mục tiêu bài viết:**
 
 - Với người đọc: hiểu các ký hiệu, tự đánh giá bằng một bài thử 20 phút, khai trình đúng.
-- Với doanh nghiệp: kéo người chơi đến đặt sân giao lưu và vào lớp đào tạo theo trình. [[Cần bổ sung: lớp đào tạo của sân chia theo trình nào (cơ bản, nâng cao...), sân có tổ chức giao lưu hoặc ghép kèo theo trình không]]
+- Với doanh nghiệp: kéo người chơi đến đặt sân giao lưu và vào lớp đào tạo theo trình. Lớp H&N Badminton có cơ bản, nâng cao, trẻ em, người lớn, kèm 1:1 (đã thêm ở mục 7); sân có nhóm Zalo, Facebook cho khách vãng lai, giải nội bộ cuối năm và giải thiếu nhi mùa hè (đã thêm ở mục 6). Người dùng xác nhận 18/12/2026.
 
 **So sánh Top 10:**
 
@@ -108,7 +109,7 @@ Ký hiệu chỉ là nhãn. Muốn xếp đúng, bạn cần biết mỗi bậc 
 
 ### 3.1. Trình Y (Yếu) và người mới chơi
 
-Người mới chơi chưa nắm luật, chủ yếu đánh qua lại cho vui. Lên trình Y khi bạn đã biết luật và đánh theo luật được một thời gian. Cầu chậm thì đỡ được, nhưng chưa giữ được nhịp dài.
+Người mới chơi chưa nắm luật, chủ yếu đánh qua lại cho vui. Lên trình Y khi bạn đã nắm [luật và cách tính điểm](/tin-tuc/cach-tinh-diem-trong-cau-long/) và đánh theo luật được một thời gian. Cầu chậm thì đỡ được, nhưng chưa giữ được nhịp dài.
 
 Ví dụ: Lan chơi được 2 tháng, biết đếm điểm và đứng đúng ô giao cầu. Gặp cầu cao sâu về cuối sân, Lan thường đánh hụt hoặc trả cầu ngắn. Lan đang ở trình Y.
 
@@ -118,7 +119,7 @@ Ví dụ: Lan chơi được 2 tháng, biết đếm điểm và đứng đúng 
 
 Theo Xứ Thể Thao, người TB- đỡ được giao cầu và di chuyển ổn. Khi đánh đôi, họ giữ được nhịp 10 đến 15 pha. Người viết bài trên acprobs nói bậc này hay dùng "trick" (đòn lừa) thay cho kỹ thuật chắc.
 
-[[Cần bổ sung: chèn HÌNH 3 trinh-y-va-tb-cau-long.jpg khi người dùng gửi ảnh Gemini]]
+!anh /img/tin-tuc/trinh-y-va-tb-cau-long.jpg?v=1 | Người mới chơi trình Y và người chơi trình TB đánh cầu trên sân | Khác biệt giữa trình Y và trình TB nằm ở tư thế và độ ổn định | Ảnh minh họa: Tấn Phúc Badminton
 
 ### 3.3. Trình TB (Trung bình)
 
@@ -211,7 +212,9 @@ Bài thử ở mục 5 cho bạn một con số để khai. Phần còn lại l�
 - **Nghỉ lâu thì hạ bậc:** Xứ Thể Thao khuyên nghỉ trên 6 tháng thì khai thấp hơn một bậc. Sau vài buổi bạn đánh giá lại.
 - **Đánh giá bằng người lạ:** CabaSports gợi ý giao lưu nhiều sân và đứng cặp với người giỏi để so. Gặp càng nhiều người, bạn xếp mình càng đúng.
 
-[[Cần bổ sung: chèn HÌNH 6 giao-luu-cau-long-theo-trinh.jpg khi người dùng gửi ảnh ChatGPT]]
+!anh /img/tin-tuc/giao-luu-cau-long-theo-trinh.jpg?v=1 | Chủ kèo hỏi trình và xếp cặp cho người chơi giao lưu cầu lông | Báo trình với chủ kèo trước ván đầu để được xếp cặp hợp lý | Ảnh minh họa: Tấn Phúc Badminton
+
+Sân cầu lông Tấn Phúc có nhóm Zalo và nhóm Facebook cho khách vãng lai tìm kèo giao lưu. Đến sân một mình, bạn vào nhóm để tìm kèo đúng trình thay vì đứng chờ ghép. Sân còn tổ chức giải nội bộ vào cuối năm, mùa hè có giải riêng cho thiếu nhi học lớp.
 
 Trình còn ảnh hưởng tới tiền cầu. Theo CabaSports (01/2025), nhóm TB đến TB+ dùng khoảng 1 ống cầu cho 2 giờ. Nhóm TBK đến Khá dùng 2 đến 3 ống, vì cầu đập mạnh nhanh hỏng hơn.
 
@@ -221,7 +224,7 @@ Trình còn ảnh hưởng tới tiền cầu. Theo CabaSports (01/2025), nhóm 
 | TB+ đến TBK | Khoảng 1,5 ống |
 | TBK đến Khá | Khoảng 2 đến 3 ống |
 
-Ống cầu nhóm TB trở lên hay dùng có giá khoảng 250.000 đến 300.000 đồng (CabaSports, 01/2025). Vì vậy kèo trình cao thường thu mỗi người nhiều hơn kèo trình thấp.
+Ống cầu nhóm TB trở lên hay dùng có giá khoảng 250.000 đến 300.000 đồng (CabaSports, 01/2025). Vì vậy kèo trình cao thường thu mỗi người nhiều hơn kèo trình thấp. Mỗi nhóm hợp loại cầu nào có trong bài [cách chọn quả cầu lông cho từng người chơi](/tin-tuc/chon-qua-cau-long/).
 
 ::: nguon
 [CabaSports: Trình là gì? Mà là trình ai chấm? Chi phí vãng lai bao nhiêu là phù hợp? (18/01/2025)](https://cabasports.vn/goc-chia-se/26353/)
@@ -242,7 +245,7 @@ Mỗi bậc có một điểm nghẽn riêng. Tập đúng điểm nghẽn giúp
 
 Từ Y lên TB, phần lớn người chơi vướng ở kỹ thuật sai từ đầu. Cầm vợt sai hay đánh bằng cổ tay quá nhiều sẽ khó sửa về sau. Học với huấn luyện viên vài tháng đầu giúp bạn tránh phải tập lại.
 
-[[Cần bổ sung: thông tin thật về lớp đào tạo của Tấn Phúc Badminton (lớp theo trình, số buổi mỗi tuần, khung giờ) để lồng vào đoạn này]]
+Lớp đào tạo H&N Badminton tại Sân cầu lông Tấn Phúc chia hai trình độ. Lớp cơ bản dành cho người chưa từng chơi hoặc mới bắt đầu. Lớp nâng cao dành cho người đã biết chơi và muốn lên trình. Có lớp trẻ em, lớp người lớn và kèm 1:1 khi cần sửa kỹ từng động tác.
 
 ::: nguon
 [Vụt: Trình độ khi chơi cầu lông, bạn đang ở mức nào? (23/08/2026)](https://www.vutcaulong.com/blog/trinh-do-khi-choi-cau-long)
@@ -256,7 +259,7 @@ Từ Y lên TB, phần lớn người chơi vướng ở kỹ thuật sai từ �
 - **Tự thử trước khi khai:** đếm nhịp cầu 5 pha, xét 4 yếu tố rồi lấy mức thấp nhất. Phân vân thì khai thấp, vào sân đánh tốt hơn thì ai cũng vui.
 - **Tập đúng điểm nghẽn:** mỗi bậc nghẽn ở một chỗ. Người TB- nên tập trái tay trước khi tập đập.
 
-Bạn có thể [xem lịch và đặt sân tại Tấn Phúc Badminton](/lich-san/) để làm bài thử ở mục 5 cùng bạn bè. Muốn lên trình có lộ trình, bạn xem [lớp đào tạo cầu lông của Sân cầu lông Tấn Phúc](/dao-tao/).
+Bạn có thể [xem lịch và đặt sân tại Tấn Phúc Badminton](/lich-san/) để làm bài thử ở mục 5 cùng bạn bè. Muốn lên trình có lộ trình, bạn học ở [lớp đào tạo H&N Badminton tại Sân cầu lông Tấn Phúc](/dao-tao/).
 
 ## Thắc mắc thường gặp
 

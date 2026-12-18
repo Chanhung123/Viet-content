@@ -34,7 +34,20 @@ Nguồn: `GHI-NHO-DU-AN.md`, mục "Thông tin thật về sân".
 - Có shop cầu lông, quầy nước, nhà gỗ bán nước.
 - Trần cao 8 m đến 10,5 m. Thảm in chữ ALITE.
 
+### Bổ sung 18/12/2026 (người dùng trả lời phiếu `PHIEU-THONG-TIN-SAN.md`, xem chi tiết ở đó)
+- Không máy lạnh, dùng nhiều quạt, mái tôn, trần cao khoảng 10 m. Không có số đo nhiệt độ: không ghi độ C trong bài.
+- **Shop tại sân** (web chưa có trang shop, mục shop ở chân trang ghi "Sắp có": không gắn link shop):
+  - Vợt: Yonex, Li-Ning, Victor, VS...; vài trăm nghìn đến vài triệu đồng; khách được đánh thử trực tiếp trên sân.
+  - Quả cầu: cầu 88, Bamboo, Hải Yến, Yonex; 200.000 đến 400.000 đồng một ống. Khách thường dùng cầu 88, tốc độ 76 hoặc 77, quanh năm không đổi.
+  - Giày: chủ yếu Yonex, Li-Ning, thêm Kumpoo (chưa xác nhận chính tả); 700.000 đến 4.000.000 đồng; thử size và thử trên sân.
+  - Quấn cán: VS, Yonex, quấn cán vải; 10.000 đồng một quấn đến khoảng 100.000 đồng cuộn lớn. Quấn hộ miễn phí.
+  - Cước: có bảng giá (chờ người dùng gửi), giá đã gồm công căng. Căng nhanh nhất khoảng 20 phút, chậm nhất lấy hôm sau. Khách tự chọn mức căng hoặc nhờ nhân viên tư vấn.
+  - Cho thuê vợt khoảng 40.000 đồng một lần.
+- **Lớp đào tạo:** gọi là "lớp đào tạo H&N Badminton tại Sân cầu lông Tấn Phúc". Cơ bản, nâng cao, lớp trẻ em, người lớn, kèm 1:1 (tính theo giờ). Lịch, học phí, số điện thoại, lý lịch thầy Hiệp, thầy Nhựt: chỉ dẫn link `/dao-tao/`, không chép vào bài. Lúc tập dùng cầu lông vũ cũ, đánh thực chiến dùng cầu mới. Người mới được thầy và nhân viên shop tư vấn theo nhu cầu (không có lời khuyên chung).
+- **Giao lưu:** có nhóm Zalo và nhóm Facebook cho khách vãng lai tìm nhóm (chờ link). Giải nội bộ thường vào cuối năm; mùa hè có giải cho thiếu nhi học lớp.
+- Lời "Tấn Phúc đứng tên" bài A3 (thứ tự đọc tem vợt) đã được người dùng đồng ý.
+
 ## Còn chờ người dùng xác nhận
-- Shop có bán vợt, giày, quấn cán không; hãng, giá; có quấn cán, căng vợt hộ không.
-- Lớp đào tạo: chia theo trình độ không, HLV là ai (để đứng tên bài kỹ thuật, sức khỏe).
-- Sân có tổ chức giao lưu, giải đấu không.
+- Ảnh vợt, bảng giá cước, giá vài mẫu vợt (cho A4), link nhóm Zalo, Facebook.
+- Câu chuyện thật về căng vợt sai (bài căng vợt mục 6).
+- Hãng giày "kumhoo" có phải Kumpoo không.

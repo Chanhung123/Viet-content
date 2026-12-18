@@ -15,7 +15,7 @@ Không làm lại bản đồ cụm, không tự mở bài mới ngoài hồ sơ
 ## Các bước
 
 ### 1. Ý định tìm kiếm
-Tách ba loại căn cứ: **thị trường** (cách người chơi hỏi, kinh nghiệm của sân, điều người dùng nói), **quan sát** (Google, Search Console, nguồn đã đọc), **suy luận của Claude** (ghi chỗ chưa chắc). Chốt một câu: "Người tìm muốn nhận được … để …". Không mặc định từ khóa ngắn là cần định nghĩa: có thể họ muốn xem danh sách lựa chọn, giá, so sánh, luật, cách xử lý.
+Tách ba loại căn cứ: **thị trường** (cách người chơi hỏi, kinh nghiệm của sân, điều người dùng nói), **quan sát** (Google, Search Console, nguồn đã đọc), **suy luận của Claude** (ghi chỗ chưa chắc). Chốt một câu, ghi ở dòng "Muốn nhận được" của mục "Người đọc và ý định": "… để …". Không mặc định từ khóa ngắn là cần định nghĩa: có thể họ muốn xem danh sách lựa chọn, giá, so sánh, luật, cách xử lý.
 
 ### 2. Loại bài và cách triển khai
 Chọn một trục chính theo nhiệm vụ bài:
@@ -58,6 +58,7 @@ Lấy từ hồ sơ cụm (giữ lời hỏi và nhãn (tìm)/(suy)); mở rộn
 ### 8. Tiêu đề và Meta
 Đề xuất **3 đến 5 bộ** Tiêu đề SEO + H1 + Meta, cùng ý định và cùng bài, khác nhau thật (góc lợi ích, câu hỏi giải quyết, mức hỗ trợ quyết định), không chỉ đảo chữ. Mỗi bộ ghi nấc chính trong hành trình: Định hướng / Chọn / Chứng minh / Đánh giá / Hành động. Bộ khuyến nghị đặt đầu.
 - Tiêu đề SEO dưới 60 ký tự, rõ, gọn theo truy vấn.
+- Bộ người dùng chọn: chép tiêu đề vào `tieu_de`, meta vào `tom_tat` ở khối `---` đầu file, ghi "(đã chọn)" cạnh bộ đó. Không chép thêm dòng Tiêu đề SEO, Meta, URL vào dàn ý.
 - Meta 150 đến 160 ký tự: một câu móc vào băn khoăn của người tìm, một câu nói giá trị họ nhận. Đa dạng cách móc, không để mọi bộ mở bằng câu hỏi, không mở bằng "Bài viết…", không hứa quá nội dung.
 
 ## Điểm dừng hỏi người dùng (một lần)

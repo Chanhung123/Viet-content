@@ -2,7 +2,7 @@
 
 Bạn chỉ cần làm 3 hình ChatGPT/Gemini (hình 1, 3, 6), bỏ vào thư mục `Viet content` rồi báo Claude. Hình 2, 4, 5 Claude tự vẽ.
 
-### HÌNH 1: Ảnh bìa, nhóm giao lưu đánh đôi
+### HÌNH 1: Ảnh bìa, nhóm giao lưu đánh đôi (ĐÃ XONG 18/12/2026, gốc `hinh-trinh-do/goc-chia-trinh-do-cau-long.png`, cắt 1,91:1)
 - Antigravity (ngày 15/12/2026): đã tạo anh-moi/chia-trinh-do-cau-long.png, 1 lần thử, đạt
 - Ai làm: ChatGPT
 - Khung: ngang 16:9 (ảnh bìa 1200 x 628)
@@ -20,7 +20,7 @@ Bạn chỉ cần làm 3 hình ChatGPT/Gemini (hình 1, 3, 6), bỏ vào thư m�
 - Alt: Thang chia trình độ cầu lông phong trào từ Y, TB đến Khá và bán chuyên
 - Chú thích: Các bậc trình phổ biến, đi từ thấp lên cao.
 
-### HÌNH 3: Người mới và người trình TB, đặt ở mục 3
+### HÌNH 3: Người mới và người trình TB, đặt ở mục 3 (ĐÃ XONG 18/12/2026, ghép nhãn bằng `hinh-trinh-do/a3.html`, xử lý bằng `hinh-trinh-do/xu-ly.ps1`)
 - Antigravity (ngày 15/12/2026): đã tạo anh-moi/trinh-y-va-tb-cau-long.png, 2 lần thử, đạt
 - Ai làm: Gemini
 - Khung: ngang 16:9
@@ -46,7 +46,7 @@ Bạn chỉ cần làm 3 hình ChatGPT/Gemini (hình 1, 3, 6), bỏ vào thư m�
 - Alt: Bốn yếu tố chia trình độ cầu lông, trình thật là mức thấp nhất
 - Chú thích: Trình của bạn là bậc thấp nhất trong 4 yếu tố.
 
-### HÌNH 6: Chủ kèo xếp cặp, đặt ở mục 6
+### HÌNH 6: Chủ kèo xếp cặp, đặt ở mục 6 (ĐÃ XONG 18/12/2026, gốc `hinh-trinh-do/goc-giao-luu-cau-long-theo-trinh.png`)
 - Antigravity (ngày 15/12/2026): đã tạo anh-moi/giao-luu-cau-long-theo-trinh.png, 1 lần thử, đạt
 - Ai làm: ChatGPT (hết lượt thì dùng Gemini)
 - Khung: ngang 16:9
