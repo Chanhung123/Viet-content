@@ -16,7 +16,7 @@ Người dùng có Claude Pro và Gemini Pro (Google AI Pro). Claude làm phần
 Người dùng gửi kết quả cho Claude. Claude đối chiếu với nguồn rồi mới sửa, không chép nguyên.
 
 ## Bước 2: phiếu đặt hình
-Đánh dấu chỗ đặt hình trong bài. Lưu phiếu thành `Desktop\Viet content\<duong-dan>-phieu-hinh.md` và tóm tắt cho người dùng. Phiếu không cần chép lại quy chuẩn chung (bối cảnh sân, không chữ, câu lệnh soát): Antigravity đã đọc trong `QUY-CHUAN-ANH.md`. Cuối tóm tắt nhắc người dùng: mở Antigravity, gõ `/lam-hinh <tên bài>`. Mỗi hình một mục:
+Đánh dấu chỗ đặt hình trong bài. Lưu phiếu thành `Desktop\Viet content\bai-viet\<duong-dan>\<duong-dan>-phieu-hinh.md` và tóm tắt cho người dùng. Phiếu không cần chép lại quy chuẩn chung (bối cảnh sân, không chữ, câu lệnh soát): Antigravity đã đọc trong `QUY-CHUAN-ANH.md`. Cuối tóm tắt nhắc người dùng: mở Antigravity, gõ `/lam-hinh <tên bài>`. Mỗi hình một mục:
 
 ```
 ### HÌNH 3: <nội dung>, đặt ở mục <số>
@@ -39,8 +39,8 @@ Người dùng gửi kết quả cho Claude. Claude đối chiếu với nguồn
 - Mỗi bài khoảng 4 đến 8 hình, rải đều, khoảng 300 chữ một hình. Câu lệnh viết thật cụ thể để khỏi vẽ lại tốn lượt.
 
 ## Bước 4: xử lý hình người dùng gửi
-- Người dùng nói "đã có hình bài <tên>": đọc các dòng "Antigravity (...)" trong phiếu, xem ảnh trong `anh-moi/` (ảnh người dùng tự bỏ vào thư mục bài hoặc gửi trong chat cũng xử lý như vậy). Ảnh lỗi thì ghi rõ chỗ sửa vào phiếu dưới hình đó ("- Claude: làm lại, <lỗi>"), nhắn người dùng gõ lại `/lam-hinh`. Ảnh đạt thì xử lý như dưới, chuyển ảnh gốc từ `anh-moi/` sang thư mục hình của bài (`goc-<tên>.png`) và ghi "ĐÃ XONG" vào tiêu đề hình trong phiếu. Kiểm tra chi tiết: vợt cầu lông không phải vợt tennis, quả cầu lông đúng hình, tay đủ ngón, không có chữ lạ.
-- Ảnh Gemini (và có thể cả ảnh Antigravity) có dấu ngôi sao 4 cánh mờ ở góc dưới phải, luôn soi góc này: cắt bỏ phần đáy ảnh (người dùng gửi lần đầu 11/12/2026). Ảnh .webp thì cho Chrome chạy ẩn chụp lại thành PNG rồi chỉnh bằng `hinh-kich-thuoc-san/chinh-anh.ps1` (sáng, tương phản, màu, cắt khung, nén JPEG).
+- Người dùng nói "đã có hình bài <tên>": đọc các dòng "Antigravity (...)" trong phiếu, xem ảnh trong `anh-moi/` (ảnh người dùng tự bỏ vào thư mục bài hoặc gửi trong chat cũng xử lý như vậy). Ảnh lỗi thì ghi rõ chỗ sửa vào phiếu dưới hình đó ("- Claude: làm lại, <lỗi>"), nhắn người dùng gõ lại `/lam-hinh`. Ảnh đạt thì xử lý như dưới, chuyển ảnh gốc từ `anh-moi/` sang thư mục hình của bài `bai-viet/<duong-dan>/hinh/goc-<tên>.png`, ảnh thành phẩm sang `bai-viet/<duong-dan>/` và ghi "ĐÃ XONG" vào tiêu đề hình trong phiếu. Kiểm tra chi tiết: vợt cầu lông không phải vợt tennis, quả cầu lông đúng hình, tay đủ ngón, không có chữ lạ.
+- Ảnh Gemini (và có thể cả ảnh Antigravity) có dấu ngôi sao 4 cánh mờ ở góc dưới phải, luôn soi góc này: cắt bỏ phần đáy ảnh (người dùng gửi lần đầu 11/12/2026). Ảnh .webp thì cho Chrome chạy ẩn chụp lại thành PNG rồi chỉnh bằng `cong-cu-anh/chinh-anh.ps1` (sáng, tương phản, màu, cắt khung, nén JPEG).
 - Ghép chữ tiếng Việt theo `viet-bai.md` mục 5. Đổi tên theo phiếu.
 - Nén: rộng khoảng 1200 px (ảnh dọc 800 px), dưới khoảng 150 KB. Ghi công "Ảnh minh họa: Tấn Phúc Badminton".
 - Chèn dòng `!anh` với alt và chú thích theo phiếu, đặt ngay cạnh đoạn liên quan.

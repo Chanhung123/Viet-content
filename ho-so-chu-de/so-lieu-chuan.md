@@ -34,7 +34,7 @@ Nguồn: `GHI-NHO-DU-AN.md`, mục "Thông tin thật về sân".
 - Có shop cầu lông, quầy nước, nhà gỗ bán nước.
 - Trần cao 8 m đến 10,5 m. Thảm in chữ ALITE.
 
-### Bổ sung 18/12/2026 (người dùng trả lời phiếu `PHIEU-THONG-TIN-SAN.md`, xem chi tiết ở đó)
+### Bổ sung 18/12/2026 (người dùng trả lời phiếu `ho-so-chu-de/PHIEU-THONG-TIN-SAN.md`, xem chi tiết ở đó)
 - Không máy lạnh, dùng nhiều quạt, mái tôn, trần cao khoảng 10 m. Không có số đo nhiệt độ: không ghi độ C trong bài.
 - **Shop tại sân** (web chưa có trang shop, mục shop ở chân trang ghi "Sắp có": không gắn link shop):
   - Vợt: Yonex, Li-Ning, Victor, VS...; vài trăm nghìn đến vài triệu đồng; khách được đánh thử trực tiếp trên sân.

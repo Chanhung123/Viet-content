@@ -49,7 +49,7 @@ Lưu `ho-so-chu-de/<ma-cum>.md` theo mẫu dưới, trạng thái "đề xuất"
 
 ## Lượt 2: so với bài đang có
 
-1. Lấy danh sách bài từ `GHI-NHO-DU-AN.md` (mục "Bài đã viết") và các file `.md` trong `Desktop\Viet content`. Đọc **toàn văn** file `.md` từng bài liên quan; chưa đọc hết thì ghi "Chưa kiểm", không được ghi "Giữ nguyên".
+1. Lấy danh sách bài từ `GHI-NHO-DU-AN.md` (mục "Bài đã viết") và các file `.md` trong `Desktop\Viet content\bai-viet\<duong-dan>\`. Đọc **toàn văn** file `.md` từng bài liên quan; chưa đọc hết thì ghi "Chưa kiểm", không được ghi "Giữ nguyên".
 2. **Bản đồ → bài:** với mỗi ô trong bản đồ, bài nào đang trả lời, trả lời đủ chưa. Bài cần tác động ghi 3 ý: *Khớp* (giữ), *Lệch/Thừa* (đi xa nhiệm vụ), *Thiếu* (câu hỏi con nào chưa trả lời, dựa trên danh sách fan-out, không theo cảm giác).
 3. **Bài → bản đồ:** bài không khớp ô nào thì kết luận: bản đồ sót nhu cầu thật (thêm ô), thuộc cụm khác, trùng bài khác (gộp), hoặc giữ độc lập.
 4. **Năm mức xử lý:** `Tạo mới` · `Giữ nguyên` · `Sửa / Bổ sung` · `Viết lại` (giữ đường dẫn cũ, thay ruột) · `Gộp / Chuyển cụm`. Gộp bài đã đăng cần chuyển hướng 301; web hiện chưa có cách làm, báo người dùng trước khi chốt gộp.

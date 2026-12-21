@@ -13,13 +13,13 @@ File này dành cho **Antigravity (Gemini)**. Antigravity làm **trọn gói kh�
 
 **Không được:**
 - sửa bài `.md`, `.html`, file trong `skill-viet-content/`, `kho-anh-nen/` (trừ khi người dùng bảo thêm ảnh vào kho);
-- xóa hoặc ghi đè ảnh có sẵn ở thư mục gốc;
+- xóa hoặc ghi đè ảnh có sẵn trong các thư mục bài (`bai-viet/`);
 - chạy `git`, đăng web, đẩy lên GitHub (Claude và script `ket-thuc.ps1` lo phần này);
 - tự vẽ sơ đồ, bảng biểu thuần số liệu (những hình "Ai làm: Claude vẽ").
 
 ## 2. Khi người dùng nói "làm hình theo phiếu hình <bài>"
 
-1. Mở file `<duong-dan-bai>-phieu-hinh.md` trong thư mục này.
+1. Mở file `bai-viet/<duong-dan-bai>/<duong-dan-bai>-phieu-hinh.md` (mỗi bài một thư mục trong `bai-viet/`).
 2. Chỉ làm các hình có dòng **"Ai làm: Antigravity"** (hoặc "Gemini", "ChatGPT") và **chưa ghi "ĐÃ XONG"**. Bỏ qua hình "Claude vẽ", "Tự chụp".
 3. **Quy tắc tiết kiệm lượt tạo ảnh:**
    - Mỗi bài giới hạn tối đa **3 đến 4 ảnh AI**. Nếu phiếu có nhiều hơn 4 hình giao AI, ưu tiên làm 3–4 hình quan trọng nhất (ảnh bìa và các hình minh họa chính) hoặc hỏi nhanh người dùng trước khi tạo thêm.
@@ -93,7 +93,7 @@ Logo hãng chiếm khung, vòng tròn Olympic, giải đấu quốc tế, ngư�
 
 Trước khi bàn giao vào `anh-moi/`, Antigravity xử lý xong toàn bộ để Claude chỉ việc chèn vào bài:
 - **Cắt khung & bỏ dấu mờ:** Cắt đúng tỉ lệ khung phiếu yêu cầu (ảnh bìa `1200 x 628`, ảnh ngang `16:9` hoặc `4:3`, ảnh dọc `3:4` hoặc `4:5`). Soi góc dưới phải, nếu có dấu ngôi sao 4 cánh mờ thì cắt bỏ phần đáy ảnh.
-- **Ghép chữ / nhãn tiếng Việt (nếu phiếu có dòng "Chữ ghép thêm"):** Ghép bằng trang HTML + chụp màn hình Chrome chạy ẩn (tham khảo mẫu `hinh-giay-cau-long/a*.html` hoặc `hinh-quan-can/q3.html`), dùng font Inter và Barlow Condensed, chữ rõ dễ đọc trên màn hình điện thoại, không che mất chủ thể chính. Bản gốc chưa ghép chữ luôn giữ lại ở `anh-moi/goc/`.
+- **Ghép chữ / nhãn tiếng Việt (nếu phiếu có dòng "Chữ ghép thêm"):** Ghép bằng trang HTML + chụp màn hình Chrome chạy ẩn (tham khảo mẫu `bai-viet/lua-chon-giay-cau-long/hinh/a*.html` hoặc `bai-viet/chon-quan-can-cau-long/hinh/q3.html`), dùng font Inter và Barlow Condensed, chữ rõ dễ đọc trên màn hình điện thoại, không che mất chủ thể chính. Bản gốc chưa ghép chữ luôn giữ lại ở `anh-moi/goc/`.
 - **Kích thước & nén chuẩn web:**
   - Ảnh ngang: rộng khoảng `1200 px`. Ảnh dọc: rộng khoảng `800 px`.
   - Nén dung lượng dưới khoảng `150 KB`, giữ độ nét rõ ràng.

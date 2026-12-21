@@ -37,7 +37,7 @@ Người dùng giao từ khóa mà cụm chưa có hồ sơ: vẫn làm bài (br
 
 ## Cách làm chung (tiết kiệm token)
 
-- Mỗi bài có một file nguồn duy nhất `Desktop\Viet content\<duong-dan>.md`, viết theo `khung-bai.md`. Không tự gõ HTML dài.
+- Mỗi bài có một thư mục riêng `Desktop\Viet content\bai-viet\<duong-dan>\` (từ 18/12/2026) chứa: file nguồn duy nhất `<duong-dan>.md` (viết theo `khung-bai.md`, không tự gõ HTML dài), bản Docs `<duong-dan>.html`, phiếu `<duong-dan>-phieu-hinh.md`, ảnh và video thành phẩm của bài, thư mục `hinh\` (trang HTML vẽ hình, ảnh gốc `goc-*`, `chup.ps1`, `xu-ly.ps1`). Ảnh dùng chung nhiều bài: `kho-anh-nen\`. Công cụ chỉnh ảnh dùng chung: `cong-cu-anh\chinh-anh.ps1`. Tài liệu không phải bài: `tai-lieu\`. Danh sách bài và trạng thái: `bai-viet\DANH-SACH-BAI.md` (cập nhật mỗi khi bài đổi trạng thái).
 - Công cụ `cong-cu/lam-bai.js` đổi file nguồn thành bản Google Docs (`<duong-dan>.html`) và bản web (JSON trong kho Badminton), tự gắn style bảng, ảnh, video, nguồn, mục lục, FAQ:
   `node "<thư mục skill>/cong-cu/lam-bai.js" "<file .md>"` (thêm `--chi-docs` nếu chưa đăng web).
 - Mỗi bài web phải có **chủ đề** (dòng `chu_de:` ở khối thông tin đầu bài, nhiều mã cách nhau dấu phẩy, mã đầu là chủ đề chính): `luat-choi` (Luật & Cách chơi), `ky-thuat` (Kỹ thuật & Tập luyện), `dung-cu` (Vợt & Phụ kiện), `suc-khoe` (Sức khỏe & Chấn thương), `nguoi-moi` (Dành cho người mới, gắn thêm khi bài hợp người mới), `hoat-dong` (Hoạt động sân). Không ghi thì `lam-bai.js` giữ chủ đề đã chọn trên Pages CMS. Danh sách chủ đề nằm ở đầu `tools/dung-web.js` và trong `.pages.yml` của kho Badminton.
