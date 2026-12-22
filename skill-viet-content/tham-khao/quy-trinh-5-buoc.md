@@ -16,6 +16,8 @@ Người dùng có Claude Pro và Gemini Pro (Google AI Pro). Claude làm phần
 Người dùng gửi kết quả cho Claude. Claude đối chiếu với nguồn rồi mới sửa, không chép nguyên.
 
 ## Bước 2: phiếu đặt hình
+**Ít ảnh AI (người dùng chốt 21/12/2026):** chỉ đặt ảnh AI khi thật cần, tức ảnh có chú thích so sánh hoặc chỉ ra điều ảnh chụp thật không làm được. Còn lại ưu tiên ảnh thật trong `Desktop\Viet content\Hinh-anh-san-cau-long-tan-phuc\` (sân, shop, lớp học); không có ảnh hợp thì không đặt hình. Không dùng chung một góc sân làm nền cho nhiều ảnh, nhất là ảnh bìa.
+
 Đánh dấu chỗ đặt hình trong bài. Lưu phiếu thành `Desktop\Viet content\bai-viet\<duong-dan>\<duong-dan>-phieu-hinh.md` và tóm tắt cho người dùng. Phiếu không cần chép lại quy chuẩn chung (bối cảnh sân, không chữ, câu lệnh soát): Antigravity đã đọc trong `QUY-CHUAN-ANH.md`. Cuối tóm tắt nhắc người dùng: mở Antigravity, gõ `/lam-hinh <tên bài>`. Mỗi hình một mục:
 
 ```

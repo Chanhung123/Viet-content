@@ -3,8 +3,8 @@ tieu_de: Cách tính điểm trong cầu lông mới nhất: 3x21 và 3x15
 duong_dan: cach-tinh-diem-trong-cau-long
 ngay: 2026-12-09
 tom_tat: Cách tính điểm trong cầu lông theo luật BWF: thể thức 3x21 và 3x15 mới từ 04/01/2027, cách tính điểm đánh đơn, đánh đôi, ô giao cầu và các tình huống hòa.
-anh_bia: /img/tin-tuc/tinh-diem-cau-long-olympic-2012.jpg
-ghi_cong_bia: Ảnh: Peter, CC BY-SA 2.0, Wikimedia Commons
+anh_bia: /img/tin-tuc/thi-dau-cau-long-tai-san-tan-phuc.jpg?v=1
+ghi_cong_bia: Ảnh: Sân cầu lông Tấn Phúc
 ---
 **Từ khóa chính:** cách tính điểm trong cầu lông
 

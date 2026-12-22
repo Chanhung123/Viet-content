@@ -3,8 +3,8 @@ tieu_de: Cách chọn quấn cán cầu lông phù hợp với tay và mồ hôi
 duong_dan: chon-quan-can-cau-long
 ngay: 2026-12-10
 tom_tat: Chọn quấn cán cầu lông theo độ ra mồ hôi tay và cỡ bàn tay. So sánh quấn mỏng, quấn gốc và quấn khăn, kèm độ dày cộng thêm, cách quấn và thời điểm nên thay.
-anh_bia: /img/tin-tuc/chon-quan-can-cau-long.jpg?v=1
-ghi_cong_bia: Ảnh minh họa: Tấn Phúc Badminton
+anh_bia: /img/tin-tuc/chon-quan-can-cau-long-shop-tan-phuc.jpg?v=1
+ghi_cong_bia: Ảnh: Shop cầu lông tại sân Tấn Phúc
 ---
 **Từ khóa chính:** chọn quấn cán cầu lông
 
@@ -82,15 +82,13 @@ Quấn gốc là lớp nhà sản xuất quấn sẵn khi bạn mua vợt. Lớp
 
 Quấn gốc bền gấp khoảng 2 lần quấn mỏng. Nhưng thay quấn gốc mất công hơn vì phải bóc keo cũ.
 
-!anh /img/tin-tuc/quan-can-goc-cau-long.jpg?v=1 | Quấn gốc mút PU màu vàng trên cán vợt cầu lông, bên cạnh là cuộn quấn gốc bóc lớp giấy lộ mặt keo | Quấn gốc có keo ở mặt sau nên dán chặt vào cán gỗ | Ảnh minh họa: Tấn Phúc Badminton
-
 ### 1.2. Quấn mỏng: lớp phủ ngoài rẻ và dễ thay
 
 Quấn mỏng, hay overgrip, là lớp quấn đè lên trên quấn gốc. Sau khi quấn, cán to thêm khoảng 0,4 đến 0,6 cm chu vi.
 
 Mặt quấn mỏng thường dính tay, nên bám tốt khi tay chỉ ẩm nhẹ. Đây cũng là loại rẻ nhất trong 3 loại.
 
-!anh /img/tin-tuc/quan-can-mong-cau-long-cac-loai.jpg?v=1 | Các cuộn quấn cán mỏng cầu lông nhiều màu, mặt trơn, mặt vân và có lỗ thoáng | Quấn mỏng có nhiều màu, mặt trơn hoặc có vân, có lỗ thoáng | Ảnh minh họa: Tấn Phúc Badminton
+!anh /img/tin-tuc/quan-can-mong-yonex-shop-tan-phuc.jpg?v=1 | Các loại quấn cán mỏng Yonex nhiều màu bán tại shop sân Tấn Phúc | Quấn mỏng có nhiều màu, mặt trơn hoặc có vân | Ảnh: Shop cầu lông tại sân Tấn Phúc | 480
 
 Quấn mỏng được làm ra để quấn đè lên quấn gốc. Nếu quấn thẳng lên phần gỗ trần, cán sẽ quá nhỏ và cứng tay.
 
@@ -235,8 +233,6 @@ Muốn cán to hơn, bạn chồng mép rộng hơn, tới nửa bề rộng cu�
 **Mẹo nhớ:** luôn quấn từ dưới lên. Quấn từ trên xuống thì mép quấn dễ bị tay đẩy bung ra.
 
 Nếu không muốn tự quấn, bạn mua quấn ở shop cầu lông ngay tại Sân cầu lông Tấn Phúc. Shop có quấn cán VS, Yonex và quấn khăn vải, giá từ 10.000 đồng một quấn. Người thay thường xuyên có thể mua cuộn lớn, khoảng 100.000 đồng (tháng 12/2026). Nhân viên shop quấn hộ miễn phí, không lấy thêm tiền công.
-
-!anh /img/tin-tuc/vot-cau-long-vua-quan-can.jpg?v=1 | Cán vợt cầu lông vừa quấn xong lớp quấn mỏng màu tím, đầu cuộn dán băng keo ở cổ cán | Quấn xong, mép quấn phẳng, không có chỗ hở | Ảnh minh họa: Tấn Phúc Badminton | 480
 
 ::: nguon
 [META: cách quấn cán vợt cầu lông đơn giản](https://meta.vn/hotro/cach-quan-can-vot-cau-long-don-gian-ai-cung-lam-duoc-3846)

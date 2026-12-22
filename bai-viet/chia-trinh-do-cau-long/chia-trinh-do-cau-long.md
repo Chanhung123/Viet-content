@@ -4,8 +4,8 @@ duong_dan: chia-trinh-do-cau-long
 ngay: 2026-12-13
 tom_tat: Cách chia trình độ cầu lông phong trào ở Việt Nam: Y, TB-, TB, TB+, Khá, bán chuyên nghĩa là gì, cách tự đánh giá trình mình và khai trình khi đi giao lưu.
 chu_de: luat-choi, nguoi-moi
-anh_bia: /img/tin-tuc/chia-trinh-do-cau-long.jpg?v=1
-ghi_cong_bia: Ảnh minh họa: Tấn Phúc Badminton
+anh_bia: /img/tin-tuc/chia-trinh-do-cau-long-san-tan-phuc.jpg?v=1
+ghi_cong_bia: Ảnh: Sân cầu lông Tấn Phúc
 ---
 **Từ khóa chính:** chia trình độ cầu lông
 
@@ -212,7 +212,7 @@ Bài thử ở mục 5 cho bạn một con số để khai. Phần còn lại l�
 - **Nghỉ lâu thì hạ bậc:** Xứ Thể Thao khuyên nghỉ trên 6 tháng thì khai thấp hơn một bậc. Sau vài buổi bạn đánh giá lại.
 - **Đánh giá bằng người lạ:** CabaSports gợi ý giao lưu nhiều sân và đứng cặp với người giỏi để so. Gặp càng nhiều người, bạn xếp mình càng đúng.
 
-!anh /img/tin-tuc/giao-luu-cau-long-theo-trinh.jpg?v=1 | Chủ kèo hỏi trình và xếp cặp cho người chơi giao lưu cầu lông | Báo trình với chủ kèo trước ván đầu để được xếp cặp hợp lý | Ảnh minh họa: Tấn Phúc Badminton
+!anh /img/tin-tuc/giao-luu-cau-long-tai-san-tan-phuc.jpg?v=1 | Buổi giao lưu cầu lông theo trình tại sân Tấn Phúc | Báo trình với chủ kèo trước ván đầu để được xếp cặp hợp lý | Ảnh: Sân cầu lông Tấn Phúc
 
 Sân cầu lông Tấn Phúc có nhóm Zalo và nhóm Facebook cho khách vãng lai tìm kèo giao lưu. Đến sân một mình, bạn vào nhóm để tìm kèo đúng trình thay vì đứng chờ ghép. Sân còn tổ chức giải nội bộ vào cuối năm, mùa hè có giải riêng cho thiếu nhi học lớp.
 

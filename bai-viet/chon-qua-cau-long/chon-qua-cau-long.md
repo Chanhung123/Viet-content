@@ -4,8 +4,8 @@ duong_dan: chon-qua-cau-long
 ngay: 2026-12-17
 tom_tat: Ống cầu mới mà đánh không tới cuối sân thường do sai tốc độ so với nhiệt độ. Cách chọn cầu lông vũ, cầu nhựa, tốc độ 76, 77 và tự thử cầu tại sân trong 2 phút.
 chu_de: dung-cu, nguoi-moi
-anh_bia: /img/tin-tuc/chon-qua-cau-long.jpg
-ghi_cong_bia: Ảnh minh họa: Tấn Phúc Badminton
+anh_bia: /img/tin-tuc/chon-qua-cau-long-ke-ong-cau.jpg?v=1
+ghi_cong_bia: Ảnh: Shop cầu lông tại sân Tấn Phúc
 ---
 **Từ khóa chính:** cách chọn quả cầu lông
 

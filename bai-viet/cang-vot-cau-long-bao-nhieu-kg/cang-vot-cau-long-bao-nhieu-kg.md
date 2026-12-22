@@ -297,7 +297,7 @@ Ngoài lịch đó, bạn mang vợt đi căng sớm hơn nếu gặp một tron
 - Các sợi cước bị xô lệch, không còn thẳng hàng.
 - Đứt một sợi cước. Khi đó nên cắt hết cước còn lại để khung vợt không bị kéo lệch về một bên.
 
-!anh /img/tin-tuc/cau-long-phong-trao.jpg?v=1 | Người chơi phong trào nên căng lại vợt cầu lông theo số buổi chơi mỗi tuần | Người chơi phong trào nên căng lại vợt cầu lông theo số buổi chơi mỗi tuần | Ảnh: Đại sứ quán Indonesia tại Brunei, phạm vi công cộng, Wikimedia Commons
+!anh /img/tin-tuc/nguoi-choi-cau-long-phong-trao-tan-phuc.jpg?v=1 | Người chơi phong trào nên căng lại vợt cầu lông theo số buổi chơi mỗi tuần | Người chơi phong trào nên căng lại vợt cầu lông theo số buổi chơi mỗi tuần | Ảnh: Sân cầu lông Tấn Phúc
 
 ::: nguon
 [Ashaway: Cước mất khoảng 10% độ căng sau một ngày](https://www.ashawayusa.com/BadmintonTip2.php)

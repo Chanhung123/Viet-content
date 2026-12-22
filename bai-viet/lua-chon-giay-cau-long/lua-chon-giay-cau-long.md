@@ -4,8 +4,8 @@ duong_dan: lua-chon-giay-cau-long
 ngay: 2026-12-15
 tom_tat: Cách lựa chọn giày cầu lông theo 3 điểm: đế cao su non bám sân, đệm đỡ chân khi bước lên lưới và cỡ giày đúng. Kèm bài thử 5 bước ở cửa hàng và lúc cần thay.
 chu_de: dung-cu, nguoi-moi
-anh_bia: /img/tin-tuc/lua-chon-giay-cau-long.jpg?v=1
-ghi_cong_bia: Ảnh minh họa: Tấn Phúc Badminton
+anh_bia: /img/tin-tuc/lua-chon-giay-cau-long-shop-tan-phuc.jpg?v=1
+ghi_cong_bia: Ảnh: Shop cầu lông tại sân Tấn Phúc
 ---
 **Từ khóa chính:** lựa chọn giày cầu lông
 
@@ -119,8 +119,6 @@ Bài học cho người chơi cầu lông: chọn đế cao su non dành cho sâ
 Bước lên lưới (lunge) là động tác bước dài một chân lên để đỡ cầu sát lưới. Lúc chân trước tiếp đất, lực dồn lên chân có thể tới khoảng 2,5 lần trọng lượng cơ thể. Một người nặng 60 kg sẽ dồn khoảng 150 kg lên gót và mũi chân trước.
 
 Vì vậy giày cầu lông cần đệm ở cả gót lẫn mũi chân. Đệm hấp thụ bớt lực dội lên gối và gót chân. Ấn ngón cái vào lòng giày ở gót và mũi. Thấy lún nhẹ rồi bật lại là đệm còn tốt.
-
-!anh /img/tin-tuc/buoc-len-luoi-giay-cau-long.jpg?v=1 | Người chơi bước lên lưới, chân trước mang giày cầu lông tiếp đất bằng gót | Khi bước lên lưới, gót chân trước chịu lực lớn nhất | Ảnh minh họa: Tấn Phúc Badminton
 
 ### 3.1. Giày cứng hơn chưa chắc vững hơn
 
