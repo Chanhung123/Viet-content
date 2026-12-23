@@ -92,7 +92,7 @@ Trả lời.
 
 ---
 
-## Ghi chú về phần dàn ý (gọn lại 18/12/2026, từ 24 mục còn 10)
+## Ghi chú về phần dàn ý
 
 - **Từ khóa:** "cách gõ khác" gộp từ khóa phụ và bổ nghĩa (những câu người ta gõ cho cùng nhu cầu). "Từ nên có trong bài" là từ ngữ nghĩa (LSI), chỉ để rải tự nhiên, không nhồi.
 - **Người đọc và ý định:** gộp Who, What, Why, Search Intent, "Người tìm muốn nhận được" và mục tiêu với người đọc. Dòng "Muốn nhận được … để …" là câu chốt ý định.

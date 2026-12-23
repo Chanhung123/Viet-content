@@ -15,7 +15,7 @@
 <div class="wrap"><div class="bars" id="bars"></div><div class="side" id="side"></div></div>
 <div class="note"><b>Lưu ý:</b> đây là quy ước của người chơi, không phải thang điểm chính thức. Mỗi nhóm có thể lệch nhau khoảng một bậc.</div>
 <script>
-const R=[["CN","Chuyên nghiệp","#0b1a29"],["BC","Bán chuyên","#142B42"],["T","Khá+, Tốt","#1f4a73"],["K","Khá","#2f6fa8"],["TB+","Trung bình khá","#2e7d3a"],["TB","Trung bình","#418d49"],["TB-","Trung bình yếu (TBY)","#5aa863"],["Y","Yếu","#66727f"],["Mới","Mới chơi","#7d8894"]];
+const R=[["CN","Chuyên nghiệp","#0b1a29"],["BC","Bán chuyên","#142B42"],["T","Khá+, Tốt","#1f4a73"],["K","Khá","#2f6fa8"],["TB+","Trung bình cộng","#2e7d3a"],["TB","Trung bình","#418d49"],["TB-","Trung bình yếu (TBY)","#5aa863"],["Y","Yếu","#66727f"],["Mới","Mới chơi","#7d8894"]];
 const n=R.length;
 document.getElementById('bars').innerHTML=R.map((r,i)=>{const w=56+(n-1-i)*5.5;return `<div class="row"><div class="bar" style="width:${w}%;background:${r[2]}"><span class="kh">${r[0]}</span><span class="ten">${r[1]}</span></div></div>`}).join('');
 // brace for rows index 4..6 (TB+ .. TB-)

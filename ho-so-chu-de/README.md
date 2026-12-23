@@ -6,7 +6,7 @@ Cách làm: skill `viet-content`, file `tham-khao/ban-do-chu-de.md`. Mỗi cụm
 
 | Cụm | Mã (`chu_de`) | Hồ sơ | Bài đã đăng hoặc đã viết |
 |---|---|---|---|
-| Vợt & Phụ kiện | `dung-cu` | `dung-cu.md`, đã chốt và đối chiếu 16/12/2026 (11 bài: 3 đã có, 8 tạo mới; bài đầu tiên nên viết là A3) | căng vợt, quấn cán, giày (nháp) |
+| Vợt & Phụ kiện | `dung-cu` | `dung-cu.md`, đã chốt và đối chiếu 16/12/2026 (11 bài: 3 đã có, 8 tạo mới; bài đầu tiên nên viết là A3) | căng vợt (A6), quấn cán (A8), giày (A10), quả cầu (A9) đều công khai; thông số vợt (A3) viết xong, chờ hình |
 | Luật & Cách chơi | `luat-choi` | Chưa có | cách tính điểm, kích thước sân, chia trình độ (công khai 18/12/2026), luật thi đấu (chỉ có .html) |
 | Kỹ thuật & Tập luyện | `ky-thuat` | Chưa có | Chưa có |
 | Sức khỏe & Chấn thương | `suc-khoe` | Chưa có | Chưa có |

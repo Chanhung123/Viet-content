@@ -1,0 +1,19 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../../cong-cu-anh/chung.css"><style>
+.lg{display:flex;justify-content:center;gap:44px;font-size:26px;font-weight:600;margin-bottom:16px}
+.lg i{display:inline-block;width:40px;height:22px;border-radius:11px;margin-right:12px;vertical-align:-2px}
+</style></head><body>
+<h1>Giá 7 vợt cầu lông<br>cho người mới</h1>
+<p class="sub">Giá tham khảo tại ShopVNB, ngày 22/12/2026</p>
+<div class="lg"><span><i style="background:#1f4a73"></i>4U (80 đến 84 g)</span><span><i style="background:#418d49"></i>5U (75 đến 79 g)</span></div>
+<svg id="s" width="820" height="690"></svg>
+<div class="note"><b>Cách đọc:</b> chấm tròn là mẫu có một mức giá. Thanh dài là giá thấp nhất đến cao nhất, tùy phiên bản và màu.</div>
+<script>
+const D=[["VS Titan 10",4,570,570],["Kumpoo QF-12",4,690,690],["Li-Ning Halbertec 1000",4,734,880],["Yonex Nanoflare 001A",5,959,959],["Victor AuraSpeed A",4,946,1190],["Victor Thruster Hammer Light",5,990,1250],["Yonex Arcsaber 2 Clear",4,1000,1319]];
+const f=v=>v>=1000?Math.floor(v/1000)+'.'+String(v%1000).padStart(3,'0')+'.000':v+'.000';
+const X=v=>395+(v-500)/900*400;let o='';
+for(const[v,t]of[[600,'0,6'],[800,'0,8'],[1000,'1'],[1200,'1,2'],[1400,'']]){if(!t)continue;o+=`<line x1="${X(v)}" x2="${X(v)}" y1="0" y2="640" stroke="#d9dee4" stroke-width="2"/><text x="${X(v)}" y="674" text-anchor="middle" font-size="22" fill="#5b6573">${t}</text>`}
+D.forEach(([n,u,a,b],i)=>{const y=i*91+46,c=u==4?'#1f4a73':'#418d49';
+o+=`<text x="0" y="${y-6}" font-size="25" font-weight="700" fill="#142B42">${n}</text><text x="0" y="${y+25}" font-size="23" fill="#4a5461">${u}U · ${a==b?f(a):f(a)+' đến '+f(b)}</text>`;
+o+=a==b?`<circle cx="${X(a)}" cy="${y}" r="15" fill="${c}"/>`:`<line x1="${X(a)}" x2="${X(b)}" y1="${y}" y2="${y}" stroke="${c}" stroke-width="28"/>`;});
+o+='<text x="0" y="674" font-size="22" fill="#5b6573">Giá (triệu đồng)</text>';document.getElementById('s').innerHTML=o;
+</script></body></html>

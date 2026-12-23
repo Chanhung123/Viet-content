@@ -2,9 +2,11 @@
 import http from 'http';
 import fs from 'fs';
 import path from 'path';
+import os from 'os';
 import { fileURLToPath } from 'url';
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
-const FONTS = 'C:/Users/Chan Hung/Desktop/Badminton/site/fonts';
+// Font lay tu kho web Badminton tren Desktop (chay duoc ca may nha va may cong ty)
+const FONTS = path.join(os.homedir(), 'Desktop', 'Badminton', 'site', 'fonts');
 const OUT = path.join(ROOT, 'out');
 fs.mkdirSync(OUT, { recursive: true });
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.mjs': 'text/javascript', '.woff2': 'font/woff2', '.mp4': 'video/mp4', '.png': 'image/png', '.jpg': 'image/jpeg' };

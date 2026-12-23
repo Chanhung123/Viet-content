@@ -4,7 +4,7 @@
     {
       "name": "web-tanphuc-dist",
       "runtimeExecutable": "npx",
-      "runtimeArgs": ["-y", "http-server", "C:/Users/Chan Hung/Desktop/Badminton/dist", "-p", "8081", "-c-1"],
+      "runtimeArgs": ["-y", "http-server", "../Badminton/dist", "-p", "8081", "-c-1"],
       "port": 8081
     }
   ]

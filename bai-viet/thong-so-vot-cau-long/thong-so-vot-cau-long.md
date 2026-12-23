@@ -241,7 +241,7 @@ Ghép các mục trên lại, bạn đọc được cả dãy thông số trong 
 | 3U G5, 300 mm, cứng, 20-30 lbs | Nặng hơn, nặng đầu, cần vung nhanh | Người chơi lâu, thích đập cầu |
 | 5U G5, 280 mm, trung bình, 20-28 lbs | Rất nhẹ, nhẹ đầu, xoay vợt nhanh | Người cổ tay yếu, hay đứng lưới |
 
-Tấn Phúc Badminton khuyên người mới đọc tem theo thứ tự: trọng lượng, cỡ cán, rồi mức căng tối đa. Ba thông số này quyết định bạn có cầm vợt thoải mái suốt buổi không. Điểm cân bằng và độ cứng để xem sau vài tháng, khi bạn đã biết mình thiên về đập cầu hay đỡ cầu.
+**Lời khuyên:** người mới nên đọc tem theo thứ tự: trọng lượng, cỡ cán, rồi mức căng tối đa. Ba thông số này quyết định bạn có cầm vợt thoải mái suốt buổi không. Điểm cân bằng và độ cứng để xem sau vài tháng, khi bạn đã biết mình thiên về đập cầu hay đỡ cầu.
 
 **Mẹo nhớ:** U lớn thì vợt nhẹ, G lớn thì cán nhỏ. Hai chữ này cùng chiều: số càng to, vợt càng "nhỏ nhẹ".
 

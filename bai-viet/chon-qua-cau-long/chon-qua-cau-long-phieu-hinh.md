@@ -53,6 +53,7 @@ Bài: `chon-qua-cau-long.md` · Ngày 17/12/2026 · Chưa làm hình nào. Thư 
 
 ### HÌNH 6: Cất ống cầu đúng cách, đặt ở mục 6
 - Antigravity (ngày 17/12/2026): ĐÃ XONG THÀNH PHẨM -> anh-moi/bao-quan-ong-cau-long.jpg (gốc: anh-moi/goc/bao-quan-ong-cau-long.png), 1 lần thử
+- Bản bị chê đã chuyển sang `hinh/bao-quan-ong-cau-long-ban-bi-che.jpg` (22/12/2026) để tham khảo khi làm lại.
 - Claude: làm lại. Túi vợt trong ảnh đầu to, cán dày, trông như túi vợt tennis. Bỏ túi vợt, thay bằng một cây vợt cầu lông nằm ngang trên kệ (khung nhỏ hình bầu dục, thân mảnh, cán nhỏ) hoặc chỉ để hai ống cầu.
 - Ai làm: Antigravity
 - Khung: ngang 16:9

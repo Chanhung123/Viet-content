@@ -17,7 +17,7 @@ Cách điền: ghi câu trả lời sau dấu `→`. Không biết thì ghi "kh�
 4. Shop có bán **quấn cán** không? Loại nào, giá bao nhiêu?
    → Có bán. Hãng VS, Yonex, và quấn cán vải. Giá từ 10.000 đồng (một quấn) đến khoảng 100.000 đồng (cuộn lớn). (18/12/2026)
 5. Shop có bán **cước** không? Hãng, giá?
-   → Có bán, có bảng giá cước cụ thể. Giá cước đã gồm công căng vợt. Chờ người dùng gửi bảng giá. (18/12/2026)
+   → Có bán, có bảng giá cước cụ thể. Giá cước đã gồm công căng vợt. (18/12/2026) Bảng giá đã có, xác nhận 22/12/2026: xem `so-lieu-chuan.md`.
 6. Sân có nhận **căng vợt hộ** không? Giá? Bao lâu lấy được?
    → Có (giá cước đã gồm công căng, xem câu 5). Nhanh nhất khoảng 20 phút, chậm nhất lấy hôm sau, tùy nhu cầu khách. Khách tự chọn mức căng hoặc nhờ nhân viên shop tư vấn. (18/12/2026)
 7. Sân có **quấn cán hộ** không? Giá?

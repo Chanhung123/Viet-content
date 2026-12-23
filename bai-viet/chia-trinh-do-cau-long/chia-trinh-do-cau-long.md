@@ -2,6 +2,7 @@
 tieu_de: Chia trình độ cầu lông: Y, TB, TB+, Khá và cách tự đánh giá
 duong_dan: chia-trinh-do-cau-long
 ngay: 2026-12-13
+ngay_sua: 2026-12-22
 tom_tat: Cách chia trình độ cầu lông phong trào ở Việt Nam: Y, TB-, TB, TB+, Khá, bán chuyên nghĩa là gì, cách tự đánh giá trình mình và khai trình khi đi giao lưu.
 chu_de: luat-choi, nguoi-moi
 anh_bia: /img/tin-tuc/chia-trinh-do-cau-long-san-tan-phuc.jpg?v=1
@@ -86,13 +87,13 @@ Bảng dưới gom cách gọi phổ biến nhất từ các nhóm chơi phong t
 | Yếu | Y | Biết luật, đánh qua lại được, chưa có kỹ thuật cơ bản, hay chạy theo cầu |
 | Trung bình yếu | TBY, TB- | Biết phông, đập, bỏ nhỏ nhưng nhiều lỗi, trái tay yếu |
 | Trung bình | TB | Phông gần hết sân, phát cầu ổn định, bắt đầu biết điều cầu |
-| Trung bình khá | TB+ | Kỹ thuật cơ bản ổn, phòng thủ nhiều hướng, đánh có chiến thuật |
+| Trung bình cộng | TB+ | Kỹ thuật cơ bản ổn, phòng thủ nhiều hướng, đánh có chiến thuật |
 | Khá | K, Khá | Đánh ổn định, có chiến thuật, từng đánh giải phong trào |
 | Khá cộng, Tốt | Khá+, T | Xử lý nhanh ở nhiều vị trí, thuộc nhóm top phong trào |
 | Bán chuyên | BC | Tập luyện thường xuyên, có kinh nghiệm thi đấu |
 | Chuyên nghiệp | CN | Vận động viên, kỹ thuật, thể lực, chiến thuật ở mức chuyên môn |
 
-!anh /img/tin-tuc/thang-trinh-do-cau-long.png?v=1 | Thang chia trình độ cầu lông phong trào từ Y, TB đến Khá và bán chuyên | Các bậc trình phổ biến, đi từ thấp lên cao | Hình minh họa: Tấn Phúc Badminton
+!anh /img/tin-tuc/thang-trinh-do-cau-long.png?v=2 | Thang chia trình độ cầu lông phong trào từ Y, TB đến Khá và bán chuyên | Các bậc trình phổ biến, đi từ thấp lên cao | Hình minh họa: Tấn Phúc Badminton
 
 Hai chữ TBY và TB- thường được dùng như nhau. Một số nhóm còn chen thêm bậc TBK (trung bình khá) giữa TB+ và Khá. Ở miền Nam, vài nơi dùng thang C, B, A thay cho chữ.
 
@@ -109,7 +110,7 @@ Ký hiệu chỉ là nhãn. Muốn xếp đúng, bạn cần biết mỗi bậc 
 
 ### 3.1. Trình Y (Yếu) và người mới chơi
 
-Người mới chơi chưa nắm luật, chủ yếu đánh qua lại cho vui. Lên trình Y khi bạn đã nắm [luật và cách tính điểm](/tin-tuc/cach-tinh-diem-trong-cau-long/) và đánh theo luật được một thời gian. Cầu chậm thì đỡ được, nhưng chưa giữ được nhịp dài.
+Người mới chơi chưa nắm luật, chủ yếu đánh qua lại cho vui. Lên trình Y khi bạn đã nắm [luật và cách tính điểm](/tin-tuc/cach-tinh-diem-trong-cau-long/) và đánh theo luật được một thời gian. Cầu chậm thì đỡ được, nhưng chưa giữ được nhịp dài. Ở giai đoạn này, một [cây vợt nhẹ, dễ đánh cho người mới](/tin-tuc/vot-cau-long-cho-nguoi-moi/) giúp bạn đỡ mỏi tay hơn.
 
 Ví dụ: Lan chơi được 2 tháng, biết đếm điểm và đứng đúng ô giao cầu. Gặp cầu cao sâu về cuối sân, Lan thường đánh hụt hoặc trả cầu ngắn. Lan đang ở trình Y.
 
@@ -179,6 +180,8 @@ Bạn có thể tự xếp mình bằng một bài thử ngắn với một ngư
 | Dưới 5 lần qua lưới mỗi pha | Y |
 | Khoảng 10 đến 15 lần mỗi pha | TB- đến TB |
 | Trên 20 lần và thường do một bên chủ động kết thúc | TB+ trở lên |
+
+Nếu kết quả nằm giữa hai mức, bạn lấy bậc thấp hơn, rồi xét tiếp 4 yếu tố ở mục 5.2.
 
 !anh /img/tin-tuc/bai-thu-trinh-do-cau-long.png?v=1 | Bài thử đếm nhịp cầu để tự đánh giá trình độ cầu lông | Đếm số lần cầu qua lưới mỗi pha để biết trình gần đúng | Hình minh họa: Tấn Phúc Badminton
 

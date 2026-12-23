@@ -3,6 +3,7 @@
 Bài: `thong-so-vot-cau-long.md` · Ngày 16/12/2026 · Chưa làm hình nào (bài viết thử để người dùng xem).
 
 ### HÌNH 1: Ảnh bìa, cận thân vợt có in ký hiệu, đặt ở đầu bài
+- Ảnh thật có sẵn, dùng thay ảnh AI (22/12/2026): `Hinh-anh-san-cau-long-tan-phuc/Shop-san-cau-long/892514119_1118456870934090_8715166951155004097_n.jpeg`, đọc rõ "4U G5, 20-28 lbs, 9.0-12.5 kg"
 - Ai làm: Ảnh tự chụp (ưu tiên, vì AI hay vẽ sai chữ in trên vợt) hoặc Antigravity
 - Khung: ngang 16:9 (ảnh bìa 1200 x 628)
 - Câu lệnh (nếu dùng Antigravity): cận cảnh thân và cổ vợt cầu lông nằm nghiêng trên thảm sân cầu lông màu xanh, ánh đèn sân trong nhà, nền mờ có lưới và vạch sân, góc chụp chéo 45 độ, không có chữ, số, logo, hình mờ

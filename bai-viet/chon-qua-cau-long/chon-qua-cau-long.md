@@ -2,6 +2,7 @@
 tieu_de: Cách chọn quả cầu lông đúng chuẩn cho từng người chơi
 duong_dan: chon-qua-cau-long
 ngay: 2026-12-17
+ngay_sua: 2026-12-22
 tom_tat: Ống cầu mới mà đánh không tới cuối sân thường do sai tốc độ so với nhiệt độ. Cách chọn cầu lông vũ, cầu nhựa, tốc độ 76, 77 và tự thử cầu tại sân trong 2 phút.
 chu_de: dung-cu, nguoi-moi
 anh_bia: /img/tin-tuc/chon-qua-cau-long-ke-ong-cau.jpg?v=1
@@ -169,7 +170,7 @@ Thang 76, 77, 78 chưa có bảng nhiệt độ chung giữa các hãng. Các h�
 
 Sân không máy lạnh ở TP.HCM nóng gần như quanh năm, nên quả cầu 76 hoặc Yonex số 2 là điểm bắt đầu hợp lý. Sân máy lạnh thì xem nhiệt kế: dưới 28°C dùng 77 hoặc Yonex số 3. Nhóm chơi cả buổi trưa lẫn buổi tối nên để sẵn hai ống khác tốc độ, vì nhiệt độ hai buổi chênh nhau rõ.
 
-Sân cầu lông Tấn Phúc lợp mái tôn và không có máy lạnh. Sân làm mát bằng nhiều quạt, trần cao khoảng 10 m. Theo kinh nghiệm của Tấn Phúc Badminton, các nhóm chơi ở sân chủ yếu dùng cầu 88. Ống hay được chọn là tốc độ 76 hoặc 77, và khách giữ loại này quanh năm.
+Sân cầu lông Tấn Phúc lợp mái tôn và không có máy lạnh. Sân làm mát bằng nhiều quạt, trần cao 8 m đến 10,5 m tùy khu. Theo kinh nghiệm của Tấn Phúc Badminton, các nhóm chơi ở sân chủ yếu dùng cầu 88. Ống hay được chọn là tốc độ 76 hoặc 77, và khách giữ loại này quanh năm.
 
 Nếu nhóm bạn chơi buổi trưa mà cầu hay vượt biên ngang, ống 76 là lựa chọn an toàn hơn ống 77.
 

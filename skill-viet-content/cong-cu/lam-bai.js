@@ -165,11 +165,13 @@ if (!chiDocs) {
   let noiDung = chenMucLuc(dung(than, 'web'), 'web');
   if (tt.ghi_cong_bia) noiDung = `<p class="cover-credit">${noiDong(tt.ghi_cong_bia)}</p>\n\n` + noiDung;
   const fileWeb = path.join(khoWeb, 'noi-dung', 'tin-tuc', `${tt.ngay}-${tt.duong_dan}.json`);
-  let an = true, chuDe = [];
-  if (fs.existsSync(fileWeb)) { try { const cu = JSON.parse(fs.readFileSync(fileWeb, 'utf8')); an = cu.an; chuDe = cu.chu_de || []; } catch (e) { } }
+  // Đổi "ngay" của bài đã đăng sẽ tạo file JSON thứ hai (web hiện 2 bài trùng): báo ngay
+  try { const trung = fs.readdirSync(path.dirname(fileWeb)).filter(f => f.endsWith('-' + tt.duong_dan + '.json') && /^\d{4}-\d{2}-\d{2}-/.test(f) && f.slice(11) === tt.duong_dan + '.json' && f !== path.basename(fileWeb)); if (trung.length) console.log('CẢNH BÁO: đã có bài cùng đường dẫn nhưng khác ngày: ' + trung.join(', ') + '. Sửa "ngay" cho khớp, hoặc xóa file cũ, kẻo web có 2 bài trùng.'); } catch (e) { }
+  let an = true, chuDe = [], ngaySua = tt.ngay_sua || '';
+  if (fs.existsSync(fileWeb)) { try { const cu = JSON.parse(fs.readFileSync(fileWeb, 'utf8')); an = cu.an; chuDe = cu.chu_de || []; ngaySua = ngaySua || cu.ngay_sua || ''; } catch (e) { } }
   // Chủ đề: ghi "chu_de: dung-cu, nguoi-moi" ở khối thông tin đầu bài; không ghi thì giữ chủ đề đã chọn trên Pages CMS
   if (tt.chu_de) chuDe = tt.chu_de.split(',').map(x => x.trim()).filter(Boolean);
-  const bai = { tieu_de: tt.tieu_de, ngay: tt.ngay, an, chu_de: chuDe, tom_tat: tt.tom_tat, anh_bia: tt.anh_bia || '', noi_dung: noiDung };
+  const bai = { tieu_de: tt.tieu_de, ngay: tt.ngay, ...(ngaySua ? { ngay_sua: ngaySua } : {}), an, chu_de: chuDe, tom_tat: tt.tom_tat, anh_bia: tt.anh_bia || '', noi_dung: noiDung };
   fs.writeFileSync(fileWeb, JSON.stringify(bai, null, 2) + '\n');
   console.log('Đã ghi bản web: ' + fileWeb + (an ? ' (nháp, "an": true)' : ' (đang công khai)') + (chuDe.length ? ', chủ đề: ' + chuDe.join(', ') : ', CHƯA CHỌN CHỦ ĐỀ'));
   // Kiểm tra nhanh: link mục lục trỏ đúng id

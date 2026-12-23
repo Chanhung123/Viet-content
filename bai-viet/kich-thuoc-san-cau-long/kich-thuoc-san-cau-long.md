@@ -2,6 +2,7 @@
 tieu_de: Kích thước sân cầu lông tiêu chuẩn: sân đơn, sân đôi, lưới
 duong_dan: kich-thuoc-san-cau-long
 ngay: 2026-12-11
+ngay_sua: 2026-12-22
 tom_tat: Kích thước sân cầu lông tiêu chuẩn là 13,40 x 6,10 m với sân đôi, 13,40 x 5,18 m với sân đơn. Bài có sơ đồ từng vạch, chiều cao lưới và diện tích làm sân.
 anh_bia: /img/tin-tuc/kich-thuoc-san-cau-long-tan-phuc-15-san.jpg?v=1
 ghi_cong_bia: Ảnh: Sân cầu lông Tấn Phúc
@@ -87,7 +88,7 @@ Diện tích trong bảng chỉ là phần trong vạch. Muốn làm sân, bạn
 
 ## 2. Các vạch kẻ trên sân cầu lông và khoảng cách từng vạch
 
-Lần đầu bước vào sân, bạn sẽ thấy khá nhiều vạch. Thật ra chỉ có 5 loại vạch. Mỗi loại có một vai trò riêng khi giao cầu hoặc khi đánh.
+Lần đầu bước vào sân, bạn sẽ thấy khá nhiều vạch. Thật ra chỉ có 6 loại vạch. Mỗi loại có một vai trò riêng khi giao cầu hoặc khi đánh.
 
 | Tên vạch | Nằm ở đâu | Khoảng cách |
 |28|36|36|

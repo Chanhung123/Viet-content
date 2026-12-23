@@ -1,6 +1,6 @@
 # Kho ảnh nền: ảnh thật của sân cầu lông Tấn Phúc
 
-Ảnh chọn từ `Downloads\Hình ảnh sân cầu lông` (máy nhà), thu nhỏ còn tối đa 1600 px. Dùng làm **ảnh tham chiếu bối cảnh** khi tạo ảnh AI, để ảnh mới giống sân thật.
+Ảnh chọn từ kho ảnh thật của sân (nay là `Hinh-anh-san-cau-long-tan-phuc/`), thu nhỏ còn tối đa 1600 px. Dùng làm **ảnh tham chiếu bối cảnh** khi tạo ảnh AI, để ảnh mới giống sân thật.
 
 Nhận diện sân Tấn Phúc: mái tôn khung thép màu xám, đèn LED dài treo trần thành hàng, tường sơn xanh dương nhạt, chân tường sơn xanh lá đậm, thảm sân xanh lá vạch trắng, viền ngoài thảm xanh dương đậm, trụ lưới và ghế trọng tài sơn trắng.
 

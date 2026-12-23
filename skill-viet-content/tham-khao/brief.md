@@ -1,6 +1,6 @@
 # Brief một bài (trước khi viết)
 
-Gộp từ skill `seo-content-brief-outline` của Xe Nâng Cường Thịnh (16/12/2026), đã đổi sang cầu lông. Brief nằm trong **phần dàn ý** của file `.md` (trước dòng `# `), theo `khung-bai.md`. Không xuất brief thành file riêng.
+Brief nằm trong **phần dàn ý** của file `.md` (trước dòng `# `), theo `khung-bai.md`. Không xuất brief thành file riêng.
 
 ## Đầu vào phải đọc
 - Hồ sơ cụm `Desktop\Viet content\ho-so-chu-de/<ma-cum>.md` nếu có: đúng mã bài (nhiệm vụ, câu hỏi chính, nhánh biên, ranh giới, câu hỏi con, quan hệ, mức xử lý, nguồn đã đọc). Chưa có hồ sơ thì làm brief từ từ khóa người dùng giao, và gợi ý người dùng lên bản đồ cụm sau.
@@ -38,7 +38,7 @@ Lấy từ hồ sơ cụm (giữ lời hỏi và nhãn (tìm)/(suy)); mở rộn
 
 ### 4. Giá trị riêng và nguồn
 - **Giá trị riêng:** chỉ ra điều cụ thể bài mang lại mà top 10 chưa có (phân biệt ít ai giải thích, cách tự thử, tình huống trên sân, khí hậu TP.HCM, đồ bán ở Việt Nam, kinh nghiệm sân). Kinh nghiệm thật của người dùng và của sân là nguồn giá trị riêng chính.
-- **Tấn Phúc đứng tên:** chỉ định **1 đến 2 nhận định** chuyên môn hoặc khuyến nghị (có căn cứ hoặc từ kinh nghiệm sân đã xác nhận) để bài viết "Theo kinh nghiệm của Tấn Phúc Badminton…", "HLV lớp đào tạo của Sân cầu lông Tấn Phúc thường…". Phần còn lại giữ giọng khách quan. Không tự khen, không bịa số năm, số học viên.
+- **Tấn Phúc đứng tên:** chỉ định **1 đến 2 nhận định** chuyên môn hoặc khuyến nghị (có căn cứ hoặc từ kinh nghiệm sân đã xác nhận) để bài viết "Theo kinh nghiệm của Tấn Phúc Badminton…", "HLV lớp đào tạo của Sân cầu lông Tấn Phúc thường…". Phần còn lại giữ giọng khách quan. Không tự khen, không bịa số năm, số học viên. Câu khuyên người đọc thì mở bằng "**Lời khuyên:** …", không viết "Tấn Phúc Badminton khuyên…" (người dùng yêu cầu 22/12/2026).
 - **Thứ bậc nguồn:** (1) Luật BWF, văn bản chính thức, nghiên cứu y khoa; (2) tài liệu hãng (Yonex, Victor, Li-Ning…), trang chuyên môn uy tín; (3) kinh nghiệm người dùng (thắng khi trái nguồn bán hàng). Bài tiếng Việt của shop chỉ để biết cách gọi. Cơ học phổ thông và điều người dùng đã nói thì viết thẳng.
 - **Khẳng định cần nguồn mạnh:** an toàn, sức khỏe, luật, số liệu thị trường mà chưa có nguồn đủ mạnh thì tự tìm; vẫn không có thì bỏ số, giữ câu giải thích, hoặc để `[[Cần bổ sung: ...]]`. Không bịa.
 

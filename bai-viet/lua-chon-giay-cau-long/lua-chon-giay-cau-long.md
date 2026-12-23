@@ -2,6 +2,7 @@
 tieu_de: Cách lựa chọn giày cầu lông vừa chân và bám sân
 duong_dan: lua-chon-giay-cau-long
 ngay: 2026-12-15
+ngay_sua: 2026-12-22
 tom_tat: Cách lựa chọn giày cầu lông theo 3 điểm: đế cao su non bám sân, đệm đỡ chân khi bước lên lưới và cỡ giày đúng. Kèm bài thử 5 bước ở cửa hàng và lúc cần thay.
 chu_de: dung-cu, nguoi-moi
 anh_bia: /img/tin-tuc/lua-chon-giay-cau-long-shop-tan-phuc.jpg?v=1
@@ -211,6 +212,8 @@ Ba điểm ở trên áp dụng cho mọi người. Mỗi nhóm người chơi c
 Mặt sân cũng ảnh hưởng tới đế giày. Sân cầu lông Tấn Phúc trải thảm ALITE trên 15 sân. Giày đế cao su non bám tốt trên loại thảm này.
 
 Shop cầu lông ngay tại Sân cầu lông Tấn Phúc có bán giày, chủ yếu của Yonex và Li-Ning. Giá từ 700.000 đến 4.000.000 đồng tùy mẫu (tháng 12/2026). Bạn được thử cỡ và chạy thử ngay trên thảm, đúng mặt sân sẽ chơi.
+
+Chọn giày xong, bạn có thể xem thêm [cách chọn quấn cán cầu lông](/tin-tuc/chon-quan-can-cau-long/) và [cách chọn quả cầu lông](/tin-tuc/chon-qua-cau-long/) cho đủ bộ. Người mới chưa có vợt riêng thì xem [bảng so sánh 7 cây vợt dễ đánh](/tin-tuc/vot-cau-long-cho-nguoi-moi/).
 
 ::: nguon
 [Central Sports: chơi 3 buổi mỗi tuần trở lên nên có 2 đôi thay nhau (tiếng Anh)](https://centralsports.co.uk/pages/badminton-shoes-buying-guide)

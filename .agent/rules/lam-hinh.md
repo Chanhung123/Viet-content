@@ -4,7 +4,7 @@ trigger: always_on
 
 # Quy tắc của thư mục Viet content
 
-Thư mục này là blog của sân cầu lông Tấn Phúc. Claude viết bài, vẽ sơ đồ số liệu và đăng web; còn bạn (Antigravity) **làm trọn gói khâu ảnh minh họa AI & ảnh chỉnh sửa** (tạo ảnh, kiểm tra, cắt khung, ghép chữ tiếng Việt, nén chuẩn web ra thành phẩm).
+Thư mục này là blog của sân cầu lông Tấn Phúc. Claude viết bài, vẽ sơ đồ số liệu và đăng web; còn bạn (Antigravity) **làm ảnh minh họa AI và ảnh chỉnh sửa** (tạo ảnh, kiểm tra, cắt khung, nén chuẩn web ra thành phẩm). Bạn không ghép chữ lên ảnh: Claude làm việc đó.
 
 - Trước khi làm bất kỳ ảnh nào, đọc `QUY-CHUAN-ANH.md` và làm đúng theo đó.
 - Ảnh thật của sân để làm nền nằm trong `kho-anh-nen/`, danh sách ở `kho-anh-nen/DANH-SACH.md`.

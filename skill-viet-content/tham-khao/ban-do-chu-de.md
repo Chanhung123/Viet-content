@@ -1,6 +1,6 @@
 # Bản đồ chủ đề (topical map) cho một cụm
 
-Gộp từ skill `seo-topic-strategy` của Xe Nâng Cường Thịnh (16/12/2026), đã đổi sang cầu lông. Làm **một lần cho mỗi cụm**, các bài sau trong cụm chỉ đọc lại hồ sơ, không nghiên cứu lại từ đầu.
+Làm **một lần cho mỗi cụm**, các bài sau trong cụm chỉ đọc lại hồ sơ, không nghiên cứu lại từ đầu.
 
 Người dùng nói "lên bản đồ chủ đề …" → Lượt 1. Nói "chốt", "so với bài cũ", "đối chiếu" → Lượt 2. Chưa chốt Lượt 1 thì không làm Lượt 2.
 

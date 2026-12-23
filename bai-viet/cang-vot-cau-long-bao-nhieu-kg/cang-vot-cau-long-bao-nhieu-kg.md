@@ -1,7 +1,8 @@
 ---
-tieu_de: Căng vợt cầu lông bao nhiêu kg là vừa? Bảng mức căng theo từng trình độ
+tieu_de: Căng vợt cầu lông bao nhiêu kg? Bảng mức căng theo trình độ
 duong_dan: cang-vot-cau-long-bao-nhieu-kg
 ngay: 2026-12-10
+ngay_sua: 2026-12-22
 tom_tat: Căng vợt cầu lông bao nhiêu kg là vừa? Bảng mức căng theo trình độ, cách đổi lbs sang kg, chọn 2 nút hay 4 nút và khi nào cần căng lại, kèm hình minh họa.
 anh_bia: /img/tin-tuc/cang-vot-cau-long-bao-nhieu-kg-may-cang-cuoc-gosen-069mm.jpg
 ---
@@ -216,7 +217,7 @@ Cầu nhựa cứng hơn cầu lông vũ nên đập vào mặt cước mạnh h
 
 ### 5.1. Căng vợt 8,5 đến 9 kg
 
-Mức này dành cho người mới cầm vợt, trẻ em, chị em chơi giữ sức khỏe. Người đang hồi phục sau chấn thương cổ tay, khuỷu tay cũng hợp mức này. Cầu đi nhẹ nhàng, đánh lệch vẫn qua lưới, nên bạn tập trung vào kỹ thuật thay vì gồng tay.
+Mức này dành cho người mới cầm vợt, trẻ em, chị em chơi giữ sức khỏe. Người đang hồi phục sau chấn thương cổ tay, khuỷu tay cũng hợp mức này. Cầu đi nhẹ nhàng, đánh lệch vẫn qua lưới, nên bạn tập trung vào kỹ thuật thay vì gồng tay. Nếu chưa có vợt, bạn tham khảo [7 mẫu vợt cầu lông cho người mới](/tin-tuc/vot-cau-long-cho-nguoi-moi/) nhẹ và dễ đánh.
 
 ### 5.2. Căng vợt 10 kg
 

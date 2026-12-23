@@ -2,6 +2,7 @@
 tieu_de: Cách tính điểm trong cầu lông mới nhất: 3x21 và 3x15
 duong_dan: cach-tinh-diem-trong-cau-long
 ngay: 2026-12-09
+ngay_sua: 2026-12-22
 tom_tat: Cách tính điểm trong cầu lông theo luật BWF: thể thức 3x21 và 3x15 mới từ 04/01/2027, cách tính điểm đánh đơn, đánh đôi, ô giao cầu và các tình huống hòa.
 anh_bia: /img/tin-tuc/thi-dau-cau-long-tai-san-tan-phuc.jpg?v=1
 ghi_cong_bia: Ảnh: Sân cầu lông Tấn Phúc
@@ -70,12 +71,12 @@ Cầu lông dùng cách tính điểm trực tiếp, tiếng Anh gọi là rally
 
 Một bên thắng pha cầu khi cầu rơi chạm mặt sân bên đối phương, hoặc khi đối phương phạm lỗi. Bên thắng pha cầu được 1 điểm và giành quyền giao cầu ở pha tiếp theo.
 
-Cầu rơi trên vạch được tính là cầu trong sân. Luật BWF quy định vạch kẻ thuộc về phần sân mà nó giới hạn.
+Cầu rơi trên vạch được tính là cầu trong sân. Luật BWF quy định vạch kẻ thuộc về phần sân mà nó giới hạn. Bạn có thể xem vị trí từng vạch trong bài [kích thước sân cầu lông tiêu chuẩn](/tin-tuc/kich-thuoc-san-cau-long/).
 
 !anh /img/tin-tuc/so-do-san-cau-long.png | Ô giao cầu phải và trái quyết định theo điểm chẵn lẻ | Ô giao cầu phải và trái quyết định theo điểm chẵn lẻ
 
 ::: nguon
-[Luật thi đấu cầu lông BWF (Laws of Badminton)](https://www.towerhamlets.gov.uk/lgnl/leisure_and_culture/sport_and_physical_activity/Choose_a_sport/Badminton/Laws-of-Badminton.aspx)
+[BWF: Luật cầu lông, bản 6.0 (áp dụng từ 04/01/2027)](https://extranet.bwf.sport/docs/document-system/81/1466/1470/Section%204.1%20-%20Laws%20of%20Badminton%20-%2004%20January%202027%20V6.0.pdf)
 [Olympics.com: Hướng dẫn luật chơi cầu lông](https://olympics.com/en/news/badminton-guide-how-to-play-rules-olympic-history)
 :::
 
@@ -92,7 +93,7 @@ Cầu rơi trên vạch được tính là cầu trong sân. Luật BWF quy đ�
 Ví dụ, tỷ số đang là 20-19, bên dẫn chỉ cần thêm 1 điểm để thắng 21-19. Nếu bên kia gỡ lên 20-20, trận đấu phải đánh tiếp đến khi có cách biệt 2 điểm.
 
 ::: nguon
-[Luật thi đấu cầu lông BWF (Laws of Badminton)](https://www.towerhamlets.gov.uk/lgnl/leisure_and_culture/sport_and_physical_activity/Choose_a_sport/Badminton/Laws-of-Badminton.aspx)
+[BWF: Luật cầu lông, bản 5.0 (thể thức 3x21)](https://extranet.bwf.sport/docs/document-system/81/1466/1470/Section%204.1%20-%20Laws%20of%20Badminton%20-%2026%20April%202025%20V5.0%20%282%29%20.pdf)
 :::
 
 ## 3. Cách tính điểm cầu lông 15 điểm: Thể thức 3x15 từ 04/01/2027
@@ -147,7 +148,7 @@ Ví dụ trận đơn giữa A và B, A giao cầu đầu ván. Tỷ số ghi th
 !video /img/tin-tuc/cach-tinh-diem-cau-long-don.mp4?v=1 | Video minh họa cách tính điểm cầu lông đơn và vị trí giao cầu theo điểm chẵn lẻ | Minh họa một ván đơn: thắng pha cầu được 1 điểm, điểm chẵn giao ô phải, điểm lẻ giao ô trái
 
 ::: nguon
-[Luật thi đấu cầu lông BWF (Laws of Badminton)](https://www.towerhamlets.gov.uk/lgnl/leisure_and_culture/sport_and_physical_activity/Choose_a_sport/Badminton/Laws-of-Badminton.aspx)
+[BWF: Luật cầu lông, bản 6.0 (áp dụng từ 04/01/2027)](https://extranet.bwf.sport/docs/document-system/81/1466/1470/Section%204.1%20-%20Laws%20of%20Badminton%20-%2004%20January%202027%20V6.0.pdf)
 :::
 
 ## 5. Cách tính điểm cầu lông đôi
@@ -176,7 +177,7 @@ Nếu đứng sai ô hoặc giao sai người, trọng tài sẽ sửa lại v�
 !video /img/tin-tuc/cach-tinh-diem-cau-long-doi.mp4?v=1 | Video minh họa cách tính điểm cầu lông đôi: ai giao cầu, khi nào đổi ô | Minh họa một ván đôi: đội giao cầu thắng thì đổi ô, đội đỡ cầu thắng thì đứng yên
 
 ::: nguon
-[Luật thi đấu cầu lông BWF (Laws of Badminton)](https://www.towerhamlets.gov.uk/lgnl/leisure_and_culture/sport_and_physical_activity/Choose_a_sport/Badminton/Laws-of-Badminton.aspx)
+[BWF: Luật cầu lông, bản 6.0 (áp dụng từ 04/01/2027)](https://extranet.bwf.sport/docs/document-system/81/1466/1470/Section%204.1%20-%20Laws%20of%20Badminton%20-%2004%20January%202027%20V6.0.pdf)
 :::
 
 ## 6. Những tình huống được tính điểm và không được tính điểm
@@ -203,7 +204,7 @@ Khi trọng tài cho đánh lại, không bên nào được điểm. Người v
 Cần phân biệt rõ: cầu giao mắc trên lưới là lỗi, đối phương được điểm. Cầu mắc trên lưới sau khi đã đánh qua lại thì được đánh lại.
 
 ::: nguon
-[Luật thi đấu cầu lông BWF (Laws of Badminton)](https://www.towerhamlets.gov.uk/lgnl/leisure_and_culture/sport_and_physical_activity/Choose_a_sport/Badminton/Laws-of-Badminton.aspx)
+[BWF: Luật cầu lông, bản 6.0 (áp dụng từ 04/01/2027)](https://extranet.bwf.sport/docs/document-system/81/1466/1470/Section%204.1%20-%20Laws%20of%20Badminton%20-%2004%20January%202027%20V6.0.pdf)
 :::
 
 ## 7. Đổi sân và thời gian nghỉ khi tính điểm
@@ -222,7 +223,7 @@ Mỗi ván có một lần nghỉ tối đa 60 giây. Lần nghỉ này đến k
 
 ::: nguon
 [BWF: Những thay đổi chính của thể thức tính điểm 3x15](https://bwfbadminton.com/news-single/2026/04/26/key-changes-under-the-3x15-scoring-system)
-[Luật thi đấu cầu lông BWF (Laws of Badminton)](https://www.towerhamlets.gov.uk/lgnl/leisure_and_culture/sport_and_physical_activity/Choose_a_sport/Badminton/Laws-of-Badminton.aspx)
+[BWF: Luật cầu lông, bản 6.0 (áp dụng từ 04/01/2027)](https://extranet.bwf.sport/docs/document-system/81/1466/1470/Section%204.1%20-%20Laws%20of%20Badminton%20-%2004%20January%202027%20V6.0.pdf)
 :::
 
 ## 8. Cách tính điểm cầu lông cũ: Vì sao nhiều người vẫn nói "giao mới được điểm"?
@@ -233,7 +234,7 @@ Nếu bên đỡ cầu thắng, họ chỉ giành quyền giao cầu chứ khôn
 
 Cách tính này làm trận đấu kéo dài và khó đoán thời gian. Vì vậy BWF chuyển sang tính điểm trực tiếp với thể thức 3x21 từ năm 2006.
 
-Nhiều người chơi lâu năm và một số bài viết trên mạng vẫn dùng cách cũ. Nếu nhóm bạn đang tính theo kiểu "giao mới được điểm", đó là luật đã bỏ gần 20 năm.
+Nhiều người chơi lâu năm và một số bài viết trên mạng vẫn dùng cách cũ. Nếu nhóm bạn đang tính theo kiểu "giao mới được điểm", đó là luật đã bỏ khoảng 20 năm.
 
 | Nội dung | Cách tính cũ, trước 2006 | Cách tính hiện hành |
 |30|35|35|
@@ -255,6 +256,8 @@ Cách tính điểm từng pha vẫn nên theo luật BWF để tránh tranh cã
 - Đánh 1 ván hay 3 ván, ván đến 15 hay 21 điểm.
 - Hòa thì đánh cách biệt 2 điểm, hay đội nào chạm mốc trước là thắng luôn.
 - Đội thắng ở lại sân hay cả hai đội cùng ra.
+
+Nhóm có người mạnh, người yếu thì nên chia đội cho cân. Bạn có thể xem [cách chia trình độ cầu lông](/tin-tuc/chia-trinh-do-cau-long/) để ghép cặp.
 
 Với nhóm có ít giờ sân, ván 15 điểm giúp nhiều người được đánh hơn. Đây cũng là cách làm quen sớm với thể thức 3x15 trước các giải năm 2027.
 

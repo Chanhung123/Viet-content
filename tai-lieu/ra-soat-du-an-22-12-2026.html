@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rà soát dự án Viet content</title>
+<meta name="claude:search" content="Báo cáo rà soát thư mục viết bài blog cầu lông: danh sách lỗi đã sửa và các đề xuất cần duyệt. Mỗi đề xuất có nút Đồng ý, Không, Để sau và ô ghi chú, cuối trang có nút chép kết quả. Bố cục báo cáo với dải màu xanh trời ở đầu, các thẻ việc xếp theo mức ưu tiên.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8eef6);--sky:light-dark(#4fb3e8,#1d5f86);--soft:light-dark(#eef7fd,#11243a);--line:light-dark(#d5e3ee,#24405e);--acc:#ff7a1a;--muted:light-dark(#4a5b70,#a9b8c9);--ok:light-dark(#1f7a3d,#6fd48f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,'Segoe UI',sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;font-weight:600;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,5vw,48px)}h2{font-size:28px;margin:0 0 6px}h3{font-size:19px;line-height:1.3}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header{background:var(--sky);color:#0b1726;padding:36px 0 30px}
+:root[data-theme=dark] header,header{color:light-dark(#0b1726,#f2f7fb)}
+header p{max-width:70ch;margin:10px 0 0;font-size:17px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:24px}
+.fig{background:light-dark(#ffffffcc,#0b1726aa);border-radius:12px;padding:14px 16px}
+.fig b{display:block;font:600 40px/1 Outfit,sans-serif}
+.fig.hot b{color:var(--acc)}
+.fig span{font-size:14px}
+nav.scroll{display:flex;gap:8px;padding:12px 20px;max-width:1240px;margin:0 auto;white-space:nowrap}
+nav a{flex:none;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:99px;padding:8px 14px;font-size:14px}
+nav a:focus-visible,button:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+section{padding:28px 0 10px}
+.lead{color:var(--muted);max-width:75ch;margin:0 0 16px}
+.done{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.done div{background:var(--soft);border-radius:10px;padding:14px 16px}
+.done b{color:var(--ok)}
+.done p{margin:4px 0 0;font-size:15px}
+.card{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:0 0 14px}
+.card.high{border-color:var(--acc);border-width:2px}
+.tag{display:inline-block;font-size:13px;border-radius:99px;padding:2px 10px;margin-bottom:8px;background:var(--soft)}
+.high .tag{background:var(--acc);color:#fff}
+.card p{margin:8px 0 0;max-width:80ch}
+.card .why{color:var(--muted);font-size:15px}
+.card .fix{border-left:4px solid var(--sky);padding-left:10px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:center}
+button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button[aria-pressed=true][data-v=y]{background:var(--ok);color:#fff;border-color:var(--ok)}
+button[aria-pressed=true][data-v=n]{background:#b4232c;color:#fff;border-color:#b4232c}
+button[aria-pressed=true][data-v=l]{background:var(--muted);color:var(--bg);border-color:var(--muted)}
+textarea{width:100%;font:16px Inter,sans-serif;border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--bg);color:var(--ink);margin-top:8px;min-height:44px}
+code{font-size:14px;background:var(--soft);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+.out{background:var(--soft);border-radius:12px;padding:18px;margin:10px 0 40px}
+.out pre{white-space:pre-wrap;font-size:14px;margin:12px 0 0;max-height:320px;overflow:auto}
+footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);font-size:14px}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;background:var(--bg);z-index:2}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Dự án Viet content: 12 lỗi đã sửa, 17 việc chờ bạn duyệt</h1>
+<p>Claude đã rà toàn bộ thư mục ngày 22/12/2026: skill viết bài (cả 2 bản), quy chuẩn ảnh cho Antigravity, 8 bài viết, hồ sơ chủ đề, công cụ và ghi nhớ dự án. Phần chắc chắn đã sửa luôn. Phần cần bạn quyết nằm bên dưới: bấm Đồng ý, Không hoặc Để sau, rồi bấm "Chép kết quả" ở cuối trang và dán lại cho Claude.</p>
+<div class="figs">
+<div class="fig"><b>8/8</b><span>bài trên web khớp đúng file nguồn .md</span></div>
+<div class="fig"><b>12</b><span>lỗi đã sửa xong</span></div>
+<div class="fig hot"><b>5</b><span>việc nên quyết sớm</span></div>
+<div class="fig"><b>~140 MB</b><span>ảnh, clip gốc đang nằm trong kho GitHub</span></div>
+</div>
+</div></header>
+
+<nav class="scroll" aria-label="Các phần">
+<a href="#da-sua">Đã sửa</a><a href="#uu-tien">Nên quyết sớm</a><a href="#trung-binh">Dọn dẹp, tiết kiệm token</a><a href="#thong-tin">Cần thông tin</a><a href="#ket-qua">Chép kết quả</a>
+</nav>
+
+<main class="wrap">
+<section id="da-sua">
+<h2>Đã sửa (không cần bạn làm gì)</h2>
+<p class="lead">Không xóa file nào. Ảnh thừa chỉ được chuyển chỗ. Chưa đưa lên GitHub: sẽ lên khi bạn nói "kết thúc" như thường lệ.</p>
+<div class="done" id="doneList"></div>
+</section>
+
+<section id="uu-tien">
+<h2>Nên quyết sớm</h2>
+<p class="lead">Những chỗ hướng dẫn đang nói ngược nhau, hoặc ảnh hưởng tới Google.</p>
+<div id="p-high"></div>
+</section>
+
+<section id="trung-binh">
+<h2>Dọn dẹp và tiết kiệm token</h2>
+<p class="lead">Không gây lỗi ngay, nhưng làm thư mục rối, tốn lượt đọc, hoặc làm GitHub đồng bộ chậm.</p>
+<div id="p-mid"></div>
+</section>
+
+<section id="thong-tin">
+<h2>Cần thông tin hoặc để biết</h2>
+<div id="p-low"></div>
+</section>
+
+<section id="ket-qua">
+<h2>Chép kết quả gửi Claude</h2>
+<div class="out">
+<button id="copy" type="button">Chép kết quả</button> <span id="msg" role="status"></span>
+<pre id="summary"></pre>
+</div>
+</section>
+</main>
+<footer><div class="wrap">File: <code>tai-lieu/ra-soat-du-an-22-12-2026.html</code>. Lựa chọn của bạn được nhớ trên trình duyệt này.</div></footer>
+
+<script>
+{
+const done=[
+['Bảng "Từ chuẩn" bị đứt','Trong <code>ho-so-chu-de/so-lieu-chuan.md</code> có một dòng trống giữa bảng, nên nửa sau (điểm cân bằng, độ cứng thân vợt, cỡ cán, tốc độ cầu) không hiện thành bảng. Đã nối lại.'],
+['Ghi nhớ dự án bị cũ 6 chỗ','<code>GHI-NHO-DU-AN.md</code>: kho ảnh nền ghi 16 ảnh (thật là 22); "cả 3 bài trên web" (thật là 7); kho ảnh thật trỏ về Downloads (nay là <code>Hinh-anh-san-cau-long-tan-phuc/</code>); A4, A5 ghi "chờ quyết" (bạn đã chốt giữ 18/12); bài quả cầu ghi "chờ gắn link chia trình độ" (đã gắn); đề xuất ảnh 15/12 ghi "chờ duyệt" (đã thay bằng <code>QUY-CHUAN-ANH.md</code>).'],
+['Hồ sơ cụm Vợt & Phụ kiện','<code>ho-so-chu-de/README.md</code> còn ghi bài giày là nháp và thiếu bài quả cầu. Đã cập nhật đủ 4 bài công khai và A3.'],
+['Danh sách kho ảnh nền','<code>kho-anh-nen/DANH-SACH.md</code> trỏ nguồn về Downloads. Đã đổi sang thư mục ảnh thật trong dự án.'],
+['11 ảnh không còn dùng nằm lẫn trong bài','Ảnh bìa cũ thay ngày 21/12 và ảnh AI đã gỡ (quấn gốc, vợt vừa quấn, thợ kẻ sân, bước lên lưới…) đã chuyển vào <code>anh-khong-dung/</code> của từng bài. Không xóa.'],
+['4 ảnh có trên web nhưng thiếu trong thư mục bài','Ảnh trọng tài (bài tính điểm), 2 ảnh cước Gosen và ảnh vận động viên đập cầu (bài căng vợt) đã chép từ kho web về, để thư mục bài đủ ảnh như quy ước.'],
+['Công cụ video ghi cứng tên máy','<code>server.mjs</code> ghi sẵn <code>C:/Users/Chan Hung/…</code>, sang máy có tên người dùng khác sẽ mất font. Đã đổi sang tự tìm Desktop, sửa cả 3 bản.'],
+['Cấu hình xem thử web ghi cứng đường dẫn','<code>.claude/launch.json</code> đổi sang đường dẫn tương đối <code>../Badminton/dist</code>. Đã chạy thử, trang chủ hiện bình thường.'],
+['lam-bai.js: chặn bài trùng','Nếu đổi dòng "ngay" của bài đã đăng, công cụ sẽ tạo file thứ hai và web hiện 2 bài giống nhau. Nay công cụ báo cảnh báo. Đã thử: báo đúng khi có file trùng, im lặng khi không.'],
+['Lệnh rà câu dài báo nhầm','Lệnh trong <code>viet-bai.md</code> mục 6 gộp tiêu đề mục với câu đầu nên báo 15 câu quá dài. Đã sửa: cả 8 bài chỉ còn 1 câu dài thật (một dòng gạch đầu dòng ở bài căng vợt, chấp nhận được).'],
+['chup-anh.ps1 báo sai cỡ','Báo "900 px" trong khi ảnh chụp rộng 1200 px. Đã sửa ở 2 bài.'],
+['Hai bản skill đã giống hệt lại','Mọi sửa trong skill đã chép sang <code>~/.claude/skills/viet-content</code>. Đã so từng file.'],
+];
+const P=[
+{g:'high',id:'p1',t:'Hướng dẫn ảnh nói ngược nhau: ai cắt, ghép chữ, nén ảnh?',
+w:'<code>QUY-CHUAN-ANH.md</code> và <code>.agent/</code> bảo Antigravity làm trọn gói (cắt, ghép chữ, nén). Skill (<code>quy-trinh-5-buoc.md</code> bước 4, <code>viet-bai.md</code> mục 5) và <code>anh-moi/DOC-TOI.md</code> lại bảo Claude làm. Thêm: khung ảnh mỗi file một kiểu (phiếu mẫu: 16:9, 1:1, 4:5; quy chuẩn: 4:3, 16:9, 1,91:1, 3:4), phiếu mẫu ghi đuôi .webp nhưng mọi bài đang dùng .jpg.',
+f:'Antigravity tạo ảnh, cắt khung, nén. Claude chỉ ghép chữ có số hoặc nhãn cần chính xác (AI hay viết sai dấu tiếng Việt) rồi chèn bài. Thống nhất khung: bìa 1200 x 628, ngang 16:9 hoặc 4:3, dọc 3:4 hoặc 4:5; đuôi .jpg. Sửa cùng lúc 4 file cho khớp.'},
+{g:'high',id:'p2',t:'Quy tắc nguồn tự mâu thuẫn',
+w:'<code>viet-bai.md</code> mục 4b: "ưu tiên nguồn Việt (META, Chiaki…)". <code>brief.md</code>: "bài tiếng Việt của shop chỉ để biết cách gọi". META, Chiaki đều là shop. Với Google (E-E-A-T), dẫn nguồn shop làm căn cứ chuyên môn là điểm yếu.',
+f:'Giữ thứ bậc của brief: Luật BWF, tài liệu hãng, nghiên cứu trước; nguồn Việt ưu tiên khi là báo, cơ quan, liên đoàn; shop chỉ dùng khi nói giá hoặc mẫu bán ở Việt Nam. Sửa câu 4b và rà các bài đang dẫn META, Chiaki.'},
+{g:'high',id:'p3',t:'Bỏ việc chép tay 2 bản skill',
+w:'Lần rà này phải sửa 3 chỗ cho mỗi thay đổi (bản trong dự án, bản cài trong máy, thư mục công cụ video ngoài cùng). Quên một lần là hai máy làm khác nhau. Đề xuất này có từ 18/12 nhưng chưa làm.',
+f:'Cho <code>~/.claude/skills/viet-content</code> trỏ thẳng vào <code>skill-viet-content/</code> (junction). Chỉ còn một bản, GitHub tự đồng bộ. Mỗi máy làm 1 lần, khoảng 1 phút.'},
+{g:'high',id:'p4',t:'Tiêu đề bài căng vợt dài 71 ký tự',
+w:'Quy tắc của bạn là dưới 60 ký tự. Google sẽ cắt mất phần cuối "theo từng trình độ".',
+f:'Đổi thành "Căng vợt cầu lông bao nhiêu kg? Bảng mức căng theo trình độ" (59 ký tự). Đường dẫn giữ nguyên nên không mất thứ hạng. Sau đó đưa lên web.'},
+{g:'high',id:'p5',t:'Kho GitHub nặng vì ảnh, clip gốc',
+w:'<code>Hinh-anh-san-cau-long-tan-phuc/</code> khoảng 110 MB (riêng 5 clip TikTok 30 MB), ảnh gốc <code>goc-*</code> trong các bài khoảng 31 MB. Mỗi lần "Bắt đầu làm việc" ở máy kia tải chậm, và GitHub cảnh báo khi kho lớn.',
+f:'Nén ảnh gốc của sân về tối đa 1600 px như <code>kho-anh-nen/</code> (giữ bản gốc trên Google Drive), đưa clip TikTok ra khỏi kho. Lưu ý: lịch sử cũ vẫn giữ bản lớn, kho chỉ ngừng phình thêm.'},
+{g:'mid',id:'p6',t:'Thư mục công cụ video bị trùng',
+w:'<code>cong-cu-video/</code> ngoài cùng giống hệt <code>skill-viet-content/cong-cu-video/</code>.',
+f:'Xóa bản ngoài cùng, sửa <code>video.md</code> trỏ về bản trong skill.'},
+{g:'mid',id:'p7',t:'them-muc-luc.js không còn cần',
+w:'Công cụ này để thêm mục lục cho bài cũ chưa có file .md. Nay mọi bài trên web đều có .md và lam-bai.js tự làm mục lục.',
+f:'Bỏ file khỏi skill và bỏ câu nhắc trong <code>dang-web.md</code>. Bớt chữ Claude phải đọc khi đăng bài.'},
+{g:'mid',id:'p8',t:'Lệnh chụp hình chép 6 lần',
+w:'<code>chup.ps1</code>, <code>chup-anh.ps1</code>, <code>chung.css</code> giống nhau, mỗi bài một bản. Sửa một lỗi phải sửa 6 chỗ.',
+f:'Gom về một bản chung trong <code>cong-cu-anh/</code> (chọn độ rộng 900 hoặc 1200 bằng tham số). Bài mới không cần chép nữa; bài cũ giữ nguyên.'},
+{g:'mid',id:'p9',t:'Vài file thừa',
+w:'<code>chon-quan-can-cau-long/hinh/va.ps1</code> (công cụ thử một lần), <code>q6.html</code> (không còn ảnh ra), <code>bia-tam-cu.jpg</code>; ảnh cất ống cầu bị chê vẫn nằm trong <code>anh-moi/</code>.',
+f:'Chuyển các file thử vào <code>anh-khong-dung/</code> hoặc xóa; ảnh cất ống cầu chuyển vào <code>chon-qua-cau-long/hinh/</code> để <code>anh-moi/</code> chỉ chứa ảnh mới thật sự.'},
+{g:'mid',id:'p10',t:'Ghi nhớ dự án quá dài',
+w:'<code>GHI-NHO-DU-AN.md</code> 14 KB, được đọc mỗi lần "Bắt đầu làm việc". Mục "Việc còn dở" lẫn nhiều việc đã xong từ 15/12.',
+f:'GHI-NHO chỉ giữ: link các bài, việc còn mở. Lịch sử chuyển sang <code>tai-lieu/lich-su-du-an.md</code>. Ước giảm khoảng một nửa lượng chữ đọc mỗi phiên.'},
+{g:'mid',id:'p11',t:'Skill lẫn lịch sử vào quy tắc',
+w:'Nhiều câu kiểu "người dùng chọn 10/12/2026", "người dùng chê GIF". Có ích để biết lý do nhưng làm skill dài thêm mỗi tuần.',
+f:'Skill chỉ giữ quy tắc đang dùng; lý do và ngày chuyển sang một file lịch sử quyết định trong skill (Claude chỉ đọc khi cần).'},
+{g:'mid',id:'p12',t:'Skill codebase-visualizer bị hỏng',
+w:'Trong máy có thư mục skill <code>codebase-visualizer</code> nhưng thiếu file SKILL.md, nên Claude không bao giờ dùng được. Không liên quan dự án này.',
+f:'Xóa thư mục đó (hoặc cài lại nếu bạn cần).'},
+{g:'low',id:'p13',t:'Trần sân cao bao nhiêu?',
+w:'GHI-NHO và số liệu chuẩn ghi "8 m đến 10,5 m"; phiếu thông tin sân 18/12 ghi "khoảng 10 m".',
+f:'Bạn cho biết số đúng, Claude sửa một chỗ trong <code>so-lieu-chuan.md</code> và rà các bài.'},
+{g:'low',id:'p14',t:'Bản Google Docs đang cũ ở 5 bài',
+w:'Quấn cán, quả cầu chưa cập nhật bản 18/12; giày, chia trình độ, kích thước sân chưa lên Docs. Bài vẫn đăng web bình thường.',
+f:'Nếu Docs chỉ để bạn đọc duyệt: bỏ hẳn bước Docs, duyệt trên bản nháp web. Nếu cần gửi người khác duyệt: Claude cập nhật cả 5 bản.'},
+{g:'low',id:'p15',t:'Cỡ cán G chưa đối chiếu Yonex',
+w:'G5 83 mm, G4 86 mm, G3 90 mm đang lấy theo KW Flex. Các hãng đo khác nhau vài mm.',
+f:'Kiểm với bảng Yonex chính thức khi làm hình và đăng bài A3; nếu khác thì sửa cả A3 và bài quấn cán.'},
+{g:'low',id:'p16',t:'Bài luật thi đấu còn dạng cũ',
+w:'<code>luat-thi-dau-cau-long.html</code> 33 KB, viết trước khi có khung bài, chưa có .md, chưa đăng.',
+f:'Viết lại theo khung mới khi lên bản đồ cụm Luật & Cách chơi, hoặc bỏ nếu trùng bài tính điểm.'},
+{g:'low',id:'p17',t:'Về AGENTS.md',
+w:'Dự án không có file AGENTS.md. Vai trò đó đang do <code>.agent/rules/lam-hinh.md</code> (Antigravity tự đọc) và skill viet-content (Claude) đảm nhận, cả hai đã rà ở trên.',
+f:'Không cần tạo thêm. Chỉ cần sửa mục 1 ở trên để hai bên nói cùng một cách.'},
+];
+let st={};try{st=JSON.parse(localStorage.getItem('rasoat-22-12')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('rasoat-22-12',JSON.stringify(st))}catch(e){}};
+document.getElementById('doneList').innerHTML=done.map(([a,b],i)=>`<div><b>${i+1}. ${a}</b><p>${b}</p></div>`).join('');
+const lab={high:'Nên quyết sớm',mid:'Dọn dẹp',low:'Thông tin'};
+let n=0;
+for(const g of ['high','mid','low']){
+document.getElementById('p-'+g).innerHTML=P.filter(p=>p.g===g).map(p=>{n++;p.n=n;return `<article class="card ${g}" id="${p.id}"><span class="tag">${lab[g]} · Đề xuất ${n}</span><h3>${p.t}</h3><p class="why">${p.w}</p><p class="fix"><b>Đề xuất:</b> ${p.f}</p><div class="ctl"><button type="button" data-id="${p.id}" data-v="y">Đồng ý</button><button type="button" data-id="${p.id}" data-v="n">Không</button><button type="button" data-id="${p.id}" data-v="l">Để sau</button></div><textarea id="note-${p.id}" data-id="${p.id}" rows="1" aria-label="Ghi chú cho đề xuất ${n}" placeholder="Ghi chú (không bắt buộc)"></textarea></article>`}).join('');
+}
+const txt={y:'Đồng ý',n:'Không',l:'Để sau'};
+function paint(){
+for(const b of document.querySelectorAll('button[data-v]'))b.setAttribute('aria-pressed',String(st[b.dataset.id]?.v===b.dataset.v));
+const lines=P.map(p=>{const s=st[p.id]||{};return `${p.n}. ${p.t}: ${s.v?txt[s.v]:'chưa chọn'}${s.note?' — ghi chú: '+s.note:''}`});
+document.getElementById('summary').textContent='Kết quả duyệt rà soát 22/12/2026\n'+lines.join('\n');
+}
+for(const t of document.querySelectorAll('textarea[data-id]')){t.value=st[t.dataset.id]?.note||'';t.addEventListener('input',()=>{(st[t.dataset.id]??={}).note=t.value;save();paint()})}
+document.addEventListener('click',e=>{const b=e.target.closest('button[data-v]');if(!b)return;const s=(st[b.dataset.id]??={});s.v=s.v===b.dataset.v?'':b.dataset.v;save();paint()});
+document.getElementById('copy').addEventListener('click',async()=>{const m=document.getElementById('msg');try{await navigator.clipboard.writeText(document.getElementById('summary').textContent);m.textContent='Đã chép. Dán vào khung chat Claude.'}catch(e){m.textContent='Không chép tự động được: bôi đen khung dưới rồi chép.'}});
+paint();
+}
+</script>
+</body>
+</html>

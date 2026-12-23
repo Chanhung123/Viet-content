@@ -2,6 +2,7 @@
 tieu_de: Cách chọn quấn cán cầu lông phù hợp với tay và mồ hôi
 duong_dan: chon-quan-can-cau-long
 ngay: 2026-12-10
+ngay_sua: 2026-12-22
 tom_tat: Chọn quấn cán cầu lông theo độ ra mồ hôi tay và cỡ bàn tay. So sánh quấn mỏng, quấn gốc và quấn khăn, kèm độ dày cộng thêm, cách quấn và thời điểm nên thay.
 anh_bia: /img/tin-tuc/chon-quan-can-cau-long-shop-tan-phuc.jpg?v=1
 ghi_cong_bia: Ảnh: Shop cầu lông tại sân Tấn Phúc
@@ -204,11 +205,11 @@ Quấn cán mòn dần theo mồ hôi và lực siết tay. Quấn cũ vừa tr�
 | Quấn gốc | Khoảng 6 tuần, nếu chơi 2 buổi mỗi tuần | Mút xẹp, cán cứng tay |
 | Quấn khăn | Ngắn hơn quấn gốc | Vải cứng lại, có mùi |
 
-Các mốc trong bảng là ước tính của một cửa hàng ở Hà Lan, nơi khí hậu mát. Ở Việt Nam trời nóng ẩm, mồ hôi khó khô nên quấn hỏng nhanh hơn. Chơi vài buổi mỗi tuần, bạn nên thay quấn mỏng sau khoảng 1 đến 2 tuần.
+Các mốc trong bảng là ước tính của một cửa hàng ở Hà Lan, nơi khí hậu mát. Ở Việt Nam trời nóng ẩm, mồ hôi khó khô nên quấn hỏng nhanh hơn. Chơi từ 3 buổi mỗi tuần trở lên, bạn nên thay quấn mỏng sau 1 đến 2 tuần. Chơi 2 buổi mỗi tuần thì thay sau 2 đến 4 tuần.
 
 !anh /img/tin-tuc/thay-quan-can-cau-long-moi-va-cu.jpg?v=1 | So sánh quấn cán cầu lông mới màu trắng và quấn cán cũ đã ngả màu, bẩn, rách mép | Quấn ngả màu, mòn bóng, bong mép là đến lúc thay | Ảnh minh họa: Tấn Phúc Badminton
 
-Thực tế nhiều người để quấn mỏng tới 6 tháng mới thay. Để giữ vệ sinh, bạn chơi 2 buổi mỗi tuần nên thay ít nhất mỗi tháng 1 lần.
+Thực tế nhiều người để quấn mỏng tới 6 tháng mới thay. Quấn để lâu như vậy thường đã trơn và bám nhiều mồ hôi, bụi bẩn.
 
 Cách tiết kiệm là để quấn gốc làm nền và chỉ thay lớp quấn mỏng bên ngoài. Lớp mỏng rẻ và quấn lại chỉ mất vài phút.
 
@@ -245,7 +246,7 @@ Nếu không muốn tự quấn, bạn mua quấn ở shop cầu lông ngay tạ
 - **Theo cỡ tay:** vợt bán ở Việt Nam phần lớn là G4, G5. Người lớn thường cần thêm 1 lớp mỏng. Tay to thì thêm lớp thứ 2.
 - **Tự thử:** cầm vợt nhẹ, khe giữa đầu ngón tay và lòng bàn tay rộng khoảng 1 ngón trỏ là vừa.
 - **Theo sức khỏe:** hay đau khuỷu tay, cổ tay thì chọn cán dày và êm hơn.
-- **Lịch thay:** chơi vài buổi mỗi tuần ở Việt Nam thì thay quấn mỏng sau 1 đến 2 tuần.
+- **Lịch thay:** ở Việt Nam, chơi 2 buổi mỗi tuần thì thay quấn mỏng sau 2 đến 4 tuần. Từ 3 buổi trở lên thì 1 đến 2 tuần.
 
 Quấn xong, bạn có thể [xem lịch và đặt sân tại Tấn Phúc Badminton](/lich-san/) để thử cán mới. Muốn học cầm vợt đúng, bạn xem [lớp đào tạo H&N Badminton tại Sân cầu lông Tấn Phúc](/dao-tao/). Mới bắt đầu đánh trận thì bạn đọc thêm [cách tính điểm trong cầu lông](/tin-tuc/cach-tinh-diem-trong-cau-long/).
 
@@ -253,7 +254,7 @@ Quấn xong, bạn có thể [xem lịch và đặt sân tại Tấn Phúc Badmi
 
 ### Người mới chơi nên chọn quấn cán loại nào?
 
-Người mới nên giữ quấn gốc theo vợt và thêm 1 lớp quấn mỏng. Cách này rẻ, dễ thay và làm cán to vừa tay. Nếu tay ra nhiều mồ hôi thì chuyển sang quấn khăn.
+Người mới nên giữ quấn gốc theo vợt và thêm 1 lớp quấn mỏng. Cách này rẻ, dễ thay và làm cán to vừa tay. Nếu tay ra nhiều mồ hôi thì chuyển sang quấn khăn. Chưa mua vợt thì bạn xem thêm cỡ cán trong bài [chọn vợt cho người mới tập chơi](/tin-tuc/vot-cau-long-cho-nguoi-moi/).
 
 ### Có nên quấn 2 lớp quấn mỏng không?
 
@@ -265,7 +266,7 @@ Quấn khăn thấm mồ hôi tốt hơn nhưng dày hơn và nhanh cứng hơn.
 
 ### Bao lâu nên thay quấn cán cầu lông?
 
-Ở nơi khí hậu mát, quấn mỏng dùng tốt khoảng 3 tuần. Ở Việt Nam nóng ẩm, chơi vài buổi mỗi tuần thì nên thay sau 1 đến 2 tuần. Mặt quấn hết dính hoặc sờn mép là lúc cần thay.
+Ở nơi khí hậu mát, quấn mỏng dùng tốt khoảng 3 tuần. Ở Việt Nam nóng ẩm, chơi 2 buổi mỗi tuần thì thay sau 2 đến 4 tuần, từ 3 buổi trở lên thì 1 đến 2 tuần. Mặt quấn hết dính hoặc sờn mép là lúc cần thay.
 
 ### Có quấn mỏng thẳng lên cán gỗ được không?
 

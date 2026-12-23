@@ -22,4 +22,4 @@ $bmp.Dispose()
 $crop.Save($out, [System.Drawing.Imaging.ImageFormat]::Png)
 $crop.Dispose()
 Remove-Item $raw
-Write-Output "$name.png 900x$newH"
+Write-Output "$name.png 1200x$newH"
