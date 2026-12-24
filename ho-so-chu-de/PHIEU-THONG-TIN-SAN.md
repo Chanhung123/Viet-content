@@ -80,6 +80,16 @@ Cách điền: ghi câu trả lời sau dấu `→`. Không biết thì ghi "kh�
 
 ---
 
+## H. Tư vấn và bán vợt cho người mới (người dùng trả lời 24/12/2026)
+
+25. Khách hay mua vợt nào? → Tùy nhu cầu, thường là Yonex và Li-Ning.
+26. Tầm giá? → Người mới thường chọn vợt dưới 2 triệu đồng. Người chơi lâu chọn dòng cao cấp, có thể tới 4 đến 5 triệu đồng.
+27. Người mới hay chọn sai gì? → Mua theo tâm lý FOMO khi chưa biết đánh có quen không, sau đó có khả năng pass lại.
+28. Shop khuyên thế nào? → Tư vấn theo trình độ và nhu cầu, gợi ý các dòng phổ biến, nhiều người dùng, dễ chơi.
+29. Mẫu cụ thể shop hay gợi ý? → CHỜ, người dùng sẽ bổ sung sau.
+30. Đánh thử trước khi mua? → Thử thoải mái, không tốn phí, phải đảm bảo vợt không bị hư hỏng.
+31. Ai tư vấn và duyệt bài? → Thầy Hiệp trực tiếp tư vấn và bán vợt. Người dùng cho biết thầy đồng ý đọc duyệt bài vợt người mới trước khi đăng và cho ghi tên cuối bài. Chỉ ghi tên sau khi thầy đã đọc bản hoàn chỉnh. Các câu 25 đến 30 do người dùng trả lời, không ghi là lời thầy khi thầy chưa xác nhận.
+
 ## Mỗi nhóm câu gỡ bài nào
 
 | Bài | Câu cần |

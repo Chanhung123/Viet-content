@@ -23,6 +23,8 @@ Mỗi bài là thư mục `bai-viet/<duong-dan>/`, trạng thái từng bài ở
 | `luat-thi-dau-cau-long` | | Chưa đăng | Chỉ có `.html` cũ. Viết lại theo khung mới khi lên bản đồ cụm Luật & Cách chơi, hoặc bỏ nếu trùng bài tính điểm |
 
 ## Việc còn mở
+- **Bài vợt cho người mới, bản mới (24/12/2026):** `bai-viet/vot-cau-long-cho-nguoi-moi/ban-moi-2026-12-24/`. Chưa đăng, chờ thầy Hiệp đọc duyệt và tên mẫu vợt shop hay gợi ý. Khi đăng: giữ đường dẫn cũ, bỏ chỗ tô vàng, chỉ ghi tên thầy khi thầy đã đọc. Web vẫn đang chạy bản trước 22/12. Bản xem thử: nhánh `xem-thu-bai-vot` của kho Badminton, https://xem-thu-bai-vot.tanphuc-web.pages.dev/tin-tuc/vot-cau-long-cho-nguoi-moi/ .
+- **Chất lượng bài (24/12/2026):** người dùng thấy các bài gần đây viết hơi tệ. Trước khi viết, đọc `tai-lieu/kien-thuc-viet-bai-tu-sach-seo.md` (tóm tắt sách "Giáo trình SEO từ Google đến AI", có bảng chấm bài). Phần D là tiêu chuẩn và quy trình 6 bước người dùng tự chọn, ưu tiên áp dụng: lập dàn ý xong phải dừng chờ duyệt. Skill chưa sửa theo sách, chờ người dùng đồng ý.
 - **Bài tiếp theo:** làm hình A3 (`/lam-hinh thong-so-vot-cau-long` trong Antigravity) rồi đăng; sau đó viết A2 "Chọn vợt". Thứ tự cụm Vợt & Phụ kiện ở `ho-so-chu-de/dung-cu.md` (A4, A5 giữ, người dùng chốt 18/12/2026).
 - **Nguồn shop cần thay (quy tắc mới 22/12/2026):** 12 chỗ dẫn META, Chiaki làm căn cứ chuyên môn ở 5 bài: quấn cán (4), kích thước sân (2, thay bằng Luật BWF), giày (2), thông số vợt (4, sửa trước khi đăng). Thay dần khi sửa từng bài.
 - **Google Docs:** bỏ bước này từ 22/12/2026. Link các bản Docs cũ (không cập nhật nữa) ở `tai-lieu/lich-su-du-an.md`.
